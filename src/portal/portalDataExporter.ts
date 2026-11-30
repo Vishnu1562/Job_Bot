@@ -41,6 +41,67 @@ export interface PortalProfileData {
   jobsCount: number;
 }
 
+export interface PublicProfileSummary {
+  id: string;
+  name: string;
+  accentColor?: string;
+  experience?: {
+    minYears?: number;
+    maxYears?: number;
+  };
+  queryTerms: string[];
+  skillTags: string[];
+  defaultTag?: string;
+}
+
+export interface PublicProfilesExport {
+  generatedAt: string;
+  profiles: PublicProfileSummary[];
+}
+
+export function exportPublicProfiles(profiles: JobProfile[]): PublicProfilesExport {
+  const exported: PublicProfileSummary[] = profiles.map((p) => {
+    const rawExp = p.experience ?? (p as unknown as { experienceYears?: { minYears?: number; maxYears?: number } }).experienceYears;
+    const rawSkills = Array.isArray(p.skills) ? p.skills : [];
+    const seenTags = new Set<string>();
+    const skillTags: string[] = [];
+    for (const s of rawSkills) {
+      const tag = typeof s === 'string' ? s : s?.tag;
+      if (tag && !seenTags.has(tag)) {
+        seenTags.add(tag);
+        skillTags.push(tag);
+      }
+    }
+
+    const summary: PublicProfileSummary = {
+      id: p.id,
+      name: p.name,
+      queryTerms: Array.isArray(p.queryTerms) ? [...p.queryTerms] : [],
+      skillTags
+    };
+
+    if (p.accentColor) {
+      summary.accentColor = p.accentColor;
+    }
+    if (rawExp && (rawExp.minYears !== undefined || rawExp.maxYears !== undefined)) {
+      summary.experience = {
+        ...(rawExp.minYears !== undefined ? { minYears: rawExp.minYears } : {}),
+        ...(rawExp.maxYears !== undefined ? { maxYears: rawExp.maxYears } : {})
+      };
+    }
+    if (p.defaultTag) {
+      summary.defaultTag = p.defaultTag;
+    }
+
+    return summary;
+  });
+
+  return {
+    generatedAt: new Date().toISOString(),
+    profiles: exported
+  };
+}
+
 export interface PortalData {
   generatedAt: string;
   totalJobsCount: number;

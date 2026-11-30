@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { stripTypeScriptTypes } from 'node:module';
 import type { JobDatabase } from '../db/jobDatabase.ts';
 import type { JobProfile } from '../profiles/profileRegistry.ts';
-import { exportPortalData, type PortalData } from './portalDataExporter.ts';
+import { exportPortalData, exportPublicProfiles, type PortalData } from './portalDataExporter.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -109,12 +109,23 @@ export function generateWebPortal(
   db: JobDatabase,
   profiles: JobProfile[],
   outputDir: string = 'docs'
-): { portalData: PortalData; indexPath: string; jsonPath: string; cssPath: string; jsPath: string; faviconPath: string } {
+): {
+  portalData: PortalData;
+  indexPath: string;
+  jsonPath: string;
+  profilesJsonPath: string;
+  cssPath: string;
+  jsPath: string;
+  faviconPath: string;
+  manifestPath: string;
+  swPath: string;
+} {
   if (!fs.existsSync(outputDir)) {
     fs.mkdirSync(outputDir, { recursive: true });
   }
 
   const portalData = exportPortalData(db, profiles);
+  const publicProfiles = exportPublicProfiles(profiles);
   const html = buildPortalHtml(portalData);
   const css = getPortalCss();
   const js = getPortalJs();
@@ -126,6 +137,7 @@ export function generateWebPortal(
   const cssPath = path.join(outputDir, 'styles.css');
   const jsPath = path.join(outputDir, 'app.js');
   const jsonPath = path.join(outputDir, 'jobs.json');
+  const profilesJsonPath = path.join(outputDir, 'profiles.json');
   const nojekyllPath = path.join(outputDir, '.nojekyll');
   const faviconPath = path.join(outputDir, 'favicon.svg');
   const manifestPath = path.join(outputDir, 'manifest.webmanifest');
@@ -138,9 +150,10 @@ export function generateWebPortal(
   fs.writeFileSync(manifestPath, manifest, 'utf-8');
   fs.writeFileSync(swPath, sw, 'utf-8');
   fs.writeFileSync(jsonPath, JSON.stringify(portalData, null, 2), 'utf-8');
+  fs.writeFileSync(profilesJsonPath, JSON.stringify(publicProfiles, null, 2), 'utf-8');
   if (!fs.existsSync(nojekyllPath)) {
     fs.writeFileSync(nojekyllPath, '', 'utf-8');
   }
 
-  return { portalData, indexPath, jsonPath, cssPath, jsPath, faviconPath, manifestPath, swPath };
+  return { portalData, indexPath, jsonPath, profilesJsonPath, cssPath, jsPath, faviconPath, manifestPath, swPath };
 }

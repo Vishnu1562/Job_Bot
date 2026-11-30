@@ -622,6 +622,23 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 - **Expected Result**: Clean structural grounding for the bottom of the feed without visual clutter.
 - **Final State**: Complete, polished web application aesthetic.
 
+#### [HF-064] Public Profile Metadata Bridge Export (`docs/profiles.json`)
+- **Preconditions**: Configured `JobProfile[]` array from `getProfiles()` and portal generation invoked via `generateWebPortal(db, profiles, outputDir)`.
+- **Action**:
+  1. `exportPublicProfiles(profiles)` maps each `JobProfile` to a sanitized public metadata object containing `id`, `name`, `accentColor`, `experience` (`minYears`, `maxYears`), `queryTerms`, `skillTags` (extracted `tag` strings), and `defaultTag`.
+  2. Strictly omits private fields (`candidateName`, `recipientEmail`, `excludedCompanies`, `excludedTitleKeywords`, `negativeKeywords`).
+  3. `generateWebPortal` writes `profiles.json` alongside `jobs.json` in `outputDir`, and returns `profilesPath`.
+- **Expected Result**: Companion apps (such as `Interview-Prep-Hub`) can fetch `profiles.json` over static GitHub Pages without exposing candidate PII or duplicating profile configs.
+- **Final State**: `docs/profiles.json` stays automatically synchronized on every Job Radar build.
+
+#### [HF-064] Public Profile Metadata Bridge (`docs/profiles.json`)
+- **Preconditions**: Profiles configured in `profileRegistry.ts` (`power-platform`, `full-stack`, `java-backend`, `plsql-developer`) and `generateWebPortal` executes.
+- **Action**:
+  1. `portalDataExporter.ts` exposes `exportPublicProfiles(profiles)` producing `{ generatedAt, profiles }` where each item includes `id`, `name`, `accentColor`, `experience` (`minYears`, `maxYears`), `queryTerms`, `skillTags` (deduplicated array of tag labels), and `defaultTag`.
+  2. `portalPageBuilder.ts` writes `profiles.json` alongside `jobs.json` in `outputDir` (`docs/profiles.json`) and returns `profilesJsonPath`.
+- **Expected Result**: External companion applications (such as `Interview-Prep-Hub`) can fetch live Job Radar profile definitions and skill tags over HTTPS without duplicating profile registries.
+- **Final State**: Clean, static JSON metadata bridge persisted in `docs/profiles.json`.
+
 ---
 
 ### Negative Flows
@@ -849,6 +866,12 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 - **Expected Result**: 100% clean human-readable prose across all titles, companies, locations, and descriptions regardless of upstream feed format or truncation.
 - **Final State**: Zero raw HTML tags, zero entity codes, zero Mojibake, and zero dangling fragments anywhere in the portal or email digests.
 
+#### [EC-027] Public Profile Metadata Privacy Stripping & Skill Tag Deduplication
+- **Preconditions**: Profile definitions include private fields (`candidateName`, `recipientEmail`, `excludedCompanies`) and overlapping skill rule tags.
+- **Action**: `exportPublicProfiles(profiles)` omits all private fields and deduplicates `skillTags` cleanly across skill objects/strings.
+- **Expected Result**: `docs/profiles.json` never exposes PII or internal filter exclusions while preserving accurate skill tags and experience bounds.
+- **Final State**: Privacy-safe public JSON bridge.
+
 #### [EC-024] High-Density Mobile & Responsive Viewport Adaptability
 - **Preconditions**: Mobile device or small screen viewport (< 640px).
 - **Action**: Responsive CSS adjusts layout seamlessly:
@@ -858,6 +881,18 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
   4. Table list view scrolls horizontally or cleanly formats to cards.
 - **Expected Result**: 100% responsive without horizontal layout breakages or clipped text.
 - **Final State**: Flawless experience on mobile, tablet, and desktop.
+
+#### [EC-027] Public Profile Metadata Privacy & Deduplication
+- **Preconditions**: Profile definitions contain private candidate PII (`candidateName`, `recipientEmail`, exclusion filters) and duplicate or string-form skill entries.
+- **Action**: `exportPublicProfiles` deduplicates `skillTags` while preserving order, normalizes `experience` (`minYears`, `maxYears`), and omits all private candidate/recipient/exclusion fields.
+- **Expected Result**: Public `profiles.json` contains zero PII and clean deduplicated `skillTags`.
+- **Final State**: Safe public consumption by external static portals.
+
+#### [EC-027] Privacy Stripping & Skill Normalization in Public Profile Bridge
+- **Preconditions**: `JobProfile` entries contain private fields (`candidateName`, `recipientEmail`, `excludedCompanies`) and `skills` defined as either `SkillRule[]` objects (`{ tag, patterns }`) or plain string arrays in test fixtures.
+- **Action**: `exportPublicProfiles` omits `candidateName`, `recipientEmail`, and `excludedCompanies`, normalizes `skills` into deduplicated `skillTags: string[]`, and preserves `experience` bounds (`minYears`, `maxYears`).
+- **Expected Result**: Zero PII or private company exclusions leak into `docs/profiles.json`, while `skillTags` are consistently formatted.
+- **Final State**: Safe, privacy-compliant public profile JSON export.
 
 ---
 
