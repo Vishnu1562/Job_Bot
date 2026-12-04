@@ -1,34 +1,142 @@
 {
-  "generatedAt": "2026-12-03T03:06:33.881Z",
-  "totalJobsCount": 631,
+  "generatedAt": "2026-12-04T03:06:39.130Z",
+  "totalJobsCount": 673,
   "profiles": [
     {
       "id": "power-platform",
       "name": "Power Platform Job Radar",
       "accentColor": "#742774",
-      "jobsCount": 106
+      "jobsCount": 111
     },
     {
       "id": "full-stack",
       "name": "Full Stack Developer Job Radar",
       "accentColor": "#0284c7",
-      "jobsCount": 267
+      "jobsCount": 286
     },
     {
       "id": "java-backend",
       "name": "Java & Spring Boot Developer Job Radar",
       "accentColor": "#ea580c",
-      "jobsCount": 183
+      "jobsCount": 197
     },
     {
       "id": "plsql-developer",
       "name": "PL/SQL Developer Job Radar",
       "accentColor": "#0d9488",
-      "jobsCount": 75
+      "jobsCount": 79
     }
   ],
   "jobsByProfile": {
     "power-platform": [
+      {
+        "id": "jsearch-RGdIenBEUGZKWnA5eFdOZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVXQyWWtRMlduaGFjbmxaVlhkalZ6aHBTRkJXTkVKSGVHWldhVmw0T0UxdlVtcGFkRjlaVkhKaGJVNVFTalJyVm5oVVFrTk5WRE5aT0RGVGNsOTFXVVZNV2xoSGRHZGpabG93YkdreE1sbHVTMGx3UzB0WU5uWnRjak5IT0V4dmFrMWpZVjlhUzBkTWNEazBWV3BLZEhkcmJXeFdjVTFOYTNGNFR6RndiMUk1ZG1OMlJ6VVNGemxUTUZOaE9XRkxTbG95ZVhaeU1GQXlaa2MwYTFFMEdpSkJTRTR3UlRkSVEzQlBjMnB2ZHprelp6UjNVMnM1VkVwSVpUbGFWMHRLVDFaMzpiNTZiYjYzNA",
+        "profileId": "power-platform",
+        "title": "Microsoft Power Automate Developer",
+        "company": "Zorba AI",
+        "location": "Bengaluru, Karnataka, India",
+        "url": "https://in.linkedin.com/jobs/view/microsoft-power-automate-developer-at-zorba-ai-4496623794",
+        "tags": [
+          "[Power Automate]",
+          "[SharePoint Online]",
+          "[M365 / PL-400]",
+          "[Dynamics 365]"
+        ],
+        "source": "linkedin",
+        "description": "We are looking for a skilled Microsoft Power Automate Developer with hands-on experience in Microsoft Power Platform to design, develop, and implement automation solutions that streamline business processes and improve operational efficiency.\n\nKey Responsibilities\n\nDesign, develop, and deploy workflows using Power Automate Cloud Flows and Desktop Flows.\n\nDevelop automation solutions using Power Apps and Power Automate.\n\nIntegrate applications such as SharePoint, Microsoft Teams, Outlook...",
+        "scrapedAt": "2026-12-04 03:05:36",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-ejdVRlVJcnB2NmI1eXZ6Y0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVGxUVTA5RmJtVjZORFJ5YjNSM2RsUjRYekJmT0Y5d1ZGOHdTMlUzU0hsQk1VaE9YemRKTXpKTE5FSlJXVmd4YmpsQk4wMXFkVkV3YUd4VFIxcExaR3cyVEZoSmFHNVJMVTVXYTJ4R1ZrUlViRWh4VkZwYWFVVnBNVFoxTlVKc1oySjJVRkkzUXpsSlFYbHdielpDYUdOV0xWQXlOM0oxV21sNmVGSnJXbkpUZDFOMllYSVNGemxUTUZOaE9XRkxTbG95ZVhaeU1GQXlaa2MwYTFFMEdpSkJTRTR3UlRkR016VldiWE51V1doUFFrMU5VblZqYTI1ME1tbGhVREpqU3kxMzozYzhlOTA5ZA",
+        "profileId": "power-platform",
+        "title": "Senior Powerapps Developer",
+        "company": "Chimera Technologies Pte Ltd",
+        "location": "Bengaluru, Karnataka, India",
+        "url": "https://www.shine.com/jobs/senior-powerapps-developer/chimera-technologies-pte-ltd/20181606",
+        "tags": [
+          "[Canvas Apps]",
+          "[Power Automate]",
+          "[SharePoint Online]",
+          "[M365 / PL-400]",
+          "[Copilot Studio]",
+          "[Model-Driven]"
+        ],
+        "source": "shine",
+        "description": "Chimera Technologies Pte Ltd in Bengaluru seeks a Senior Power Platform Developer to design and build enterprise Power Platform solutions. You will lead Canvas and Model-Driven apps, Data verse data models, and complex Power Automate flows while integrating REST APIs and SharePoint to enable scalable business outcomes.\n\nThe role emphasizes hands-on development, independent work, and collaboration with analysts, QA, architects, and PMs to translate business needs into robust Power...",
+        "scrapedAt": "2026-12-04 03:05:36",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-VzZIS2dLaVp1LTg4eGIwOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWFJUTUZWblVXUnBXVzAzY1hWU01rdHBVbTFsY3pCb2FtdEpOMWhPTUhCVmNGSjBhMUZWTm1aNmFUaFVkVEkwYnpaUFNDMWxNMTlpZGs1WlUybGxNR2c1YzBkUFRUUmFkbkJWYnpKS1ZHZG1hRmRVUjJadGJ6ZHRlRmhQVVZRdGVrVkxVVzlqU2xKb1MxOWliMHd0ZEVoR1oxVmFTVmR5TkVGVFJGTTRUelE0V0ZKUFZua1NGeTFETUZOaE5DMU9TRjlZWVhCMFVWQjFZekozTmxFNEdpSkJTRTR3UlRkRk1HaDBTMUJhZDBkdFNFbzNiR3c0WWt0ck5IRkxXSGhrUzBSQjoxMDQwZjQ2Zg",
+        "profileId": "power-platform",
+        "title": "WaferWire Cloud Technology Solutions - Power Platform Support Engineer",
+        "company": "WAFERWIRE TECHNOLOGY SOLUTIONS PRIVATE LIMITED",
+        "location": "Madhavaram, Telangana, India",
+        "url": "https://in.talent.com/view?id=648773681923686643",
+        "tags": [
+          "[Canvas Apps]",
+          "[Power Automate]",
+          "[Dataverse]",
+          "[M365 / PL-400]",
+          "[Model-Driven]",
+          "[Dynamics 365]"
+        ],
+        "source": "talent.com",
+        "description": "About the Role/Project:\n\nWe are looking for a Power Platform Support Engineer to support enterprise customers in troubleshooting and resolving technical issues related to Microsoft Power Platform, including Power Apps, Power Automate, Dataverse, and Dynamics 365 CE integrations.\n\nThe role involves technical troubleshooting, root cause analysis, customer communication, and collaboration with engineering teams in an SLA-driven support Own and resolve customer support cases related to Power Apps...",
+        "scrapedAt": "2026-12-04 03:05:36",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-aVlNbDhnUGs5c3kxd0VrN0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZblZKTlZWSk5tTTVVakUwUzNGb2RsYzBPRFprUTBaRFlYZ3hXSFo0VjJOWWExWkdURVp3UnprNFEyMDBNMjluUWtSRlYyb3hNVEJ6WjJ4VVIydHBlRnBDV2pOVk0xZ3RNVmd0U0c1NE1EZE5abUZpY0hOa2FtZFhjWFpNVjNsVk9IbHFXRWRZUm0xck5GRXdUakJPUkhGWlRsZEJUMGg0ZVVKR1NuZzJjbGRKT1ZkeGIxQVNGeTFETUZOaE5DMU9TRjlZWVhCMFVWQjFZekozTmxFNEdpSkJTRTR3UlRkSWRrNU5UbGxrTFZkMGNWRkRORzFVV1VsbmRWSmtSVlZ5UlZwUjpiNTM1M2M2Zg",
+        "profileId": "power-platform",
+        "title": "Senior Power Platform Technical Lead",
+        "company": "Altran Technologies",
+        "location": "India",
+        "url": "https://lucohire.com/jobs/senior-power-platform-technical-lead-hitechparkodesa-563610",
+        "tags": [
+          "[Power Automate]",
+          "[Dataverse]",
+          "[M365 / PL-400]",
+          "[Model-Driven]"
+        ],
+        "source": "freelancers on lucohire",
+        "description": "At Capgemini Engineering, the world leader in engineering services, we bring together a global team of engineers, scientists, and architects to help the world's most innovative companies unleash their potential. From autonomous cars to life-saving robots, our digital and software technology experts think outside the box as they provide unique R&D and engineering services across all industries. Join us for a career full of opportunities. Where you can make a difference. Where no two days are the...",
+        "scrapedAt": "2026-12-04 03:05:36",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-7a8f1d8d",
+        "profileId": "power-platform",
+        "title": "Engineering Lead – Cloud & Software (Active Secret)",
+        "company": "HYERTEK INC",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret",
+        "tags": [
+          "[Dataverse]",
+          "[M365 / PL-400]",
+          "[Dynamics 365]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: United States\n\nURL: https://www.hyertek.com\n\nDescription\nHyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies.\n\nHyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay...",
+        "scrapedAt": "2026-12-04 03:05:36",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
       {
         "id": "job-5297e825",
         "profileId": "power-platform",
@@ -41,10 +149,10 @@
           "[M365 / PL-400]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: India\n\nAnovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical support, helpdesk and multilingual support services. With over 200 professional experts across the globe, we service some of the world's most successful Fortune 500 and Fortune 1000 companies.\nAbout the Role\nAnovia...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:33",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -60,10 +168,10 @@
           "[M365 / PL-400]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Pune, IN\n\nAbout The Opportunity\nThis position supports both traditional Citrix-based VDI environments and the organization's transition toward cloud-based VDI and Desktop-as-a-Service (DaaS) platforms, including Dizzion and IBM Cloud. The role requires a strong understanding of endpoint devices, virtual desktops, cloud infrastructure, Microsoft 365, identity management, networking, user profiles, printing, and legal-industry applications to deliver a reliable end-user computing...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:33",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -84,10 +192,10 @@
           "[Power Pages]"
         ],
         "source": "aecom jobs",
-        "description": "Company Description\n\nWork with Us. Change the World.\n\nAt AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations.\n\nThere has never been a better time to be at AECOM. With accelerating...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:33",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -109,10 +217,10 @@
           "[Dynamics 365]"
         ],
         "source": "linkedin",
-        "description": "• Experience: 4–6 years.\n• Type: Full-time.\n• Work model: Hybrid. Three days a week in the Bangalore office is mandatory.\n• Job Location: Bangalore.\n\nWhy join us:\n\nJoin our global Corporate Business Analytics & Automation team. You'll help shape how the organisation uses low-code and AI agents to automate processes and improve decisions, working with stakeholders across India and Europe.\n\nThe Role:\n\nAs a Project Lead, you'll own Power Platform and AI agent solutions from the initial idea...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:33",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -134,10 +242,10 @@
           "[Dynamics 365]"
         ],
         "source": "foundit",
-        "description": "About Persistent\n\nWe are an AI-led, platform-driven Digital Engineering and Enterprise Modernization partner, combining deep technical expertise and industry experience to help our clients anticipate what's next. Our offerings and proven solutions create a unique competitive advantage for our clients by giving them the power to see beyond and rise above. We work with many industry-leading organizations across the world, including 18 of the Fortune 50 companies, 7 of the 10 top US banks, 9 of...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:33",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -156,10 +264,10 @@
           "[Model-Driven]"
         ],
         "source": "bebee",
-        "description": "Design, develop, and deploy Microsoft Copilot Studio agents, including Topics, Instructions, Knowledge Sources, Actions, and Orchestration.\n\nBuild and maintain Power Apps (Canvas and Model-Driven Apps) and Power Automate cloud flows to meet business requirements.\n\nDevelop and manage Microsoft Dataverse components, including tables, relationships, business rules, and security models.\n\nIntegrate Copilot agents and Power Platform solutions with enterprise applications using REST APIs...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:33",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -174,10 +282,10 @@
           "[Dynamics 365]"
         ],
         "source": "himalayas",
-        "description": "Are you Dynamics 365 Customer Engagement expert? We are looking for a professional and engaging Dynamics 365 Customer Engagement Functional Consultantfor our Data & Dynamics team to be located across Canada!",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:33",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -195,7 +303,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:05:42",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -218,7 +326,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:05:42",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -236,7 +344,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:05:42",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -254,7 +362,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:05:42",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2309,6 +2417,363 @@
     ],
     "full-stack": [
       {
+        "id": "job-65fe738c",
+        "profileId": "full-stack",
+        "title": "Senior Database Reliability Engineer",
+        "company": "Sezzle",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer",
+        "tags": [
+          "[PostgreSQL]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Brazil, Remote\n\nThe salary range for this role is $5,000 - $9,500 per month (Gross in USD)\n\nAbout Sezzle:\n\nWith a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-278ef15b",
+        "profileId": "full-stack",
+        "title": "Senior Software Engineer",
+        "company": "Doximity",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer",
+        "tags": [
+          "[GitHub]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: San Francisco, CA or Remote (U.S.)\n\nLocation : This role is remote in the United States, Canada, or some countries in South America.\n\nVisa sponsorship is not available for this role.\n\nAt Doximity, we’re revolutionizing how doctors connect, collaborate and care for patients. As the largest medical network in the U.S., we’re empowering over a million healthcare professionals with tools that boost their knowledge and productivity. We help our members focus on what matters most...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-713dd231",
+        "profileId": "full-stack",
+        "title": "Senior Backend Engineer III (.NET)",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/m-kopa/jobs/senior-backend-engineer-iii-net-7447988155",
+        "tags": [
+          "[.NET]"
+        ],
+        "source": "himalayas",
+        "description": "Join our expanding engineering team! We're hiring a Senior Backend Engineers III to join our Asset Sales group as we scale one of the most important parts of M-KOPA's FinTech platform.",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-4ab825a2",
+        "profileId": "full-stack",
+        "title": "C# .NET Engineer",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/sumundi/jobs/c-net-engineer",
+        "tags": [
+          "[.NET]"
+        ],
+        "source": "himalayas",
+        "description": "PLEASE MAKE SURE TO READ THE ADDITIONAL INFO SECTION ABOUT THE SALARY RANGE BEFORE APPLYING!!!",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-QW9vTXhiWDFIWGlEMFhEU0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbk5TUVVGSFRpMXNaMHhNYWxoMFJFMXBWRVJsYkU0eExYcFdPUzFXYldaRWVsUnFTWEV5YWtGUk1Xd3pabFYzUmtrNFEwMXVVakpCYW5KaU4xOUtNbGxETkRoV1FUaGtaMEV4ZW1NeldGbGtRVWQ1VWw5RVdVTXRaRVI0TVRkVk0ydFdVRWRMYTJ4UFMwaEpVWE14WkZwTVYxWmhaWHBSVFVGelV6Z3lkR1ozUTNkVlJXNFNGMEpUTkZOaE5IRTRTVGN0VW5ObFRWQTRaRTkzTkVFd0dpSkJTRTR3UlRkR016QkpUbnBHZERCR1ZVaGFkVVJmTm0xMVJrZGpjRzVmZG5oUjo0ZDAyYzJmYw",
+        "profileId": "full-stack",
+        "title": "Fullstack Developer",
+        "company": "Hilti Corporation",
+        "location": "Pune, Maharashtra, India",
+        "url": "https://careers.hilti.group/en/jobs/19110-en/fullstack-developer/",
+        "tags": [
+          "[PostgreSQL]",
+          "[GitHub]"
+        ],
+        "source": "hilti careers",
+        "description": "Fullstack Developer\n\nWe are seeking a highly skilled Senior Full-Stack Developer to design, develop, and deliver scalable, highquality\ndigital solutions. The ideal candidate combines deep expertise in modern microservices architecture,\ncloud platforms, and end-to-end feature delivery, with proficiency in agentic software development and a\nstrong focus on engineering excellence, collaboration, and continuous innovation.\n\nWhat You’ll Bring\n\nBachelor’s or Master’s degree in computer science...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-R2ZLVFRDZDd6YU1UYkJvY0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVXRuWkZsd1VuTkZValU1TUVSSU1FVldaa0l4U2xGUVl6ZEJjVXhuWTBsSFprOU1ha0ozYm5KbGRXaGFNalZ3Wm1sWVJFNVJVMFJFV1VoTWRFNDRORGxwVkhKcGNGVkpiWGxwZFdkSGFIVllkMUpzVEUwdFJXWkdVbmRxVnpjeVRUVkZablZtWDNkNk5XNVRVWEJrTVZsM09XaHJlVXRzWXpjeFZXOVlZakpQTjBGMVZEUVNGMEpUTkZOaE5IRTRTVGN0VW5ObFRWQTRaRTkzTkVFd0dpSkJTRTR3UlRkSFFtUlFRV1pMVFd0dFJGZFJZMVJ5ZFhGcVNsQTVYMjlVV25kMzpkNjVjMzM1YQ",
+        "profileId": "full-stack",
+        "title": ".Net Full Stack Developer",
+        "company": "Capgemini",
+        "location": "Mumbai, Maharashtra, India",
+        "url": "https://www.capgemini.com/in-en/jobs/596879-en_GB_SAPBTP",
+        "tags": [
+          "[Angular]",
+          "[.NET]",
+          "[MSSQL]",
+          "[GitHub]"
+        ],
+        "source": "capgemini",
+        "description": "Choosing Capgemini means choosing a company where you will be empowered to shape your career in the way you’d like, where you’ll be supported and inspired by a collaborative community of colleagues around the world, and where you’ll be able to reimagine what’s possible. Join us and help the world’s leading organizations unlock the value of technology and build a more sustainable, more inclusive world. Your RoleDevelop, enhance, and maintain scalable full-stack web applications using ASP.NET...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": true
+      },
+      {
+        "id": "jsearch-dnU1aGNXVTVLTTNCTzY0c0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVEpCWWxoNlNqaE9Obm96WVhFeFIycE9WV2hYVW5jelVHeDJjMlIyT0hoTWMzZGtkMjFLVVdGdGMzb3pZM3B1WDJKalUyVnNlakpPT1hGNmRGQnhZM0F6ZDFkb1pVVjRkME5MVjBaS1dXTmpYMUU1V1VwalFXMU9XVzlzWVRFMk5WbHBWVlJVYlcwd01raG9ZMmxyVUVaQ1ZscEVaRE01UmpscmJGQnNTMDl2VFRBd1ZsQVNGMEpUTkZOaE5IRTRTVGN0VW5ObFRWQTRaRTkzTkVFd0dpSkJTRTR3UlRkSU1FYzRUVEowUmxkc1l6bFRPREpmV2pSSVdFaE9OMVV6YzJkQjo5MmNiM2M3OA",
+        "profileId": "full-stack",
+        "title": "Senior Software Engineer - (Java Fullstack Angular)",
+        "company": "EPAM Systems",
+        "location": "Kochi, Keralam, India",
+        "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-java-fullstack-angular-at-epam-systems-4496298091",
+        "tags": [
+          "[Angular]",
+          "[PostgreSQL]"
+        ],
+        "source": "linkedin",
+        "description": "We are seeking a Senior Software Engineer with expertise in Java Fullstack development who is skilled in Angular and other cutting-edge technologies to design, build, and maintain high-quality software solutions.\n\nThis role involves working on scalable microservices-based architectures, ensuring seamless integration between front-end and back-end systems, and driving technical excellence in our processes.\n\nThis role is perfect for someone passionate about creating reliable, scalable software...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-RjlaYlZfQUhkZTFDNFY5b0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbGc0WmpseGFuSndZMkZEY2xSeFFYVkxZMVZKWVdSYVZEbDVPREpKT1hGUVR6RnZSVmx4VkhWTFZuWTFTbmxqVDBsT1YyeFlSMEpwU0ZsNWFWbGZUa2xGVGs1elpGZGxaRFkwVlVJNU9VNVFTMFpoWjJKWU1Ya3pObGxIVldwUFduZzFha1pzUjFSSFZtbzRRbmxKVEVGQlVXNDJaV05aU2xRelRVRllkMGhGVG1aRGRuRVNGMEpUTkZOaE5IRTRTVGN0VW5ObFRWQTRaRTkzTkVFd0dpSkJTRTR3UlRkRlVqTTNZVlY0VGxwUFF6WjVaMHBGYTJ0d2FFOTVUbFpIU1dWQjo4OTE5MWIyZg",
+        "profileId": "full-stack",
+        "title": "-Full Stack Developer | Zenwork Digital India | Hyderabad.",
+        "company": "Zenwork Digital",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://www.shine.com/jobs/job-full-stack-developer-zenwork-digital-india-hyderabad/zenwork-digital/20185924",
+        "tags": [
+          "[PostgreSQL]"
+        ],
+        "source": "shine",
+        "description": "Dear Candidate,\n\nWe are hiring for the below position.\n\nAbout Zenwork- https://www.zenwork.com/\n\nCompany Overview\n\nZenwork is a technology-first company transforming the landscape of Tax Automation and GRC (Governance, Risk, and Compliance). By leveraging AI-driven SaaS solutions and scalable APIs, we simplify complex tax and compliance workflows for businesses across various industries. Our mission is to enable seamless digital compliance through innovative, user-centric platforms that adapt...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-Z1hlQ0drcndfUFpxV1ZxaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV2hQV1ZwS1Z6Tk1kV2RzYzJkU09FMHlSVXRPU1ZseExYYzNkRGxEYlhNek56UmFPVTV5TFVGTk5sUjBOVEU1UkVSVGFqRndXbk0zYlVkTFIxRmtlamhYWkdwVGNqSmFOVEZ1VmxwU1JHRXhNWGd0TWpOaE5WcDNaRTFCVERRNE5rVndSRGRGYW14NFYxVlRUM3BFZFdSSU5EaGZSVFZFZGpOWmF6ZGhUR2REYTB4YVRXb1NGME5ETkZOaExVczBUalZEZHpWT2IxQjFYemQ0TFZGWkdpSkJTRTR3UlRkSGQwUnpUSE13Y3pkMGNHbDBUVEUwYzBWV2RqUnNVR3REVDA5Qjo4MTZmMTEzMA",
+        "profileId": "full-stack",
+        "title": "Java full-stack Angular development",
+        "company": "Capgemini",
+        "location": "India",
+        "url": "https://in.linkedin.com/jobs/view/java-full-stack-angular-development-at-capgemini-4498123130",
+        "tags": [
+          "[Angular]",
+          "[Azure DevOps]",
+          "[GitHub]"
+        ],
+        "source": "linkedin",
+        "description": "Choosing Capgemini means choosing a company where you will be empowered to shape your career in the way you’d like, where you’ll be supported and inspired by a collaborative community of colleagues around the world, and where you’ll be able to reimagine what’s possible. Join us and help the world’s leading organizations unlock the value of technology and build a more sustainable, more inclusive world.\n\nJob Description\n\nExperience: 4-6 Years, We are looking for a skilled Java Full Stack...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": true
+      },
+      {
+        "id": "jsearch-U2UtdUxFWjJFZ0JxQnFET0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbUp3VFVsRWNYZ3RSV2xSVlRGRWQyWlBUMjR3VEd0WlIxWTRlR294Y2pneU5UWTRSa3MyWlhNME1rSjRSRGx1TlZGdVpVeFZMVFZqYW1GSVZWVTRaV3MxU1VsRFJERllVRVowVUV4eVFYUnZURFpDT1hCWWN6ZEhMV0ZvTkRkYWVVVTJTa05QYVhsbFNrMUhiVTloTjBJMFRUSmxjWEpDUm5ab2RtNTRNbTR4Yms4elJtWVNGME5ETkZOaExVczBUalZEZHpWT2IxQjFYemQ0TFZGWkdpSkJTRTR3UlRkRlNFd3hNRkJoU1c1RWRIbEhhMGhHY1hneFdVWjJWMll5Wm1aUjo2NWUyMDYxMg",
+        "profileId": "full-stack",
+        "title": "Senior Full Stack Developer (Java & Angular)",
+        "company": "InfoBeans",
+        "location": "India (Remote)",
+        "url": "https://in.linkedin.com/jobs/view/senior-full-stack-developer-java-angular-at-infobeans-4498117394",
+        "tags": [
+          "[Angular]"
+        ],
+        "source": "linkedin",
+        "description": "Role: Senior Full Stack Developer (Java & Angular)\n\nLocation: Indore/Pune/Remote\n\nExperience: 8+ years\n\nKey Skills: Java, Spring, JEE, Angular, JavaScript, HTML5, CSS3, GitLab CI/CD, AWS\n\nJob Description:\n\nWe are seeking a Senior Full Stack Developer with extensive experience in Java and Angular to build, maintain, and optimize scalable enterprise web applications. You will leverage modern front-end and back-end technologies, drive architectural best practices, and collaborate across teams to...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-QU83RXIyT0dOWmdBa2tIWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTF1TW1KNWJtcDZSVXRVVDJST05sbFljMXBPTFRCNmEzTXhTVGRNV2paamJEbEpNMGxFWm10QmNXMHpTakJPTUZkeVRIbFZSVEJwU0dvd2QyVTNkV3RHWWxvMmNtTnJOM295TjBSUE1ERkxWSE4xVVRCUVJHbDRWV2s0YkhObmFXSjZjSEJOU2tWMVowbGxRbFZuV21adlRYWnNXSEo1V1hWTGRrODVaMVJ0UVVodlRsa1NGME5ETkZOaExVczBUalZEZHpWT2IxQjFYemQ0TFZGWkdpSkJTRTR3UlRkRlRGVndkVTFqV0VGV1FVRmZWelJvZEdSYU1sVklkM0ZtZDJ4MzoxMWIwYWZhNA",
+        "profileId": "full-stack",
+        "title": "Java full stack with Angular",
+        "company": "Capgemini",
+        "location": "Chennai, Tamil Nadu, India",
+        "url": "https://www.capgemini.com/in-en/jobs/578769-en_GB_SAPBTP/Java%20full%20stack%20with%20Angular",
+        "tags": [
+          "[Angular]"
+        ],
+        "source": "capgemini",
+        "description": "Choosing Capgemini means choosing a company where you will be empowered to shape your career in the way you’d like, where you’ll be supported and inspired by a collaborative community of colleagues around the world, and where you’ll be able to reimagine what’s possible. Join us and help the world’s leading organizations unlock the value of technology and build a more sustainable, more inclusive world. Job DescriptionFull Stack Developer (Java + Angular)Looking for experienced, high-performing...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": true
+      },
+      {
+        "id": "jsearch-QkdQeVRIZnpPM2I3THlDV0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlphV200NFkza3hielY0V2poUFpYbE5RakZVVEdWcmN6Uk1RblptVHpGcU1teHlMVGg1WXpWblNXSTNXbmMzWlhkMFVqWk5ZVU56TkVKM01sVXdhVkJQUVdkSVMzWjZlVFowYTB0bGNWVkdVbmh2TkRNdFEzSjRkRzUzYUVSeU5GOVBNekp4WXpjNE5FOXNha1V6YmxFd2FIRmxaVmRUVWs1cFNrMVhkWGRFYlRGbWNUa1NGME5ETkZOaExVczBUalZEZHpWT2IxQjFYemQ0TFZGWkdpSkJTRTR3UlRkSWFVZElTbWxNUzJGM1FqWllMVVIyWmxScmFVbHZYMVUwYm5objowMjUyMTg3Yg",
+        "profileId": "full-stack",
+        "title": "Angular Full Stack Developer",
+        "company": "ALOIS",
+        "location": "Vadodara, Gujarat, India",
+        "url": "https://www.iitjobs.com/job/angular-full-stack-developer-vadodara-gujarat-india-alois-701867",
+        "tags": [
+          "[Angular]",
+          "[.NET]"
+        ],
+        "source": "iitjobs",
+        "description": "Key skills\nApplication Management\nDevelopment\nFull Stack .Net developer\n\nAbout the role\nNice to have\nExperience modernizing legacy Angular applications and addressing technical debt.\n\nExposure to .NET-based enterprise ecosystems\n\nExposure to Event-driven and cloud-native architectures.\n\nAzure Cloud Services, Docker, Kubernetes (AKS), CI/CD pipelines, and cloud-native application environments.\n\nExperience with Storybook/design systems and component documentation.\n\nFamiliarity with accessibility...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-LXQ1SjJRYTlKRDJmZEFtSUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVk0wZFRNMWQyeEhZWHA1VFVsalZHaFVaelp4YURoUlowdFJVRTF5V2xWTmJWTTVObXhVUkZoeGVYVnVMVk5pUW01TVlYQmlNMTlNWldkaGIwSlRWMVJRZG05dVMwNVlSMHBwTVRCbWFpMDJkV0U0YTNCR1FYcG1SVXRwT1hVeFJGQmFja010ZVRKSlVGSlBXVll6V2pKM2JpMXhVMXBsT0Uwd1VXNTRjekYxYUhreldYUVNGME5ETkZOaExVczBUalZEZHpWT2IxQjFYemQ0TFZGWkdpSkJTRTR3UlRkSGJrRlZkVFF4Y0VOb09VODVNekZCVTJacWVFeG9WbVJRVVVoUjpmOWQyMTBjNw",
+        "profileId": "full-stack",
+        "title": "Associate Full Stack Developer (Node with Angular or React)",
+        "company": "bigohtech",
+        "location": "Noida, Uttar Pradesh, India",
+        "url": "https://careerscan.in/jobs/associate-full-stack-developer-node-with-angular-o-bigohtech-430a38",
+        "tags": [
+          "[Angular]",
+          "[PostgreSQL]",
+          "[MSSQL]"
+        ],
+        "source": "careerscan",
+        "description": "Associate Full Stack Developer (Node with Angular or React)\n\n• Strong understanding of Node & any front-end Technology\n\n• Strong understanding of MEAN Stack.\n\n• Hands on experience in full stack in frontend & backend 1-2 years.\n\n• Strong knowledge of HTML , CSS ,RWD, Javascript and JQuery\n\n• Strong OOPS ( Object Oriented Programming ) concepts\n\n• good knowledge with browser caching , working with cookies and java scripts for faster website loads.\n\n• Mean/Mern stack Developer with hands on...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-7fff835d",
+        "profileId": "full-stack",
+        "title": "Senior Infrastructure Engineer",
+        "company": "Mercury",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer",
+        "tags": [
+          "[GitHub]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n\nImagine being a pioneer, venturing through the uncharted territories of the cloud. You're not just navigating; you're shaping the landscape, constructing robust architectures that withstand the tests of time and scale. At Mercury, your mission, should you choose to accept it, is to help steer our cloud infrastructure into the future. We are building ephemeral environments in Kubernetes...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-52131a58",
+        "profileId": "full-stack",
+        "title": "Founding Mobile Software Engineer",
+        "company": "SentiLink",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: United States\n\nSentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details.\nAt SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-40747a45",
+        "profileId": "full-stack",
+        "title": "Senior Legal Counsel, Privacy",
+        "company": "DuckDuckGo",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/duckduckgo-senior-legal-counsel-privacy",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: United States (Remote)\n\nWho We Are\nHi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, our annual revenue is in the hundreds of millions USD and millions use our browser on Mac , Windows , iOS , and Android , our search engine , and the DuckDuckGo subscription . We also offer private, useful, and optional AI, including Duck.ai , which lets you chat privately...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-14bfc8bb",
+        "profileId": "full-stack",
+        "title": "Solution Engineer",
+        "company": "Snowflake",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/snowflake-solution-engineer",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: AR-Argentina-Remote\n\nAt Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-36b3ae61",
+        "profileId": "full-stack",
+        "title": "Lead Forward Deployed Engineer",
+        "company": "Bounteous",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Frisco, TX\n\nBounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-7a8f1d8d",
+        "profileId": "full-stack",
+        "title": "Engineering Lead – Cloud & Software (Active Secret)",
+        "company": "HYERTEK INC",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret",
+        "tags": [
+          "[Angular]",
+          "[.NET]",
+          "[PostgreSQL]",
+          "[MSSQL]",
+          "[Azure DevOps]",
+          "[GitHub]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: United States\n\nURL: https://www.hyertek.com\n\nDescription\nHyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies.\n\nHyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay...",
+        "scrapedAt": "2026-12-04 03:06:04",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
         "id": "jsearch-UU12d2QyXzdtZ3Q3bDIyWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV0Y2VURGeWMzSnBWaloxVWpoM1VsOUVOelpEVURnMk5HOUhUak5xYW0xS05TMUlNVUpSTW10T0xXNDFlWHBFZFVoWFYwaHBNMU16TjBWMmVXdEdOeTFOVVZCWFYzcHRNWEZSYVdFd2JsTnZNbUp2ZGkxMU5UUndWbWt4Uld0eU5uSlVXRXBHU1UxS1Vra3ROMFUwYlRWVGVYWjRTRWxmUWxScGNYUXRSVmwyWW5aS1dURVNGMmQwZDFGaFgyWlJUWFo1Wm5kT05GQXlXbE5sYzFGTkdpSkJTRTR3UlRkR2VFeFlWWEJMYVZkMlNWZFNPWFJvVVVsRE5EQmZlbFpMUkhoUjpiYjI2OTdiZg",
         "profileId": "full-stack",
         "title": "Senior Full Stack Developer (.Net)",
@@ -2323,10 +2788,10 @@
           "[GitHub]"
         ],
         "source": "linkedin",
-        "description": "Experience: 8–10 Years\n\nLocation: Chennai\n\nWork Mode: Work from Office (WFO) with Options for a few days to WFH.\n\nPreference: Immediate joiners / Short notice candidates\n\nKey Skills Required\n• Strong hands-on expertise in .NET Core, C# and ASP.NET.\n• Angular 13+, JavaScript, HTML, CSS/SCSS.\n• SQL Server – Database design, complex queries and performance optimization.\n• REST APIs, Microservices and Node.js exposure.\n• Telerik / Kendo UI.\n• Microsoft Azure – AKS, API Management, App Services, Key...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:58",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -2345,10 +2810,10 @@
           "[GitHub]"
         ],
         "source": "linkedin",
-        "description": "Full Stack Developer – Experienced\n\nLocation: Hyderabad, Telangana\n\nCompany: Harmony United Medsolutions Pvt. Ltd. (HUMS)\n\nExperience: Minimum 3 Years\n\nEmployment Type: Full-Time\n\nAbout Us\n\nHarmony United Medsolutions Pvt. Ltd. (HUMS) is a dynamic and innovative company dedicated to revolutionizing the healthcare industry. With over 10 plus years of experience, HUMS provides end-to-end healthcare management services, including medical billing, A.R. management, and technology-driven healthcare...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:58",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -2363,10 +2828,10 @@
           "[PostgreSQL]"
         ],
         "source": "zimmer biomet careers",
-        "description": "At Zimmer Biomet, we believe in pushing the boundaries of innovation and driving our mission forward. As a global medical technology leader for nearly 100 years, a patient’s mobility is enhanced by a Zimmer Biomet product or technology every 8 seconds.\n\nAs a Zimmer Biomet team member, you will share in our commitment to providing mobility and renewed life to people around the world. To support our talent team, we focus on development opportunities, robust employee resource groups (ERGs), a...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:58",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -2382,10 +2847,10 @@
           "[GitHub]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote United Kingdom\n\nBeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio.\n\nOur culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself.\n\nThe Role\n\nAs a Senior Software Development...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:58",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": true
       },
@@ -2400,10 +2865,10 @@
           "[.NET]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote\n\nAbout Carrot:\n\nCarrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:58",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2418,10 +2883,10 @@
           "[GitHub]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: United States\n\nBounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:58",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2436,10 +2901,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: United States\n\nURL: https://accorafederal.com\n\nDescription\nSenior DevSecOps Engineer\n\nAt Accora, we foster and embrace a distinct set of values that we live by and instill in all aspects of our organization: dedication, commitment, partnership, trust, and recognition. We have incorporated these values into successful delivery for our customers since 1988. B&A believes in ensuring its employees feel deeply connected to Accora, recognizing successes and hard work, and providing...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:58",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2454,10 +2919,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: United States\n\nURL: https://careers.safely-you.com\n\n*CANDIDATES MUST BE LOCATED IN THE UNITED STATES**\nAbout SafelyYou\nSafelyYou’s passionate mission is to empower safer, more person-centered care across senior living through world-leading AI, industry-changing hardware, and remote expert clinicians, significantly improving outcomes for residents while increasing peace of mind for families and reducing costs for communities.\n\nOriginating in 2015 as the doctoral research of CEO...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:58",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2472,10 +2937,10 @@
           "[GitHub]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Canada, CA\n\nSenior Full Stack Engineer\n\nAbout Viamo\n\nMobile technology is revolutionizing how organizations engage with their end users. More than 96% of the world’s population has access to a mobile phone, meaning it is now possible to reach nearly every single person on the planet . Yet 3 billion people living in emerging markets still lack access to relevant, timely, and engaging information in their local languages, and their voices remain underheard. The organizations that...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:58",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2490,10 +2955,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: India\n\nAnovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical support, helpdesk and multilingual support services. With over 200 professional experts across the globe, we service some of the world's most successful Fortune 500 and Fortune 1000 companies.\nAbout the Role\nAnovia...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:58",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2508,10 +2973,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: San Antonio, TX\n\nWe are currently looking for a Senior Backend Engineer for a 100% remote position on a large federal government healthcare technology project. This role will support the design, development, and modernization of enterprise backend services, APIs, and integration solutions that enable secure, scalable, and maintainable healthcare applications. The engineer will collaborate closely with architects, product owners, QA teams, and DevSecOps personnel to deliver...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:05:58",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2529,7 +2994,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2547,7 +3012,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2565,7 +3030,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -2583,7 +3048,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "remote",
         "isTargetCompany": true
       },
@@ -2603,7 +3068,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -2622,7 +3087,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -2640,7 +3105,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -2658,7 +3123,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -2679,7 +3144,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -2697,7 +3162,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -2716,7 +3181,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": true
       },
@@ -2734,7 +3199,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -2752,7 +3217,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2770,7 +3235,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2788,7 +3253,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2803,10 +3268,10 @@
           "[PostgreSQL]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote - USA\n\nClover is reinventing health insurance by working to keep people healthier.\n\nWe value diversity — in backgrounds and in experiences. Healthcare is a universal concern, and we need people from all backgrounds and swaths of life to help build the future of healthcare. Clover's engineering team is empathetic, caring, and supportive. We are deliberate and self-reflective about the engineering team and culture that we are building, seeking engineers that are not only...",
+        "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2821,10 +3286,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Overland Park, KS, United States\n\nCompany Description\nAt EVERSANA, we are proud to be certified as a Great Place to Work across the globe. We’re fueled by our vision to create a healthier world. How? Our global team of more than 7,000 employees is committed to creating and delivering next-generation commercialization services to the life sciences industry. We are grounded in our cultural beliefs and serve more than 650 clients ranging from innovative biotech start-ups to...",
+        "description": "",
         "scrapedAt": "2026-12-02 03:06:18",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Yesterday",
+        "dateLabel": "Dec 2, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -7256,6 +7721,307 @@
     ],
     "java-backend": [
       {
+        "id": "jsearch-ajJGaU9YRkhPcWxHZmRveEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbGxyUlhwb2FVdFpPR3hJZUhrMU5WTkhaV2hJWVMxUGNWbDVUbGRTVlhGeGVtaGlibUZVVkRsUGRraHdRMlpTUkRGMVdYRTVNbHBDUWxoR2RuWmpZMDV6V1RkR1NreFVlRWRLVkd0T0xXMXdObUpVU0ZwRE5uZEtUMW95WW1wYU5Va3lWVGhrVVZOU1EyNXFiVzE1UzA1SlNrUnZaQzFRUzNaT1ZUSlplQzFYWDFWeU5YWVNGa2xETkZOaE9HSXdUMlI2ZVhsamExQXRTa054UTFFYUlrRklUakJGTjBVeU9XcDBRakI2YldSTlZrVnRaazlGTlZKb1kxaExiV3ROV2xFOmRkZmVjZDRj",
+        "profileId": "java-backend",
+        "title": "Full Stack Developer (GCP+ AI+ Java/.NET) || 6-12 yrs || PAN India",
+        "company": "client of neerinfo solutions",
+        "location": "Chennai, Tamil Nadu, India",
+        "url": "https://in.linkedin.com/jobs/view/full-stack-developer-gcp%2B-ai%2B-java-net-6-12-yrs-pan-india-at-client-of-neerinfo-solutions-4498149093",
+        "tags": [
+          "[Java]",
+          "[Microservices]",
+          "[Docker]",
+          "[React]"
+        ],
+        "source": "linkedin",
+        "description": "We require Full Stack Developer with GCP and AI in either Java or Dot net.Few years of GCP experience will also work but should be mentioned in the resume.\n\nRequirements:\n\n• Experience: 6 to 12 years\n\n• Joining: Immediate joiners-60 DAYS\n\n• Location : Chennai\n\nPlease find the Job Description below for your reference.\n\nKindly start sharing relevant profiles from today and prioritize candidates who can join at the earliest.\n• AI driven software development - using AI tools including not limited...",
+        "scrapedAt": "2026-12-04 03:06:19",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-UUhzYVNNREExd0RDejdBUUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXVEpqVms1bVMyTlpTV2cxV2xjdFkweDNaVEZyYjNkblJGVkJXa2wyYjJ4ZlUzQlVlamRsYUhVNVIyMWpOalEwUTNKcFYzbHNZVGhGUW14S1MyaEZla3hEU2tSb2VUTXhPWGxuV2pKd2MzZGlXQzFXY0VselNXMTFMVlJTU2xkTFdUTktiVGxtTkRKV2FUbFBRelV3Um10dFFtcFJPV041Y1RNMmFHSlpOV0ppVEVaa1RrVVNGa2xETkZOaE9HSXdUMlI2ZVhsamExQXRTa054UTFFYUlrRklUakJGTjBWQ1FWTmFZMWh5VlRSSE5XcEdZVUZsUWw4NE5UaFhhalZUYUdjOjIzNTFkNjE4",
+        "profileId": "java-backend",
+        "title": "Lead Java Developer(Banking Domain)-6 to 10 Years",
+        "company": "FIS Global",
+        "location": "India",
+        "url": "https://careers.fisglobal.com/us/en/job/FIGLUSJR0311231EXTERNAL/Lead-Java-Developer-Banking-Domain-6-to-10-Years",
+        "tags": [
+          "[Java]",
+          "[Microservices]",
+          "[REST APIs]",
+          "[Spring Security / JWT]"
+        ],
+        "source": "careers at fis global - fis",
+        "description": "Position Type :\nFull time\n\nType Of Hire :\nExperienced (relevant combo of work and education)\n\nThe future of money is being built right now. At FIS, we help the world’s businesses, banks and communities move, manage and grow money with confidence. Join a team that values fresh thinking, works together to solve complex challenges, and creates technology that powers everyday life.\nRole location\n\nHybrid (two days in-office, three days virtual).\n\nRecruiter input needed: Please confirm the city for...",
+        "scrapedAt": "2026-12-04 03:06:19",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-VTdxRXo0WnpmSW1ocXlZVUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXaTF2VG10bmREWlFOM2hhVWxGVWNHNUhVV1puYUdvemRtRmllRlV6WDFKVE9Hc3dkVFF5ZEdKMVZYUk1ibGRwYlU1RVF6UldaWEJGUzNCM1ZqQlBhMjVTVXpONFNIaGpOMk5EZFhOWWEwRkNaV3RIVFVwb1lrbDJVWGxwU2pnM1ZreHVhVW95T1UwMVMySlNYekJZUWxsNU9IbENNVEpKY0VNelJVUldZM1JJUkVoeVpVd1NGa2xETkZOaE9HSXdUMlI2ZVhsamExQXRTa054UTFFYUlrRklUakJGTjBaSExYRkVjMnBDWkdzeFExQm1lVTFuVjNJeFlta3pTR1ZhUzBFOmZhODk2N2Qx",
+        "profileId": "java-backend",
+        "title": "Java FS Developer",
+        "company": "CGI",
+        "location": "Bengaluru, Karnataka, India",
+        "url": "https://in.linkedin.com/jobs/view/java-fs-developer-at-cgi-4497674845?refId=TOwqoTIkTLzY9uWO2YiUAA%3D%3D&trackingId=ZDpBWUv1soGsP%2Fg6MoxhRw%3D%3D",
+        "tags": [
+          "[Spring Boot]",
+          "[Java]",
+          "[Microservices]",
+          "[REST APIs]",
+          "[Docker]",
+          "[Spring Security / JWT]",
+          "[React]"
+        ],
+        "source": "linkedin",
+        "description": "Position Description\n\nPosition Description\n\nCompany Profile:\n\nFounded in 1976, CGI is among the largest independent IT and business consulting services firms in the world. With 94,000 consultants and professionals across the globe, CGI delivers an end-to-end portfolio of capabilities, from strategic IT and business consulting to systems integration, managed IT and business process services and intellectual property solutions. CGI works with clients through a local relationship model...",
+        "scrapedAt": "2026-12-04 03:06:19",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-Z1hlQ0drcndfUFpxV1ZxaEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbnBMTkZOQ09EUk9kbE5uYjFWcGNFaDNObmRmVlcwMmFtRlJPVFZ3ZW14U1VWRjJOV293VTFORlRYWkxPQzFVTTBWaFgwNWthM2hhYUdadk5FeFBaelZOT1VnemNYTjZkRm81UVVSVVEzUjFkbDlXWlVzNFFYQnlXakZsTkVaS05XdExVVXRsV25nd1ZVWlBMVTVsWW1GZlRVaE5jblpFTjA5clVIRm9jUzFYVDI0MFpWZ1NGa2xETkZOaE9HSXdUMlI2ZVhsamExQXRTa054UTFFYUlrRklUakJGTjBoU2EzUnBXbnBYVHpWWGFEQjBNbEZNU0ZCblRETktRa05wWVZFOjgxNmYxMTMw",
+        "profileId": "java-backend",
+        "title": "Java full-stack Angular development",
+        "company": "Capgemini",
+        "location": "India",
+        "url": "https://in.linkedin.com/jobs/view/java-full-stack-angular-development-at-capgemini-4498123130",
+        "tags": [
+          "[Spring Boot]",
+          "[Java]",
+          "[Microservices]",
+          "[REST APIs]",
+          "[Oracle SQL]",
+          "[Python / Shell]"
+        ],
+        "source": "linkedin",
+        "description": "Choosing Capgemini means choosing a company where you will be empowered to shape your career in the way you’d like, where you’ll be supported and inspired by a collaborative community of colleagues around the world, and where you’ll be able to reimagine what’s possible. Join us and help the world’s leading organizations unlock the value of technology and build a more sustainable, more inclusive world.\n\nJob Description\n\nExperience: 4-6 Years, We are looking for a skilled Java Full Stack...",
+        "scrapedAt": "2026-12-04 03:06:19",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": true
+      },
+      {
+        "id": "jsearch-a3BGekJvSHVJcFpuX1V0YkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbTVIVjFwYU5WTTBUblV0UVVveVJGTnpTV2hZVFc0eGJURk9URUZvY1dWME1taHRkRWxOY2t0bkxWRkRjVEp2TkZsRWRGQjRTV2xLVUdabFVtOVpTM0l5ZDBaUGEzcHBaMmh3U1hoMFNqbGhNM1ZIZDBWV1ZVRk1WMU00V25VMlJtdEhjRUpsWW14eGNsVmxiM1Z6VTIxWVgydHBSekJxVjNVMlQzSkdXbTVEUVROM1pIWVNGa2xETkZOaE9HSXdUMlI2ZVhsamExQXRTa054UTFFYUlrRklUakJGTjBkck9EbFpRbmQ0YUdOeVVGQk9Nek5IWjNoNFVETmtZa3Q0UkdjOmYyZWZmNTBm",
+        "profileId": "java-backend",
+        "title": "Fullstack Developer - Java / React (India)",
+        "company": "Talent500",
+        "location": "India",
+        "url": "https://www.shine.com/jobs/fullstack-developer-java-react-india/talent500/20177911",
+        "tags": [
+          "[Spring Boot]",
+          "[Java]",
+          "[Microservices]",
+          "[REST APIs]",
+          "[PostgreSQL]",
+          "[Docker]",
+          "[React]"
+        ],
+        "source": "shine",
+        "description": "Job Summary:\n\nWe are looking for a highly skilled Full Stack Developer with solid expertise in React on the frontend and Java on the backend. The ideal candidate will be responsible for designing, developing, and maintaining scalable web applications, ensuring high performance and responsiveness.\n\nKey Responsibilities:\n\n- Design, develop, and maintain full-stack web applications using React and Java\n- Build reusable and efficient frontend components and libraries\n- Develop robust, scalable...",
+        "scrapedAt": "2026-12-04 03:06:19",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-RlpIZGtpUnhzeGNSNy1sdkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVFJXZHpOQ1RsOWtibkZ6UTNoSFJYTkxSekJNUTAxWlFVRnpWRGxVU3kxQlQwcDBjM0kwYVhwcmVFNXBRVFZ6ZVdSU1VtSmhOekpuVjFVNFJucFBXWFZ4TWkxT1UwbGZTbVkyUkZZMmIxcFllbUppUXpoWFVtNWZja2xwYzBaU2FVcEhhMk4wTkcxMFRVUkZSbTUxVVhOQmMyRlFUbFJ0UVhabGRIWlNNMDFqTTI5S1ozb1NGa2xETkZOaE9HSXdUMlI2ZVhsamExQXRTa054UTFFYUlrRklUakJGTjBkdE9XdzNkVmRYVW1OclNGUjNNekZQZW1aRmVsVmZkbEIxWVhjOjY3ZDdjMmNk",
+        "profileId": "java-backend",
+        "title": "Java Developer",
+        "company": "CITI",
+        "location": "Pune, Maharashtra, India",
+        "url": "https://jobs.citi.com/job/pune/java-developer/287/104034783520",
+        "tags": [
+          "[Java]",
+          "[Docker]"
+        ],
+        "source": "citi careers",
+        "description": "The Applications Development Intermediate Programmer Analyst is an intermediate level position responsible for participation in the establishment and implementation of new or revised application systems and programs in coordination with the Technology team. The overall objective of this role is to contribute to applications systems analysis and programming activities.\n\nResponsibilities:\n• Utilize knowledge of applications development procedures and concepts, and basic knowledge of other...",
+        "scrapedAt": "2026-12-04 03:06:19",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-UExkbmd1bUtEbm4yczRPdkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZamRGWWtWVWNtcGpWMEZSYVhoelNrbElMVVozTWpVd1NGZENkMGRDZW1rNVgySkZWMU5hTTBNNVR6WkJjbkJPUmpWbGRYUTBhVGhXZVZaYVozTlVTbW8xU213eE9IQnhhR2d5U1daeGVsaHdSVkJDVEd4TFJYTmFVamxCYlZwTVFsUjVMWFIyVjBWU1JteEdORTVYUTBoR1FsbDRlall6YjNCU1QxUlFaVVE0TlhCNGEyNFNGa2xETkZOaE9HSXdUMlI2ZVhsamExQXRTa054UTFFYUlrRklUakJGTjBkRWFsbGxPRzVPUmpaallqTTVjVzVPYjFCcmVUWk5OSFY1WjFFOmUwOTZjOWFh",
+        "profileId": "java-backend",
+        "title": "Java Developer - Spring Boot",
+        "company": "M/s. Vlink India Pvt Ltd",
+        "location": "New Delhi, Delhi, India",
+        "url": "https://in.jooble.org/jdp/-56154368415885936",
+        "tags": [
+          "[Spring Boot]",
+          "[Java]",
+          "[Microservices]"
+        ],
+        "source": "jooble",
+        "description": "Job Description:Roles and Responsibilities:- Design, develop, test, deploy and maintain large-scale Java applications using Spring Boot framework.- Collaborate with cross-functional teams to identify requirements and implement solutions that meet business needs.- Troubleshoot complex issues related to application performance, scalability, and reliability.- Ensure high-quality code by following coding standards, best practices, and testing methodologies.Job Requirements:- 6 - 10 years of...",
+        "scrapedAt": "2026-12-04 03:06:19",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-7f4c6e16",
+        "profileId": "java-backend",
+        "title": "QA Analyst, Keeper App (Backend & Platform)",
+        "company": "Keeper Security",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform",
+        "tags": [
+          "[Java]",
+          "[Microservices]",
+          "[REST APIs]",
+          "[Docker]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Remote, US\n\nKeeper Security is hiring a talented QA Analyst to join our Keeper App team and focus on testing the backend systems that power Keeper’s enterprise applications, including EPM, Vault and Admin Console. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas.\n\nKeeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is...",
+        "scrapedAt": "2026-12-04 03:06:19",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-UTJhZ2YzMWVhNlV6WktqWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVWwwZWtkdFdrcEJUM2s0UTNNNE1WTjNMWFI0Um14SGRFeG1RV2QwVFZWdVJqSnpMVVZIYnpSdGRraERXRVk0YkcwMlVHRnpla1pSVVdKclpGZzJSSFoxTWpsb1RuaDVSSFZMVm5WTFRVczFlWFIwWW5aa01UaFRhMGhpTmtaMGNYRnFUWFV4TVd0UVNucDJSekZyZFRack1ISlRiekJGVnpOQmNqQmFVMFF4YlRGNGRGZ1NGMGw1TkZOaE9XRmZTbkZUY2pGelVWQnVjV1ZOYTBGSkdpSkJTRTR3UlRkR1VYRlplbWR4VFdwTlNFMWZTekE1YnpWclVsTlRUMGMwZGxGMzpmM2Y5MjU1YQ",
+        "profileId": "java-backend",
+        "title": "Java Engineer | Spring Boot 3 | Netflix DGS | Apollo Java Client | AWS Aurora MySQL ( Remote India - WFH )",
+        "company": "Remote_WFH_INDIA",
+        "location": "India",
+        "url": "https://in.linkedin.com/jobs/view/java-engineer-spring-boot-3-netflix-dgs-apollo-java-client-aws-aurora-mysql-remote-india-wfh-at-remote-wfh-india-4495195233?position=49&pageNum=0&refId=4a0nU5e6OO6HQ1iY6laEog%3D%3D&trackingId=knVeZdbAEhuIVc2Z4X0zVA%3D%3D",
+        "tags": [
+          "[Spring Boot]",
+          "[Java]",
+          "[Hibernate/JPA]",
+          "[Microservices]",
+          "[REST APIs]"
+        ],
+        "source": "linkedin",
+        "description": "🔥 Senior Java Engineer | Spring Boot 3 | Netflix DGS | Apollo Java Client | AWS Aurora MySQL - Remote/WFH\n\n📍 Location: India\n🌏 Work Mode: Remote\n💼 Experience: 4+ Years\n\n🚨 CRUCIAL REQUIREMENTS – STRICT MUST-HAVES\n\nApply ONLY if you have hands-on production experience with ALL THREE:\n\n🔥 Netflix DGS – Mandatory\n🔥 Apollo Java Client – Mandatory\n🔥 Spring Data JPA – Mandatory\n\nCandidates without practical experience in all three technologies should NOT apply.\n\n💥 KEY RESPONSIBILITIES...",
+        "scrapedAt": "2026-12-04 03:06:19",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-TEEtZXBpZ0NIVkcwZVloT0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVEZ0UmpSWFp6RmhPR0ZMTUhOUFJGWlpPSEZXYlhZNU5IZ3RSVVJ2WXpSSWVFSTNNRWs0UlROUVJraHVObTgwUldadmQzQnpUakJaY21kbUxVZzVhbTlMZVhCT1YxQmZlbmc0UTB0R1kwRkhaMXBrWVdRM0xWUlNaRUV6Um5KVlExYzBZa2xVVWxkcmFsSmtka2hLZFVFNVFscGtNVWxYYlRCQ2VXWXlORnBNTVdKWlJHUVNGMGw1TkZOaE9XRmZTbkZUY2pGelVWQnVjV1ZOYTBGSkdpSkJTRTR3UlRkRlYwMXdSVlJRUzBOTlRUZzJWalJ1UTBKU1FXZGhTell5WlU1bjphZGFjYjQ0Mg",
+        "profileId": "java-backend",
+        "title": "Senior Java Developer - Springboot, Microservices, React.js",
+        "company": "NEW AGE HR",
+        "location": "India",
+        "url": "https://www.shine.com/jobs/senior-java-developer-springboot-microservices-reactjs/new-age-hr/20187260?jobtype=rs&position_in_results=1",
+        "tags": [
+          "[Spring Boot]",
+          "[Java]",
+          "[Microservices]",
+          "[Docker]",
+          "[React]"
+        ],
+        "source": "shine",
+        "description": "Role Summary\nThe Senior Java Developer will play a critical role in designing and implementing high-performance applications, contributing significantly to our ability to deliver superior services to our clients. This position demands a blend of technical expertise and innovative thinking to develop scalable solutions that leverage modern technologies.\n\nResponsibilities\n- Collaborate with multidisciplinary teams to gather requirements and translate them into actionable development tasks....",
+        "scrapedAt": "2026-12-04 03:06:19",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-VzRSS3JpYnB2Y2xfM1EtVkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbVpYVHpsSWVsOTZWa2hoZGtsNFYxRklSbFJIWkZvdGMzaHdTRTk2ZVU5WE0zVkpiVUU0Y2xWU1QxUmxkbVphTFVzNFUzQlVlRWxmWW01dGVVdEphMjlJUkVGalJGbExZekZTTUcxeFJubG9SemsxWDBKTFFTMHpjWEI0UVRsc1JtaE5WM0ZUYzJSTmIzTnVNbUp1YW5sRGVFdHBhMmhKWWs1dFZIUlhkQzFZYkdsTk5qTVNGMGw1TkZOaE9XRmZTbkZUY2pGelVWQnVjV1ZOYTBGSkdpSkJTRTR3UlRkSGRFSjJhMGxEY2xKUVIzSlVRV3BUYkRRNE5EbHVTRm94Y21SbjpkZjZkMjgwMg",
+        "profileId": "java-backend",
+        "title": "Senior Software Developer - Java, Microservices, Spring Boot",
+        "company": "Vishwa karma",
+        "location": "India",
+        "url": "https://www.shine.com/jobs/senior-software-developer-java-microservices-spring-boot/vishwa-karma/20175591",
+        "tags": [
+          "[Spring Boot]",
+          "[Java]",
+          "[Microservices]"
+        ],
+        "source": "shine",
+        "description": "The Opportunity\n\nThis role is perfect for you if you have a strong foundation in software development, particularly in Java, and are eager to work with microservices architecture. As a Senior Software Developer, you will have the chance to contribute to innovative projects that directly benefit our clients.\n\nYour Day-to-Day\n\n- Collaborate with various teams to outline, design, and implement new features that align with client needs.\n- Write clean, efficient code in Java while adhering to...",
+        "scrapedAt": "2026-12-04 03:06:19",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-eGRsT3lKX0N1NjBsS1BiRkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbDlSUjBadVdVZFFRVzFzVmtoNmFtVlBlRUpuV2pkelQyczVkWG80UjJOVmFsTnhXbmhOUTJFdFdYRmthVFYyT1dOM2RqZzBXVEF6V2tSeVducFJXRVZzVWpaUE1rRkZjVmxYVkVZeVJIRmlZakZhUTNVMGRubHdhVEZRTkdobU9YQkNhMmh1VDJwU05IbHZTSEJ2YVZaTVMyTnlSWFpNYTFOZlFsRjJhamhvVERRelJ6QVNGMGw1TkZOaE9XRmZTbkZUY2pGelVWQnVjV1ZOYTBGSkdpSkJTRTR3UlRkR09USkpRM3BQTUZnd1MzbE1ZamRMT0ZoUmVsTkRUSGhrTlVkUjoxYmVlMWQ3OQ",
+        "profileId": "java-backend",
+        "title": "Senior Java Developer - Spring Boot, Microservices, Kafka",
+        "company": "EduRun Group",
+        "location": "Indore, Madhya Pradesh, India",
+        "url": "https://in.linkedin.com/jobs/view/senior-java-developer-spring-boot-microservices-kafka-at-edurun-group-4495372188",
+        "tags": [
+          "[Spring Boot]",
+          "[Java]",
+          "[Microservices]",
+          "[REST APIs]",
+          "[PostgreSQL]",
+          "[Python / Shell]"
+        ],
+        "source": "linkedin",
+        "description": "Role Summary As a Senior Java Developer, you will play a vital role in shaping the backend systems that drive our applications. Your expertise will help ensure that our services are reliable, efficient, and scalable. You will collaborate closely with various teams to innovate and enhance our offerings. Responsibilities - Design, develop, and maintain robust microservices using Java and Spring Boot. - Collaborate with cross-functional teams to define and implement new features effectively....",
+        "scrapedAt": "2026-12-04 03:06:19",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-7a8f1d8d",
+        "profileId": "java-backend",
+        "title": "Engineering Lead – Cloud & Software (Active Secret)",
+        "company": "HYERTEK INC",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret",
+        "tags": [
+          "[Java]",
+          "[Microservices]",
+          "[PostgreSQL]",
+          "[Docker]",
+          "[React]",
+          "[Python / Shell]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: United States\n\nURL: https://www.hyertek.com\n\nDescription\nHyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies.\n\nHyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay...",
+        "scrapedAt": "2026-12-04 03:06:19",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-150f7ec1",
+        "profileId": "java-backend",
+        "title": "(EN/FR) Bilingual Application Support Engineer",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/flexspring/jobs/en-fr-bilingual-application-support-engineer",
+        "tags": [
+          "[Java Developer]"
+        ],
+        "source": "himalayas",
+        "description": "About Flexspring At Flexspring, we make HR systems work better - together.",
+        "scrapedAt": "2026-12-04 03:06:19",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
         "id": "job-609437a9",
         "profileId": "java-backend",
         "title": "AEM Front End Architect",
@@ -7268,10 +8034,10 @@
           "[React]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: United States\n\nBounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:06:18",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -7286,10 +8052,10 @@
           "[Java]"
         ],
         "source": "himalayas",
-        "description": "Muito prazer, Sympla A maior e melhor plataforma de ingressos do Brasil!",
+        "description": "",
         "scrapedAt": "2026-12-03 03:06:18",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -7306,10 +8072,10 @@
           "[Docker]"
         ],
         "source": "linkedin",
-        "description": "About the Role As a Senior Fullstack Developer, you will play a crucial role in shaping our digital landscape. Your expertise will directly influence the development of cutting-edge applications that enhance user experiences and meet client demands. What You'll Do - Collaborate with multidisciplinary teams to outline, design, and launch innovative features. - Create and uphold high-quality software solutions using Java along with the Spring Framework. - Architect and implement microservices to...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:06:18",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -7327,10 +8093,10 @@
           "[Microservices]"
         ],
         "source": "linkedin",
-        "description": "We are looking for a Senior Java Developer to build and maintain backend Java and Spring Boot services that keep advertiser billing accounts accurate and in sync across systems.\n\nThe mandatory requirements are GraphQL with Netflix DGS or the Apollo Java client, Spring Data JPA with MySQL or Aurora, 4+ years of backend development with Java and Spring Boot, and event-driven systems with SQS, Kafka, or RabbitMQ.\n\nRECRUITMENT PROCESS\n1. Application — Share a few details about your experience and...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:06:18",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -7345,10 +8111,10 @@
           "[Java]"
         ],
         "source": "linkedin",
-        "description": "Experience: 5 - 20 years\n\nMax Experience: 20\n\nKindly note this is not a AI Engineer positions. We are looking for Java Engineers who has used AI Agents creation for Java development",
+        "description": "",
         "scrapedAt": "2026-12-03 03:06:18",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -7366,10 +8132,10 @@
           "[PostgreSQL]"
         ],
         "source": "iitjobs",
-        "description": "You will design, develop, and maintain scalable backend applications using Java and Spring Boot.\n\nThis role is on-site.\nResponsibilities\n• Build and maintain RESTful APIs to support frontend requirements and service integrations.\n• Optimize application performance and address scalability concerns.\n• Collaborate with frontend developers, database engineers, and QA teams to deliver solutions.\n• Participate in code reviews, unit testing, and debugging to ensure application stability.\n• Write...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:06:18",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -7387,10 +8153,10 @@
           "[React]"
         ],
         "source": "shine",
-        "description": "What This Job Is\nThis role as a Senior Java Developer has a significant impact on the success of our software projects, ensuring the delivery of high-performance applications that meet client specifications and industry standards.\n\nWhat You Will Own\n- Develop and maintain robust applications using Java and Spring Boot.\n- Design and implement microservices architecture to improve scalability and efficiency.\n- Collaborate with front-end developers to seamlessly integrate React.js components with...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:06:18",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -7408,10 +8174,10 @@
           "[Python / Shell]"
         ],
         "source": "foundit",
-        "description": "Location: Pune\n\nExperience: 7–11 Years\n\nAbout The Role\n\nWe are seeking a Lead Engineer / Architect with strong expertise in Java 17, Spring Boot, Python, and AI/LLM engineering to design and build scalable enterprise applications. The role emphasizes AI agents, Model Context Protocol (MCP), vector databases, and graph databases, alongside distributed systems and solution architecture. The candidate will provide hands-on technical leadership and drive architecture decisions for secure...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:06:18",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -7436,7 +8202,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:39",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -7461,7 +8227,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:39",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -7482,7 +8248,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:39",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -7501,7 +8267,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:39",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 2, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -11137,6 +11903,83 @@
     ],
     "plsql-developer": [
       {
+        "id": "job-2f6bf9bf",
+        "profileId": "plsql-developer",
+        "title": "Senior Value Engineer",
+        "company": "Celonis",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer",
+        "tags": [
+          "[Oracle SQL]",
+          "[CI/CD & Git]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Remote, Finland\n\nCelonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together...",
+        "scrapedAt": "2026-12-04 03:06:36",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-NWtfV2JjcUR5SkhRUEpidEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVVptZVVkZlFVdDFVREV3YW1nek9YaFhkbXBwTkVwRE5rdGhaVXRuVlRRMmFqTlBPVzFMZHkxdk5YWndUMDFmVFdOWVptVnVUMHBEUjBGWVpWbFJiREJ2ZGtsbVUwaE1YelJLYmpCVVRYTkhiWE5uVVVaclJGbFhTaTAwTTJzdFoxOTBaa0ZDVlZwRU9GQm1kV3AyY2tVeFVqRlhlRk40ZEVZNWFHSkxlVTFxVjFORmRWb1NGMDk1TkZOaE9WOXZUMkpQYUhCMFVWQTBjMjVKTUZGM0dpSkJTRTR3UlRkR1RrUm1NRUZJVW5neloxWXROekpLZUVkUlFuVk9NMnQ0TnpCUjozM2U5NmU3Yg",
+        "profileId": "plsql-developer",
+        "title": "Oracle SQL/PLSQL, APEX & Database Engineer",
+        "company": "Fujitsu",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://in.linkedin.com/jobs/view/oracle-sql-plsql-apex-database-engineer-at-fujitsu-4498165034",
+        "tags": [
+          "[PL/SQL]",
+          "[Oracle SQL]",
+          "[CI/CD & Git]"
+        ],
+        "source": "linkedin",
+        "description": "Job Location: Bangalore, Chennai, Hyderabad, Noida, Pune\n\nLocation Flexibility: Multiple Locations in Country\n\nReq Id: 15563\n\nPosting Start Date: 12/3/26\n\nOracle SQL/PLSQL, APEX & Database Engineer (6+ Years)\n\nShift : 2.3- pm - 11.30- pm\n\nKey Responsibilities & Skills\n\nDesign, develop, test, deploy, and support enterprise applications using Oracle SQL, PL/SQL, and Oracle APEX, managing the complete application lifecycle from solution design through production support.\n\n• Develop and optimize...",
+        "scrapedAt": "2026-12-04 03:06:36",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-blJURXFuRjdtSTVOc1NoSUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZalIzU1ZCRFJtOHpSa2MxZGpKSldqQlZSbTlrZVVnM01HMURjbXRXTjFBMlYzSk9lVXR6VGtSaGEwVkxVM1ZxVmxwZlREaHJlRlpCVjA0MGRXcFVVM05tZDNKS2VHRllUblpoUmpaMlozcHdXRzVmTTNCRU5VSTFPVTE0TlRKdFJsSjRRMkY1ZEd0VU4xUXRRblYwUzFWTWJqY3hjWGxoZW1sMlJqWjFkV1ZtY0ZOcFEwUVNGMDk1TkZOaE9WOXZUMkpQYUhCMFVWQTBjMjVKTUZGM0dpSkJTRTR3UlRkR2RESldSbE5tT0drNWFGWnZSblZvVTAxS1YyYzFYMmRIZG0xMzo5ZTUxNDM0YQ",
+        "profileId": "plsql-developer",
+        "title": "PL/SQL Developer / Performance Tuning",
+        "company": "Diverse Lynx",
+        "location": "Pune, Maharashtra, India",
+        "url": "https://www.iitjobs.com/job/plsql-developer-performance-tuning-pune-maharashtra-india-703488",
+        "tags": [
+          "[PL/SQL]",
+          "[Oracle SQL]"
+        ],
+        "source": "iitjobs",
+        "description": "You will develop and tune complex database logic within Oracle environments.\n\nThis role is on-site.\n\nResponsibilities\n\n• Develop solutions using advanced PL/SQL features including bulk collect, dynamic SQL, collections, and partitioning.\n\n• Optimize SQL queries and improve database performance using profiling and tracing tools.\n\n• Implement and maintain efficient database structures.\n\n• Analyze SQL Trace and AWR reports to identify bottlenecks.\n\nRequired Skills\n\n• 5+ years of hands-on...",
+        "scrapedAt": "2026-12-04 03:06:36",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-ejVYQkN5MTVXVzRUSGxpTkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVmRNZVhOamVFZGxTVEpxYW01UFlrTlFlVzlWVW14dFlWbERTVGg0ZG1KNVdFRmZhRmh4T1VFMk4ybHhVRlJQVDNWSFF6QTBaVXBqVFZScWJsbFFaRU4xZG5sRVVXVmtSRUZhTm1aUWRUWTJibTVZUTBGSWR6QmFTMU5DTFd3dGRqRkpPR3B0WW5SZlFUSkZhRFpIWW1NMmMxWldTRjlPYmtwNE1FTmlaME5zUjJSQ1oyZ1NGMDk1TkZOaE9WOXZUMkpQYUhCMFVWQTBjMjVKTUZGM0dpSkJTRTR3UlRkSFUzcE1kVmR3VDJOWVluTlBXSFJyZEdRNFdWQmlSMlpMUlZsbjo4NDk5YWRmOA",
+        "profileId": "plsql-developer",
+        "title": "Oracle PLSQL Developer - Ssiss, ETL, Linux",
+        "company": "IMPACT INFOTECH PVT. LTD.",
+        "location": "India",
+        "url": "https://www.shine.com/jobs/oracle-plsql-developer-ssiss-etl-linux/impact-infotech-pvt-ltd/20128210",
+        "tags": [
+          "[PL/SQL]",
+          "[Oracle SQL]"
+        ],
+        "source": "shine",
+        "description": "Purpose of the Role\nThis position of Oracle PLSQL Developer is crucial to the data management and processing functions within our organization. The role is accountable for developing, testing, and maintaining robust database solutions that support our banking applications, aligning with our commitment to excellence in the banking and financial services sector.\n\nScope of Work\n- Develop and implement PLSQL procedures, functions, and packages tailored for banking applications.\n- Collaborate with...",
+        "scrapedAt": "2026-12-04 03:06:36",
+        "dateGroup": "2026-12-04",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
         "id": "jsearch-SERsNjdhQlVhaklWQy1jUUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakZyZEZoUGRtMDJObWcxVkZobFEzTkhhMk00V1VsbllrMVdRWHBCU1hGTWVIcDBaa1o0ZVc1dk4yRTBTRWRVZW5VM2EyTlNXV0Y1TmxOeE9GVkpOSGhvVTJnemIzaFZVVVJPY0ZWc1lXRkNORWgzTUdkbVNVcGtlV013YjI5V1RFdHRlbU5IZUZCeFEzQXphbXRuYVZWV1FrMDRlV3B1UTBocWNHVTFObWxFV2t3dE1IY1NGM001ZDFGaExVZHBURTB5YlhaeU1GQXlUamM1Y1VGSkdpSkJTRTR3UlRkR2NubEtZWGw1ZHpaSGRVOXNURFF3YjFKS09VNHdTMkV6YUVkUjo5MTRmZTgxNg",
         "profileId": "plsql-developer",
         "title": "Associate/Senior Associate, PL/SQL Developer, Wealth Management Technology",
@@ -11150,10 +11993,10 @@
           "[CI/CD & Git]"
         ],
         "source": "linkedin",
-        "description": "Business Function\n\nGroup Technology and Operations (T&O) enables and empowers the bank with an efficient, nimble and resilient infrastructure through a strategic focus on productivity, quality & control, technology, people capability and innovation. In Group T&O, we manage the majority of the Bank's operational processes and inspire to delight our business partners through our multiple banking delivery channels.\n\nWealth Management Technology\n\nAs leaders in financial technology, we architect...",
+        "description": "",
         "scrapedAt": "2026-12-03 03:06:31",
         "dateGroup": "2026-12-03",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -11172,7 +12015,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:57",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 2, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -11191,7 +12034,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:57",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -11211,7 +12054,7 @@
         "description": "",
         "scrapedAt": "2026-12-02 03:06:57",
         "dateGroup": "2026-12-02",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 2, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -12595,6 +13438,849 @@
   },
   "allJobs": [
     {
+      "id": "job-2f6bf9bf",
+      "profileId": "plsql-developer",
+      "title": "Senior Value Engineer",
+      "company": "Celonis",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer",
+      "tags": [
+        "[Oracle SQL]",
+        "[CI/CD & Git]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Remote, Finland\n\nCelonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together...",
+      "scrapedAt": "2026-12-04 03:06:36",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-NWtfV2JjcUR5SkhRUEpidEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVVptZVVkZlFVdDFVREV3YW1nek9YaFhkbXBwTkVwRE5rdGhaVXRuVlRRMmFqTlBPVzFMZHkxdk5YWndUMDFmVFdOWVptVnVUMHBEUjBGWVpWbFJiREJ2ZGtsbVUwaE1YelJLYmpCVVRYTkhiWE5uVVVaclJGbFhTaTAwTTJzdFoxOTBaa0ZDVlZwRU9GQm1kV3AyY2tVeFVqRlhlRk40ZEVZNWFHSkxlVTFxVjFORmRWb1NGMDk1TkZOaE9WOXZUMkpQYUhCMFVWQTBjMjVKTUZGM0dpSkJTRTR3UlRkR1RrUm1NRUZJVW5neloxWXROekpLZUVkUlFuVk9NMnQ0TnpCUjozM2U5NmU3Yg",
+      "profileId": "plsql-developer",
+      "title": "Oracle SQL/PLSQL, APEX & Database Engineer",
+      "company": "Fujitsu",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://in.linkedin.com/jobs/view/oracle-sql-plsql-apex-database-engineer-at-fujitsu-4498165034",
+      "tags": [
+        "[PL/SQL]",
+        "[Oracle SQL]",
+        "[CI/CD & Git]"
+      ],
+      "source": "linkedin",
+      "description": "Job Location: Bangalore, Chennai, Hyderabad, Noida, Pune\n\nLocation Flexibility: Multiple Locations in Country\n\nReq Id: 15563\n\nPosting Start Date: 12/3/26\n\nOracle SQL/PLSQL, APEX & Database Engineer (6+ Years)\n\nShift : 2.3- pm - 11.30- pm\n\nKey Responsibilities & Skills\n\nDesign, develop, test, deploy, and support enterprise applications using Oracle SQL, PL/SQL, and Oracle APEX, managing the complete application lifecycle from solution design through production support.\n\n• Develop and optimize...",
+      "scrapedAt": "2026-12-04 03:06:36",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-blJURXFuRjdtSTVOc1NoSUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZalIzU1ZCRFJtOHpSa2MxZGpKSldqQlZSbTlrZVVnM01HMURjbXRXTjFBMlYzSk9lVXR6VGtSaGEwVkxVM1ZxVmxwZlREaHJlRlpCVjA0MGRXcFVVM05tZDNKS2VHRllUblpoUmpaMlozcHdXRzVmTTNCRU5VSTFPVTE0TlRKdFJsSjRRMkY1ZEd0VU4xUXRRblYwUzFWTWJqY3hjWGxoZW1sMlJqWjFkV1ZtY0ZOcFEwUVNGMDk1TkZOaE9WOXZUMkpQYUhCMFVWQTBjMjVKTUZGM0dpSkJTRTR3UlRkR2RESldSbE5tT0drNWFGWnZSblZvVTAxS1YyYzFYMmRIZG0xMzo5ZTUxNDM0YQ",
+      "profileId": "plsql-developer",
+      "title": "PL/SQL Developer / Performance Tuning",
+      "company": "Diverse Lynx",
+      "location": "Pune, Maharashtra, India",
+      "url": "https://www.iitjobs.com/job/plsql-developer-performance-tuning-pune-maharashtra-india-703488",
+      "tags": [
+        "[PL/SQL]",
+        "[Oracle SQL]"
+      ],
+      "source": "iitjobs",
+      "description": "You will develop and tune complex database logic within Oracle environments.\n\nThis role is on-site.\n\nResponsibilities\n\n• Develop solutions using advanced PL/SQL features including bulk collect, dynamic SQL, collections, and partitioning.\n\n• Optimize SQL queries and improve database performance using profiling and tracing tools.\n\n• Implement and maintain efficient database structures.\n\n• Analyze SQL Trace and AWR reports to identify bottlenecks.\n\nRequired Skills\n\n• 5+ years of hands-on...",
+      "scrapedAt": "2026-12-04 03:06:36",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-ejVYQkN5MTVXVzRUSGxpTkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVmRNZVhOamVFZGxTVEpxYW01UFlrTlFlVzlWVW14dFlWbERTVGg0ZG1KNVdFRmZhRmh4T1VFMk4ybHhVRlJQVDNWSFF6QTBaVXBqVFZScWJsbFFaRU4xZG5sRVVXVmtSRUZhTm1aUWRUWTJibTVZUTBGSWR6QmFTMU5DTFd3dGRqRkpPR3B0WW5SZlFUSkZhRFpIWW1NMmMxWldTRjlPYmtwNE1FTmlaME5zUjJSQ1oyZ1NGMDk1TkZOaE9WOXZUMkpQYUhCMFVWQTBjMjVKTUZGM0dpSkJTRTR3UlRkSFUzcE1kVmR3VDJOWVluTlBXSFJyZEdRNFdWQmlSMlpMUlZsbjo4NDk5YWRmOA",
+      "profileId": "plsql-developer",
+      "title": "Oracle PLSQL Developer - Ssiss, ETL, Linux",
+      "company": "IMPACT INFOTECH PVT. LTD.",
+      "location": "India",
+      "url": "https://www.shine.com/jobs/oracle-plsql-developer-ssiss-etl-linux/impact-infotech-pvt-ltd/20128210",
+      "tags": [
+        "[PL/SQL]",
+        "[Oracle SQL]"
+      ],
+      "source": "shine",
+      "description": "Purpose of the Role\nThis position of Oracle PLSQL Developer is crucial to the data management and processing functions within our organization. The role is accountable for developing, testing, and maintaining robust database solutions that support our banking applications, aligning with our commitment to excellence in the banking and financial services sector.\n\nScope of Work\n- Develop and implement PLSQL procedures, functions, and packages tailored for banking applications.\n- Collaborate with...",
+      "scrapedAt": "2026-12-04 03:06:36",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-ajJGaU9YRkhPcWxHZmRveEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbGxyUlhwb2FVdFpPR3hJZUhrMU5WTkhaV2hJWVMxUGNWbDVUbGRTVlhGeGVtaGlibUZVVkRsUGRraHdRMlpTUkRGMVdYRTVNbHBDUWxoR2RuWmpZMDV6V1RkR1NreFVlRWRLVkd0T0xXMXdObUpVU0ZwRE5uZEtUMW95WW1wYU5Va3lWVGhrVVZOU1EyNXFiVzE1UzA1SlNrUnZaQzFRUzNaT1ZUSlplQzFYWDFWeU5YWVNGa2xETkZOaE9HSXdUMlI2ZVhsamExQXRTa054UTFFYUlrRklUakJGTjBVeU9XcDBRakI2YldSTlZrVnRaazlGTlZKb1kxaExiV3ROV2xFOmRkZmVjZDRj",
+      "profileId": "java-backend",
+      "title": "Full Stack Developer (GCP+ AI+ Java/.NET) || 6-12 yrs || PAN India",
+      "company": "client of neerinfo solutions",
+      "location": "Chennai, Tamil Nadu, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-gcp%2B-ai%2B-java-net-6-12-yrs-pan-india-at-client-of-neerinfo-solutions-4498149093",
+      "tags": [
+        "[Java]",
+        "[Microservices]",
+        "[Docker]",
+        "[React]"
+      ],
+      "source": "linkedin",
+      "description": "We require Full Stack Developer with GCP and AI in either Java or Dot net.Few years of GCP experience will also work but should be mentioned in the resume.\n\nRequirements:\n\n• Experience: 6 to 12 years\n\n• Joining: Immediate joiners-60 DAYS\n\n• Location : Chennai\n\nPlease find the Job Description below for your reference.\n\nKindly start sharing relevant profiles from today and prioritize candidates who can join at the earliest.\n• AI driven software development - using AI tools including not limited...",
+      "scrapedAt": "2026-12-04 03:06:19",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-UUhzYVNNREExd0RDejdBUUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXVEpqVms1bVMyTlpTV2cxV2xjdFkweDNaVEZyYjNkblJGVkJXa2wyYjJ4ZlUzQlVlamRsYUhVNVIyMWpOalEwUTNKcFYzbHNZVGhGUW14S1MyaEZla3hEU2tSb2VUTXhPWGxuV2pKd2MzZGlXQzFXY0VselNXMTFMVlJTU2xkTFdUTktiVGxtTkRKV2FUbFBRelV3Um10dFFtcFJPV041Y1RNMmFHSlpOV0ppVEVaa1RrVVNGa2xETkZOaE9HSXdUMlI2ZVhsamExQXRTa054UTFFYUlrRklUakJGTjBWQ1FWTmFZMWh5VlRSSE5XcEdZVUZsUWw4NE5UaFhhalZUYUdjOjIzNTFkNjE4",
+      "profileId": "java-backend",
+      "title": "Lead Java Developer(Banking Domain)-6 to 10 Years",
+      "company": "FIS Global",
+      "location": "India",
+      "url": "https://careers.fisglobal.com/us/en/job/FIGLUSJR0311231EXTERNAL/Lead-Java-Developer-Banking-Domain-6-to-10-Years",
+      "tags": [
+        "[Java]",
+        "[Microservices]",
+        "[REST APIs]",
+        "[Spring Security / JWT]"
+      ],
+      "source": "careers at fis global - fis",
+      "description": "Position Type :\nFull time\n\nType Of Hire :\nExperienced (relevant combo of work and education)\n\nThe future of money is being built right now. At FIS, we help the world’s businesses, banks and communities move, manage and grow money with confidence. Join a team that values fresh thinking, works together to solve complex challenges, and creates technology that powers everyday life.\nRole location\n\nHybrid (two days in-office, three days virtual).\n\nRecruiter input needed: Please confirm the city for...",
+      "scrapedAt": "2026-12-04 03:06:19",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-VTdxRXo0WnpmSW1ocXlZVUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXaTF2VG10bmREWlFOM2hhVWxGVWNHNUhVV1puYUdvemRtRmllRlV6WDFKVE9Hc3dkVFF5ZEdKMVZYUk1ibGRwYlU1RVF6UldaWEJGUzNCM1ZqQlBhMjVTVXpONFNIaGpOMk5EZFhOWWEwRkNaV3RIVFVwb1lrbDJVWGxwU2pnM1ZreHVhVW95T1UwMVMySlNYekJZUWxsNU9IbENNVEpKY0VNelJVUldZM1JJUkVoeVpVd1NGa2xETkZOaE9HSXdUMlI2ZVhsamExQXRTa054UTFFYUlrRklUakJGTjBaSExYRkVjMnBDWkdzeFExQm1lVTFuVjNJeFlta3pTR1ZhUzBFOmZhODk2N2Qx",
+      "profileId": "java-backend",
+      "title": "Java FS Developer",
+      "company": "CGI",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/java-fs-developer-at-cgi-4497674845?refId=TOwqoTIkTLzY9uWO2YiUAA%3D%3D&trackingId=ZDpBWUv1soGsP%2Fg6MoxhRw%3D%3D",
+      "tags": [
+        "[Spring Boot]",
+        "[Java]",
+        "[Microservices]",
+        "[REST APIs]",
+        "[Docker]",
+        "[Spring Security / JWT]",
+        "[React]"
+      ],
+      "source": "linkedin",
+      "description": "Position Description\n\nPosition Description\n\nCompany Profile:\n\nFounded in 1976, CGI is among the largest independent IT and business consulting services firms in the world. With 94,000 consultants and professionals across the globe, CGI delivers an end-to-end portfolio of capabilities, from strategic IT and business consulting to systems integration, managed IT and business process services and intellectual property solutions. CGI works with clients through a local relationship model...",
+      "scrapedAt": "2026-12-04 03:06:19",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-Z1hlQ0drcndfUFpxV1ZxaEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbnBMTkZOQ09EUk9kbE5uYjFWcGNFaDNObmRmVlcwMmFtRlJPVFZ3ZW14U1VWRjJOV293VTFORlRYWkxPQzFVTTBWaFgwNWthM2hhYUdadk5FeFBaelZOT1VnemNYTjZkRm81UVVSVVEzUjFkbDlXWlVzNFFYQnlXakZsTkVaS05XdExVVXRsV25nd1ZVWlBMVTVsWW1GZlRVaE5jblpFTjA5clVIRm9jUzFYVDI0MFpWZ1NGa2xETkZOaE9HSXdUMlI2ZVhsamExQXRTa054UTFFYUlrRklUakJGTjBoU2EzUnBXbnBYVHpWWGFEQjBNbEZNU0ZCblRETktRa05wWVZFOjgxNmYxMTMw",
+      "profileId": "java-backend",
+      "title": "Java full-stack Angular development",
+      "company": "Capgemini",
+      "location": "India",
+      "url": "https://in.linkedin.com/jobs/view/java-full-stack-angular-development-at-capgemini-4498123130",
+      "tags": [
+        "[Spring Boot]",
+        "[Java]",
+        "[Microservices]",
+        "[REST APIs]",
+        "[Oracle SQL]",
+        "[Python / Shell]"
+      ],
+      "source": "linkedin",
+      "description": "Choosing Capgemini means choosing a company where you will be empowered to shape your career in the way you’d like, where you’ll be supported and inspired by a collaborative community of colleagues around the world, and where you’ll be able to reimagine what’s possible. Join us and help the world’s leading organizations unlock the value of technology and build a more sustainable, more inclusive world.\n\nJob Description\n\nExperience: 4-6 Years, We are looking for a skilled Java Full Stack...",
+      "scrapedAt": "2026-12-04 03:06:19",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": true
+    },
+    {
+      "id": "jsearch-a3BGekJvSHVJcFpuX1V0YkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbTVIVjFwYU5WTTBUblV0UVVveVJGTnpTV2hZVFc0eGJURk9URUZvY1dWME1taHRkRWxOY2t0bkxWRkRjVEp2TkZsRWRGQjRTV2xLVUdabFVtOVpTM0l5ZDBaUGEzcHBaMmh3U1hoMFNqbGhNM1ZIZDBWV1ZVRk1WMU00V25VMlJtdEhjRUpsWW14eGNsVmxiM1Z6VTIxWVgydHBSekJxVjNVMlQzSkdXbTVEUVROM1pIWVNGa2xETkZOaE9HSXdUMlI2ZVhsamExQXRTa054UTFFYUlrRklUakJGTjBkck9EbFpRbmQ0YUdOeVVGQk9Nek5IWjNoNFVETmtZa3Q0UkdjOmYyZWZmNTBm",
+      "profileId": "java-backend",
+      "title": "Fullstack Developer - Java / React (India)",
+      "company": "Talent500",
+      "location": "India",
+      "url": "https://www.shine.com/jobs/fullstack-developer-java-react-india/talent500/20177911",
+      "tags": [
+        "[Spring Boot]",
+        "[Java]",
+        "[Microservices]",
+        "[REST APIs]",
+        "[PostgreSQL]",
+        "[Docker]",
+        "[React]"
+      ],
+      "source": "shine",
+      "description": "Job Summary:\n\nWe are looking for a highly skilled Full Stack Developer with solid expertise in React on the frontend and Java on the backend. The ideal candidate will be responsible for designing, developing, and maintaining scalable web applications, ensuring high performance and responsiveness.\n\nKey Responsibilities:\n\n- Design, develop, and maintain full-stack web applications using React and Java\n- Build reusable and efficient frontend components and libraries\n- Develop robust, scalable...",
+      "scrapedAt": "2026-12-04 03:06:19",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-RlpIZGtpUnhzeGNSNy1sdkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVFJXZHpOQ1RsOWtibkZ6UTNoSFJYTkxSekJNUTAxWlFVRnpWRGxVU3kxQlQwcDBjM0kwYVhwcmVFNXBRVFZ6ZVdSU1VtSmhOekpuVjFVNFJucFBXWFZ4TWkxT1UwbGZTbVkyUkZZMmIxcFllbUppUXpoWFVtNWZja2xwYzBaU2FVcEhhMk4wTkcxMFRVUkZSbTUxVVhOQmMyRlFUbFJ0UVhabGRIWlNNMDFqTTI5S1ozb1NGa2xETkZOaE9HSXdUMlI2ZVhsamExQXRTa054UTFFYUlrRklUakJGTjBkdE9XdzNkVmRYVW1OclNGUjNNekZQZW1aRmVsVmZkbEIxWVhjOjY3ZDdjMmNk",
+      "profileId": "java-backend",
+      "title": "Java Developer",
+      "company": "CITI",
+      "location": "Pune, Maharashtra, India",
+      "url": "https://jobs.citi.com/job/pune/java-developer/287/104034783520",
+      "tags": [
+        "[Java]",
+        "[Docker]"
+      ],
+      "source": "citi careers",
+      "description": "The Applications Development Intermediate Programmer Analyst is an intermediate level position responsible for participation in the establishment and implementation of new or revised application systems and programs in coordination with the Technology team. The overall objective of this role is to contribute to applications systems analysis and programming activities.\n\nResponsibilities:\n• Utilize knowledge of applications development procedures and concepts, and basic knowledge of other...",
+      "scrapedAt": "2026-12-04 03:06:19",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-UExkbmd1bUtEbm4yczRPdkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZamRGWWtWVWNtcGpWMEZSYVhoelNrbElMVVozTWpVd1NGZENkMGRDZW1rNVgySkZWMU5hTTBNNVR6WkJjbkJPUmpWbGRYUTBhVGhXZVZaYVozTlVTbW8xU213eE9IQnhhR2d5U1daeGVsaHdSVkJDVEd4TFJYTmFVamxCYlZwTVFsUjVMWFIyVjBWU1JteEdORTVYUTBoR1FsbDRlall6YjNCU1QxUlFaVVE0TlhCNGEyNFNGa2xETkZOaE9HSXdUMlI2ZVhsamExQXRTa054UTFFYUlrRklUakJGTjBkRWFsbGxPRzVPUmpaallqTTVjVzVPYjFCcmVUWk5OSFY1WjFFOmUwOTZjOWFh",
+      "profileId": "java-backend",
+      "title": "Java Developer - Spring Boot",
+      "company": "M/s. Vlink India Pvt Ltd",
+      "location": "New Delhi, Delhi, India",
+      "url": "https://in.jooble.org/jdp/-56154368415885936",
+      "tags": [
+        "[Spring Boot]",
+        "[Java]",
+        "[Microservices]"
+      ],
+      "source": "jooble",
+      "description": "Job Description:Roles and Responsibilities:- Design, develop, test, deploy and maintain large-scale Java applications using Spring Boot framework.- Collaborate with cross-functional teams to identify requirements and implement solutions that meet business needs.- Troubleshoot complex issues related to application performance, scalability, and reliability.- Ensure high-quality code by following coding standards, best practices, and testing methodologies.Job Requirements:- 6 - 10 years of...",
+      "scrapedAt": "2026-12-04 03:06:19",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-7f4c6e16",
+      "profileId": "java-backend",
+      "title": "QA Analyst, Keeper App (Backend & Platform)",
+      "company": "Keeper Security",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform",
+      "tags": [
+        "[Java]",
+        "[Microservices]",
+        "[REST APIs]",
+        "[Docker]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Remote, US\n\nKeeper Security is hiring a talented QA Analyst to join our Keeper App team and focus on testing the backend systems that power Keeper’s enterprise applications, including EPM, Vault and Admin Console. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas.\n\nKeeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is...",
+      "scrapedAt": "2026-12-04 03:06:19",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-UTJhZ2YzMWVhNlV6WktqWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVWwwZWtkdFdrcEJUM2s0UTNNNE1WTjNMWFI0Um14SGRFeG1RV2QwVFZWdVJqSnpMVVZIYnpSdGRraERXRVk0YkcwMlVHRnpla1pSVVdKclpGZzJSSFoxTWpsb1RuaDVSSFZMVm5WTFRVczFlWFIwWW5aa01UaFRhMGhpTmtaMGNYRnFUWFV4TVd0UVNucDJSekZyZFRack1ISlRiekJGVnpOQmNqQmFVMFF4YlRGNGRGZ1NGMGw1TkZOaE9XRmZTbkZUY2pGelVWQnVjV1ZOYTBGSkdpSkJTRTR3UlRkR1VYRlplbWR4VFdwTlNFMWZTekE1YnpWclVsTlRUMGMwZGxGMzpmM2Y5MjU1YQ",
+      "profileId": "java-backend",
+      "title": "Java Engineer | Spring Boot 3 | Netflix DGS | Apollo Java Client | AWS Aurora MySQL ( Remote India - WFH )",
+      "company": "Remote_WFH_INDIA",
+      "location": "India",
+      "url": "https://in.linkedin.com/jobs/view/java-engineer-spring-boot-3-netflix-dgs-apollo-java-client-aws-aurora-mysql-remote-india-wfh-at-remote-wfh-india-4495195233?position=49&pageNum=0&refId=4a0nU5e6OO6HQ1iY6laEog%3D%3D&trackingId=knVeZdbAEhuIVc2Z4X0zVA%3D%3D",
+      "tags": [
+        "[Spring Boot]",
+        "[Java]",
+        "[Hibernate/JPA]",
+        "[Microservices]",
+        "[REST APIs]"
+      ],
+      "source": "linkedin",
+      "description": "🔥 Senior Java Engineer | Spring Boot 3 | Netflix DGS | Apollo Java Client | AWS Aurora MySQL - Remote/WFH\n\n📍 Location: India\n🌏 Work Mode: Remote\n💼 Experience: 4+ Years\n\n🚨 CRUCIAL REQUIREMENTS – STRICT MUST-HAVES\n\nApply ONLY if you have hands-on production experience with ALL THREE:\n\n🔥 Netflix DGS – Mandatory\n🔥 Apollo Java Client – Mandatory\n🔥 Spring Data JPA – Mandatory\n\nCandidates without practical experience in all three technologies should NOT apply.\n\n💥 KEY RESPONSIBILITIES...",
+      "scrapedAt": "2026-12-04 03:06:19",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-TEEtZXBpZ0NIVkcwZVloT0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVEZ0UmpSWFp6RmhPR0ZMTUhOUFJGWlpPSEZXYlhZNU5IZ3RSVVJ2WXpSSWVFSTNNRWs0UlROUVJraHVObTgwUldadmQzQnpUakJaY21kbUxVZzVhbTlMZVhCT1YxQmZlbmc0UTB0R1kwRkhaMXBrWVdRM0xWUlNaRUV6Um5KVlExYzBZa2xVVWxkcmFsSmtka2hLZFVFNVFscGtNVWxYYlRCQ2VXWXlORnBNTVdKWlJHUVNGMGw1TkZOaE9XRmZTbkZUY2pGelVWQnVjV1ZOYTBGSkdpSkJTRTR3UlRkRlYwMXdSVlJRUzBOTlRUZzJWalJ1UTBKU1FXZGhTell5WlU1bjphZGFjYjQ0Mg",
+      "profileId": "java-backend",
+      "title": "Senior Java Developer - Springboot, Microservices, React.js",
+      "company": "NEW AGE HR",
+      "location": "India",
+      "url": "https://www.shine.com/jobs/senior-java-developer-springboot-microservices-reactjs/new-age-hr/20187260?jobtype=rs&position_in_results=1",
+      "tags": [
+        "[Spring Boot]",
+        "[Java]",
+        "[Microservices]",
+        "[Docker]",
+        "[React]"
+      ],
+      "source": "shine",
+      "description": "Role Summary\nThe Senior Java Developer will play a critical role in designing and implementing high-performance applications, contributing significantly to our ability to deliver superior services to our clients. This position demands a blend of technical expertise and innovative thinking to develop scalable solutions that leverage modern technologies.\n\nResponsibilities\n- Collaborate with multidisciplinary teams to gather requirements and translate them into actionable development tasks....",
+      "scrapedAt": "2026-12-04 03:06:19",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-VzRSS3JpYnB2Y2xfM1EtVkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbVpYVHpsSWVsOTZWa2hoZGtsNFYxRklSbFJIWkZvdGMzaHdTRTk2ZVU5WE0zVkpiVUU0Y2xWU1QxUmxkbVphTFVzNFUzQlVlRWxmWW01dGVVdEphMjlJUkVGalJGbExZekZTTUcxeFJubG9SemsxWDBKTFFTMHpjWEI0UVRsc1JtaE5WM0ZUYzJSTmIzTnVNbUp1YW5sRGVFdHBhMmhKWWs1dFZIUlhkQzFZYkdsTk5qTVNGMGw1TkZOaE9XRmZTbkZUY2pGelVWQnVjV1ZOYTBGSkdpSkJTRTR3UlRkSGRFSjJhMGxEY2xKUVIzSlVRV3BUYkRRNE5EbHVTRm94Y21SbjpkZjZkMjgwMg",
+      "profileId": "java-backend",
+      "title": "Senior Software Developer - Java, Microservices, Spring Boot",
+      "company": "Vishwa karma",
+      "location": "India",
+      "url": "https://www.shine.com/jobs/senior-software-developer-java-microservices-spring-boot/vishwa-karma/20175591",
+      "tags": [
+        "[Spring Boot]",
+        "[Java]",
+        "[Microservices]"
+      ],
+      "source": "shine",
+      "description": "The Opportunity\n\nThis role is perfect for you if you have a strong foundation in software development, particularly in Java, and are eager to work with microservices architecture. As a Senior Software Developer, you will have the chance to contribute to innovative projects that directly benefit our clients.\n\nYour Day-to-Day\n\n- Collaborate with various teams to outline, design, and implement new features that align with client needs.\n- Write clean, efficient code in Java while adhering to...",
+      "scrapedAt": "2026-12-04 03:06:19",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-eGRsT3lKX0N1NjBsS1BiRkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbDlSUjBadVdVZFFRVzFzVmtoNmFtVlBlRUpuV2pkelQyczVkWG80UjJOVmFsTnhXbmhOUTJFdFdYRmthVFYyT1dOM2RqZzBXVEF6V2tSeVducFJXRVZzVWpaUE1rRkZjVmxYVkVZeVJIRmlZakZhUTNVMGRubHdhVEZRTkdobU9YQkNhMmh1VDJwU05IbHZTSEJ2YVZaTVMyTnlSWFpNYTFOZlFsRjJhamhvVERRelJ6QVNGMGw1TkZOaE9XRmZTbkZUY2pGelVWQnVjV1ZOYTBGSkdpSkJTRTR3UlRkR09USkpRM3BQTUZnd1MzbE1ZamRMT0ZoUmVsTkRUSGhrTlVkUjoxYmVlMWQ3OQ",
+      "profileId": "java-backend",
+      "title": "Senior Java Developer - Spring Boot, Microservices, Kafka",
+      "company": "EduRun Group",
+      "location": "Indore, Madhya Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-java-developer-spring-boot-microservices-kafka-at-edurun-group-4495372188",
+      "tags": [
+        "[Spring Boot]",
+        "[Java]",
+        "[Microservices]",
+        "[REST APIs]",
+        "[PostgreSQL]",
+        "[Python / Shell]"
+      ],
+      "source": "linkedin",
+      "description": "Role Summary As a Senior Java Developer, you will play a vital role in shaping the backend systems that drive our applications. Your expertise will help ensure that our services are reliable, efficient, and scalable. You will collaborate closely with various teams to innovate and enhance our offerings. Responsibilities - Design, develop, and maintain robust microservices using Java and Spring Boot. - Collaborate with cross-functional teams to define and implement new features effectively....",
+      "scrapedAt": "2026-12-04 03:06:19",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-7a8f1d8d",
+      "profileId": "java-backend",
+      "title": "Engineering Lead – Cloud & Software (Active Secret)",
+      "company": "HYERTEK INC",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret",
+      "tags": [
+        "[Java]",
+        "[Microservices]",
+        "[PostgreSQL]",
+        "[Docker]",
+        "[React]",
+        "[Python / Shell]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: United States\n\nURL: https://www.hyertek.com\n\nDescription\nHyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies.\n\nHyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay...",
+      "scrapedAt": "2026-12-04 03:06:19",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-150f7ec1",
+      "profileId": "java-backend",
+      "title": "(EN/FR) Bilingual Application Support Engineer",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/flexspring/jobs/en-fr-bilingual-application-support-engineer",
+      "tags": [
+        "[Java Developer]"
+      ],
+      "source": "himalayas",
+      "description": "About Flexspring At Flexspring, we make HR systems work better - together.",
+      "scrapedAt": "2026-12-04 03:06:19",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-65fe738c",
+      "profileId": "full-stack",
+      "title": "Senior Database Reliability Engineer",
+      "company": "Sezzle",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer",
+      "tags": [
+        "[PostgreSQL]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Brazil, Remote\n\nThe salary range for this role is $5,000 - $9,500 per month (Gross in USD)\n\nAbout Sezzle:\n\nWith a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-278ef15b",
+      "profileId": "full-stack",
+      "title": "Senior Software Engineer",
+      "company": "Doximity",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer",
+      "tags": [
+        "[GitHub]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: San Francisco, CA or Remote (U.S.)\n\nLocation : This role is remote in the United States, Canada, or some countries in South America.\n\nVisa sponsorship is not available for this role.\n\nAt Doximity, we’re revolutionizing how doctors connect, collaborate and care for patients. As the largest medical network in the U.S., we’re empowering over a million healthcare professionals with tools that boost their knowledge and productivity. We help our members focus on what matters most...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-713dd231",
+      "profileId": "full-stack",
+      "title": "Senior Backend Engineer III (.NET)",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/m-kopa/jobs/senior-backend-engineer-iii-net-7447988155",
+      "tags": [
+        "[.NET]"
+      ],
+      "source": "himalayas",
+      "description": "Join our expanding engineering team! We're hiring a Senior Backend Engineers III to join our Asset Sales group as we scale one of the most important parts of M-KOPA's FinTech platform.",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-4ab825a2",
+      "profileId": "full-stack",
+      "title": "C# .NET Engineer",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/sumundi/jobs/c-net-engineer",
+      "tags": [
+        "[.NET]"
+      ],
+      "source": "himalayas",
+      "description": "PLEASE MAKE SURE TO READ THE ADDITIONAL INFO SECTION ABOUT THE SALARY RANGE BEFORE APPLYING!!!",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-QW9vTXhiWDFIWGlEMFhEU0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbk5TUVVGSFRpMXNaMHhNYWxoMFJFMXBWRVJsYkU0eExYcFdPUzFXYldaRWVsUnFTWEV5YWtGUk1Xd3pabFYzUmtrNFEwMXVVakpCYW5KaU4xOUtNbGxETkRoV1FUaGtaMEV4ZW1NeldGbGtRVWQ1VWw5RVdVTXRaRVI0TVRkVk0ydFdVRWRMYTJ4UFMwaEpVWE14WkZwTVYxWmhaWHBSVFVGelV6Z3lkR1ozUTNkVlJXNFNGMEpUTkZOaE5IRTRTVGN0VW5ObFRWQTRaRTkzTkVFd0dpSkJTRTR3UlRkR016QkpUbnBHZERCR1ZVaGFkVVJmTm0xMVJrZGpjRzVmZG5oUjo0ZDAyYzJmYw",
+      "profileId": "full-stack",
+      "title": "Fullstack Developer",
+      "company": "Hilti Corporation",
+      "location": "Pune, Maharashtra, India",
+      "url": "https://careers.hilti.group/en/jobs/19110-en/fullstack-developer/",
+      "tags": [
+        "[PostgreSQL]",
+        "[GitHub]"
+      ],
+      "source": "hilti careers",
+      "description": "Fullstack Developer\n\nWe are seeking a highly skilled Senior Full-Stack Developer to design, develop, and deliver scalable, highquality\ndigital solutions. The ideal candidate combines deep expertise in modern microservices architecture,\ncloud platforms, and end-to-end feature delivery, with proficiency in agentic software development and a\nstrong focus on engineering excellence, collaboration, and continuous innovation.\n\nWhat You’ll Bring\n\nBachelor’s or Master’s degree in computer science...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-R2ZLVFRDZDd6YU1UYkJvY0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVXRuWkZsd1VuTkZValU1TUVSSU1FVldaa0l4U2xGUVl6ZEJjVXhuWTBsSFprOU1ha0ozYm5KbGRXaGFNalZ3Wm1sWVJFNVJVMFJFV1VoTWRFNDRORGxwVkhKcGNGVkpiWGxwZFdkSGFIVllkMUpzVEUwdFJXWkdVbmRxVnpjeVRUVkZablZtWDNkNk5XNVRVWEJrTVZsM09XaHJlVXRzWXpjeFZXOVlZakpQTjBGMVZEUVNGMEpUTkZOaE5IRTRTVGN0VW5ObFRWQTRaRTkzTkVFd0dpSkJTRTR3UlRkSFFtUlFRV1pMVFd0dFJGZFJZMVJ5ZFhGcVNsQTVYMjlVV25kMzpkNjVjMzM1YQ",
+      "profileId": "full-stack",
+      "title": ".Net Full Stack Developer",
+      "company": "Capgemini",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://www.capgemini.com/in-en/jobs/596879-en_GB_SAPBTP",
+      "tags": [
+        "[Angular]",
+        "[.NET]",
+        "[MSSQL]",
+        "[GitHub]"
+      ],
+      "source": "capgemini",
+      "description": "Choosing Capgemini means choosing a company where you will be empowered to shape your career in the way you’d like, where you’ll be supported and inspired by a collaborative community of colleagues around the world, and where you’ll be able to reimagine what’s possible. Join us and help the world’s leading organizations unlock the value of technology and build a more sustainable, more inclusive world. Your RoleDevelop, enhance, and maintain scalable full-stack web applications using ASP.NET...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": true
+    },
+    {
+      "id": "jsearch-dnU1aGNXVTVLTTNCTzY0c0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVEpCWWxoNlNqaE9Obm96WVhFeFIycE9WV2hYVW5jelVHeDJjMlIyT0hoTWMzZGtkMjFLVVdGdGMzb3pZM3B1WDJKalUyVnNlakpPT1hGNmRGQnhZM0F6ZDFkb1pVVjRkME5MVjBaS1dXTmpYMUU1V1VwalFXMU9XVzlzWVRFMk5WbHBWVlJVYlcwd01raG9ZMmxyVUVaQ1ZscEVaRE01UmpscmJGQnNTMDl2VFRBd1ZsQVNGMEpUTkZOaE5IRTRTVGN0VW5ObFRWQTRaRTkzTkVFd0dpSkJTRTR3UlRkSU1FYzRUVEowUmxkc1l6bFRPREpmV2pSSVdFaE9OMVV6YzJkQjo5MmNiM2M3OA",
+      "profileId": "full-stack",
+      "title": "Senior Software Engineer - (Java Fullstack Angular)",
+      "company": "EPAM Systems",
+      "location": "Kochi, Keralam, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-java-fullstack-angular-at-epam-systems-4496298091",
+      "tags": [
+        "[Angular]",
+        "[PostgreSQL]"
+      ],
+      "source": "linkedin",
+      "description": "We are seeking a Senior Software Engineer with expertise in Java Fullstack development who is skilled in Angular and other cutting-edge technologies to design, build, and maintain high-quality software solutions.\n\nThis role involves working on scalable microservices-based architectures, ensuring seamless integration between front-end and back-end systems, and driving technical excellence in our processes.\n\nThis role is perfect for someone passionate about creating reliable, scalable software...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-RjlaYlZfQUhkZTFDNFY5b0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbGc0WmpseGFuSndZMkZEY2xSeFFYVkxZMVZKWVdSYVZEbDVPREpKT1hGUVR6RnZSVmx4VkhWTFZuWTFTbmxqVDBsT1YyeFlSMEpwU0ZsNWFWbGZUa2xGVGs1elpGZGxaRFkwVlVJNU9VNVFTMFpoWjJKWU1Ya3pObGxIVldwUFduZzFha1pzUjFSSFZtbzRRbmxKVEVGQlVXNDJaV05aU2xRelRVRllkMGhGVG1aRGRuRVNGMEpUTkZOaE5IRTRTVGN0VW5ObFRWQTRaRTkzTkVFd0dpSkJTRTR3UlRkRlVqTTNZVlY0VGxwUFF6WjVaMHBGYTJ0d2FFOTVUbFpIU1dWQjo4OTE5MWIyZg",
+      "profileId": "full-stack",
+      "title": "-Full Stack Developer | Zenwork Digital India | Hyderabad.",
+      "company": "Zenwork Digital",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://www.shine.com/jobs/job-full-stack-developer-zenwork-digital-india-hyderabad/zenwork-digital/20185924",
+      "tags": [
+        "[PostgreSQL]"
+      ],
+      "source": "shine",
+      "description": "Dear Candidate,\n\nWe are hiring for the below position.\n\nAbout Zenwork- https://www.zenwork.com/\n\nCompany Overview\n\nZenwork is a technology-first company transforming the landscape of Tax Automation and GRC (Governance, Risk, and Compliance). By leveraging AI-driven SaaS solutions and scalable APIs, we simplify complex tax and compliance workflows for businesses across various industries. Our mission is to enable seamless digital compliance through innovative, user-centric platforms that adapt...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-Z1hlQ0drcndfUFpxV1ZxaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV2hQV1ZwS1Z6Tk1kV2RzYzJkU09FMHlSVXRPU1ZseExYYzNkRGxEYlhNek56UmFPVTV5TFVGTk5sUjBOVEU1UkVSVGFqRndXbk0zYlVkTFIxRmtlamhYWkdwVGNqSmFOVEZ1VmxwU1JHRXhNWGd0TWpOaE5WcDNaRTFCVERRNE5rVndSRGRGYW14NFYxVlRUM3BFZFdSSU5EaGZSVFZFZGpOWmF6ZGhUR2REYTB4YVRXb1NGME5ETkZOaExVczBUalZEZHpWT2IxQjFYemQ0TFZGWkdpSkJTRTR3UlRkSGQwUnpUSE13Y3pkMGNHbDBUVEUwYzBWV2RqUnNVR3REVDA5Qjo4MTZmMTEzMA",
+      "profileId": "full-stack",
+      "title": "Java full-stack Angular development",
+      "company": "Capgemini",
+      "location": "India",
+      "url": "https://in.linkedin.com/jobs/view/java-full-stack-angular-development-at-capgemini-4498123130",
+      "tags": [
+        "[Angular]",
+        "[Azure DevOps]",
+        "[GitHub]"
+      ],
+      "source": "linkedin",
+      "description": "Choosing Capgemini means choosing a company where you will be empowered to shape your career in the way you’d like, where you’ll be supported and inspired by a collaborative community of colleagues around the world, and where you’ll be able to reimagine what’s possible. Join us and help the world’s leading organizations unlock the value of technology and build a more sustainable, more inclusive world.\n\nJob Description\n\nExperience: 4-6 Years, We are looking for a skilled Java Full Stack...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": true
+    },
+    {
+      "id": "jsearch-U2UtdUxFWjJFZ0JxQnFET0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbUp3VFVsRWNYZ3RSV2xSVlRGRWQyWlBUMjR3VEd0WlIxWTRlR294Y2pneU5UWTRSa3MyWlhNME1rSjRSRGx1TlZGdVpVeFZMVFZqYW1GSVZWVTRaV3MxU1VsRFJERllVRVowVUV4eVFYUnZURFpDT1hCWWN6ZEhMV0ZvTkRkYWVVVTJTa05QYVhsbFNrMUhiVTloTjBJMFRUSmxjWEpDUm5ab2RtNTRNbTR4Yms4elJtWVNGME5ETkZOaExVczBUalZEZHpWT2IxQjFYemQ0TFZGWkdpSkJTRTR3UlRkRlNFd3hNRkJoU1c1RWRIbEhhMGhHY1hneFdVWjJWMll5Wm1aUjo2NWUyMDYxMg",
+      "profileId": "full-stack",
+      "title": "Senior Full Stack Developer (Java & Angular)",
+      "company": "InfoBeans",
+      "location": "India (Remote)",
+      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-developer-java-angular-at-infobeans-4498117394",
+      "tags": [
+        "[Angular]"
+      ],
+      "source": "linkedin",
+      "description": "Role: Senior Full Stack Developer (Java & Angular)\n\nLocation: Indore/Pune/Remote\n\nExperience: 8+ years\n\nKey Skills: Java, Spring, JEE, Angular, JavaScript, HTML5, CSS3, GitLab CI/CD, AWS\n\nJob Description:\n\nWe are seeking a Senior Full Stack Developer with extensive experience in Java and Angular to build, maintain, and optimize scalable enterprise web applications. You will leverage modern front-end and back-end technologies, drive architectural best practices, and collaborate across teams to...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-QU83RXIyT0dOWmdBa2tIWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTF1TW1KNWJtcDZSVXRVVDJST05sbFljMXBPTFRCNmEzTXhTVGRNV2paamJEbEpNMGxFWm10QmNXMHpTakJPTUZkeVRIbFZSVEJwU0dvd2QyVTNkV3RHWWxvMmNtTnJOM295TjBSUE1ERkxWSE4xVVRCUVJHbDRWV2s0YkhObmFXSjZjSEJOU2tWMVowbGxRbFZuV21adlRYWnNXSEo1V1hWTGRrODVaMVJ0UVVodlRsa1NGME5ETkZOaExVczBUalZEZHpWT2IxQjFYemQ0TFZGWkdpSkJTRTR3UlRkRlRGVndkVTFqV0VGV1FVRmZWelJvZEdSYU1sVklkM0ZtZDJ4MzoxMWIwYWZhNA",
+      "profileId": "full-stack",
+      "title": "Java full stack with Angular",
+      "company": "Capgemini",
+      "location": "Chennai, Tamil Nadu, India",
+      "url": "https://www.capgemini.com/in-en/jobs/578769-en_GB_SAPBTP/Java%20full%20stack%20with%20Angular",
+      "tags": [
+        "[Angular]"
+      ],
+      "source": "capgemini",
+      "description": "Choosing Capgemini means choosing a company where you will be empowered to shape your career in the way you’d like, where you’ll be supported and inspired by a collaborative community of colleagues around the world, and where you’ll be able to reimagine what’s possible. Join us and help the world’s leading organizations unlock the value of technology and build a more sustainable, more inclusive world. Job DescriptionFull Stack Developer (Java + Angular)Looking for experienced, high-performing...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": true
+    },
+    {
+      "id": "jsearch-QkdQeVRIZnpPM2I3THlDV0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlphV200NFkza3hielY0V2poUFpYbE5RakZVVEdWcmN6Uk1RblptVHpGcU1teHlMVGg1WXpWblNXSTNXbmMzWlhkMFVqWk5ZVU56TkVKM01sVXdhVkJQUVdkSVMzWjZlVFowYTB0bGNWVkdVbmh2TkRNdFEzSjRkRzUzYUVSeU5GOVBNekp4WXpjNE5FOXNha1V6YmxFd2FIRmxaVmRUVWs1cFNrMVhkWGRFYlRGbWNUa1NGME5ETkZOaExVczBUalZEZHpWT2IxQjFYemQ0TFZGWkdpSkJTRTR3UlRkSWFVZElTbWxNUzJGM1FqWllMVVIyWmxScmFVbHZYMVUwYm5objowMjUyMTg3Yg",
+      "profileId": "full-stack",
+      "title": "Angular Full Stack Developer",
+      "company": "ALOIS",
+      "location": "Vadodara, Gujarat, India",
+      "url": "https://www.iitjobs.com/job/angular-full-stack-developer-vadodara-gujarat-india-alois-701867",
+      "tags": [
+        "[Angular]",
+        "[.NET]"
+      ],
+      "source": "iitjobs",
+      "description": "Key skills\nApplication Management\nDevelopment\nFull Stack .Net developer\n\nAbout the role\nNice to have\nExperience modernizing legacy Angular applications and addressing technical debt.\n\nExposure to .NET-based enterprise ecosystems\n\nExposure to Event-driven and cloud-native architectures.\n\nAzure Cloud Services, Docker, Kubernetes (AKS), CI/CD pipelines, and cloud-native application environments.\n\nExperience with Storybook/design systems and component documentation.\n\nFamiliarity with accessibility...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-LXQ1SjJRYTlKRDJmZEFtSUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVk0wZFRNMWQyeEhZWHA1VFVsalZHaFVaelp4YURoUlowdFJVRTF5V2xWTmJWTTVObXhVUkZoeGVYVnVMVk5pUW01TVlYQmlNMTlNWldkaGIwSlRWMVJRZG05dVMwNVlSMHBwTVRCbWFpMDJkV0U0YTNCR1FYcG1SVXRwT1hVeFJGQmFja010ZVRKSlVGSlBXVll6V2pKM2JpMXhVMXBsT0Uwd1VXNTRjekYxYUhreldYUVNGME5ETkZOaExVczBUalZEZHpWT2IxQjFYemQ0TFZGWkdpSkJTRTR3UlRkSGJrRlZkVFF4Y0VOb09VODVNekZCVTJacWVFeG9WbVJRVVVoUjpmOWQyMTBjNw",
+      "profileId": "full-stack",
+      "title": "Associate Full Stack Developer (Node with Angular or React)",
+      "company": "bigohtech",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://careerscan.in/jobs/associate-full-stack-developer-node-with-angular-o-bigohtech-430a38",
+      "tags": [
+        "[Angular]",
+        "[PostgreSQL]",
+        "[MSSQL]"
+      ],
+      "source": "careerscan",
+      "description": "Associate Full Stack Developer (Node with Angular or React)\n\n• Strong understanding of Node & any front-end Technology\n\n• Strong understanding of MEAN Stack.\n\n• Hands on experience in full stack in frontend & backend 1-2 years.\n\n• Strong knowledge of HTML , CSS ,RWD, Javascript and JQuery\n\n• Strong OOPS ( Object Oriented Programming ) concepts\n\n• good knowledge with browser caching , working with cookies and java scripts for faster website loads.\n\n• Mean/Mern stack Developer with hands on...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-7fff835d",
+      "profileId": "full-stack",
+      "title": "Senior Infrastructure Engineer",
+      "company": "Mercury",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer",
+      "tags": [
+        "[GitHub]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n\nImagine being a pioneer, venturing through the uncharted territories of the cloud. You're not just navigating; you're shaping the landscape, constructing robust architectures that withstand the tests of time and scale. At Mercury, your mission, should you choose to accept it, is to help steer our cloud infrastructure into the future. We are building ephemeral environments in Kubernetes...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-52131a58",
+      "profileId": "full-stack",
+      "title": "Founding Mobile Software Engineer",
+      "company": "SentiLink",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: United States\n\nSentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details.\nAt SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-40747a45",
+      "profileId": "full-stack",
+      "title": "Senior Legal Counsel, Privacy",
+      "company": "DuckDuckGo",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/duckduckgo-senior-legal-counsel-privacy",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: United States (Remote)\n\nWho We Are\nHi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, our annual revenue is in the hundreds of millions USD and millions use our browser on Mac , Windows , iOS , and Android , our search engine , and the DuckDuckGo subscription . We also offer private, useful, and optional AI, including Duck.ai , which lets you chat privately...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-14bfc8bb",
+      "profileId": "full-stack",
+      "title": "Solution Engineer",
+      "company": "Snowflake",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/snowflake-solution-engineer",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: AR-Argentina-Remote\n\nAt Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-36b3ae61",
+      "profileId": "full-stack",
+      "title": "Lead Forward Deployed Engineer",
+      "company": "Bounteous",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Frisco, TX\n\nBounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-7a8f1d8d",
+      "profileId": "full-stack",
+      "title": "Engineering Lead – Cloud & Software (Active Secret)",
+      "company": "HYERTEK INC",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret",
+      "tags": [
+        "[Angular]",
+        "[.NET]",
+        "[PostgreSQL]",
+        "[MSSQL]",
+        "[Azure DevOps]",
+        "[GitHub]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: United States\n\nURL: https://www.hyertek.com\n\nDescription\nHyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies.\n\nHyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay...",
+      "scrapedAt": "2026-12-04 03:06:04",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-RGdIenBEUGZKWnA5eFdOZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVXQyWWtRMlduaGFjbmxaVlhkalZ6aHBTRkJXTkVKSGVHWldhVmw0T0UxdlVtcGFkRjlaVkhKaGJVNVFTalJyVm5oVVFrTk5WRE5aT0RGVGNsOTFXVVZNV2xoSGRHZGpabG93YkdreE1sbHVTMGx3UzB0WU5uWnRjak5IT0V4dmFrMWpZVjlhUzBkTWNEazBWV3BLZEhkcmJXeFdjVTFOYTNGNFR6RndiMUk1ZG1OMlJ6VVNGemxUTUZOaE9XRkxTbG95ZVhaeU1GQXlaa2MwYTFFMEdpSkJTRTR3UlRkSVEzQlBjMnB2ZHprelp6UjNVMnM1VkVwSVpUbGFWMHRLVDFaMzpiNTZiYjYzNA",
+      "profileId": "power-platform",
+      "title": "Microsoft Power Automate Developer",
+      "company": "Zorba AI",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/microsoft-power-automate-developer-at-zorba-ai-4496623794",
+      "tags": [
+        "[Power Automate]",
+        "[SharePoint Online]",
+        "[M365 / PL-400]",
+        "[Dynamics 365]"
+      ],
+      "source": "linkedin",
+      "description": "We are looking for a skilled Microsoft Power Automate Developer with hands-on experience in Microsoft Power Platform to design, develop, and implement automation solutions that streamline business processes and improve operational efficiency.\n\nKey Responsibilities\n\nDesign, develop, and deploy workflows using Power Automate Cloud Flows and Desktop Flows.\n\nDevelop automation solutions using Power Apps and Power Automate.\n\nIntegrate applications such as SharePoint, Microsoft Teams, Outlook...",
+      "scrapedAt": "2026-12-04 03:05:36",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-ejdVRlVJcnB2NmI1eXZ6Y0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVGxUVTA5RmJtVjZORFJ5YjNSM2RsUjRYekJmT0Y5d1ZGOHdTMlUzU0hsQk1VaE9YemRKTXpKTE5FSlJXVmd4YmpsQk4wMXFkVkV3YUd4VFIxcExaR3cyVEZoSmFHNVJMVTVXYTJ4R1ZrUlViRWh4VkZwYWFVVnBNVFoxTlVKc1oySjJVRkkzUXpsSlFYbHdielpDYUdOV0xWQXlOM0oxV21sNmVGSnJXbkpUZDFOMllYSVNGemxUTUZOaE9XRkxTbG95ZVhaeU1GQXlaa2MwYTFFMEdpSkJTRTR3UlRkR016VldiWE51V1doUFFrMU5VblZqYTI1ME1tbGhVREpqU3kxMzozYzhlOTA5ZA",
+      "profileId": "power-platform",
+      "title": "Senior Powerapps Developer",
+      "company": "Chimera Technologies Pte Ltd",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.shine.com/jobs/senior-powerapps-developer/chimera-technologies-pte-ltd/20181606",
+      "tags": [
+        "[Canvas Apps]",
+        "[Power Automate]",
+        "[SharePoint Online]",
+        "[M365 / PL-400]",
+        "[Copilot Studio]",
+        "[Model-Driven]"
+      ],
+      "source": "shine",
+      "description": "Chimera Technologies Pte Ltd in Bengaluru seeks a Senior Power Platform Developer to design and build enterprise Power Platform solutions. You will lead Canvas and Model-Driven apps, Data verse data models, and complex Power Automate flows while integrating REST APIs and SharePoint to enable scalable business outcomes.\n\nThe role emphasizes hands-on development, independent work, and collaboration with analysts, QA, architects, and PMs to translate business needs into robust Power...",
+      "scrapedAt": "2026-12-04 03:05:36",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-VzZIS2dLaVp1LTg4eGIwOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWFJUTUZWblVXUnBXVzAzY1hWU01rdHBVbTFsY3pCb2FtdEpOMWhPTUhCVmNGSjBhMUZWTm1aNmFUaFVkVEkwYnpaUFNDMWxNMTlpZGs1WlUybGxNR2c1YzBkUFRUUmFkbkJWYnpKS1ZHZG1hRmRVUjJadGJ6ZHRlRmhQVVZRdGVrVkxVVzlqU2xKb1MxOWliMHd0ZEVoR1oxVmFTVmR5TkVGVFJGTTRUelE0V0ZKUFZua1NGeTFETUZOaE5DMU9TRjlZWVhCMFVWQjFZekozTmxFNEdpSkJTRTR3UlRkRk1HaDBTMUJhZDBkdFNFbzNiR3c0WWt0ck5IRkxXSGhrUzBSQjoxMDQwZjQ2Zg",
+      "profileId": "power-platform",
+      "title": "WaferWire Cloud Technology Solutions - Power Platform Support Engineer",
+      "company": "WAFERWIRE TECHNOLOGY SOLUTIONS PRIVATE LIMITED",
+      "location": "Madhavaram, Telangana, India",
+      "url": "https://in.talent.com/view?id=648773681923686643",
+      "tags": [
+        "[Canvas Apps]",
+        "[Power Automate]",
+        "[Dataverse]",
+        "[M365 / PL-400]",
+        "[Model-Driven]",
+        "[Dynamics 365]"
+      ],
+      "source": "talent.com",
+      "description": "About the Role/Project:\n\nWe are looking for a Power Platform Support Engineer to support enterprise customers in troubleshooting and resolving technical issues related to Microsoft Power Platform, including Power Apps, Power Automate, Dataverse, and Dynamics 365 CE integrations.\n\nThe role involves technical troubleshooting, root cause analysis, customer communication, and collaboration with engineering teams in an SLA-driven support Own and resolve customer support cases related to Power Apps...",
+      "scrapedAt": "2026-12-04 03:05:36",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-aVlNbDhnUGs5c3kxd0VrN0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZblZKTlZWSk5tTTVVakUwUzNGb2RsYzBPRFprUTBaRFlYZ3hXSFo0VjJOWWExWkdURVp3UnprNFEyMDBNMjluUWtSRlYyb3hNVEJ6WjJ4VVIydHBlRnBDV2pOVk0xZ3RNVmd0U0c1NE1EZE5abUZpY0hOa2FtZFhjWFpNVjNsVk9IbHFXRWRZUm0xck5GRXdUakJPUkhGWlRsZEJUMGg0ZVVKR1NuZzJjbGRKT1ZkeGIxQVNGeTFETUZOaE5DMU9TRjlZWVhCMFVWQjFZekozTmxFNEdpSkJTRTR3UlRkSWRrNU5UbGxrTFZkMGNWRkRORzFVV1VsbmRWSmtSVlZ5UlZwUjpiNTM1M2M2Zg",
+      "profileId": "power-platform",
+      "title": "Senior Power Platform Technical Lead",
+      "company": "Altran Technologies",
+      "location": "India",
+      "url": "https://lucohire.com/jobs/senior-power-platform-technical-lead-hitechparkodesa-563610",
+      "tags": [
+        "[Power Automate]",
+        "[Dataverse]",
+        "[M365 / PL-400]",
+        "[Model-Driven]"
+      ],
+      "source": "freelancers on lucohire",
+      "description": "At Capgemini Engineering, the world leader in engineering services, we bring together a global team of engineers, scientists, and architects to help the world's most innovative companies unleash their potential. From autonomous cars to life-saving robots, our digital and software technology experts think outside the box as they provide unique R&D and engineering services across all industries. Join us for a career full of opportunities. Where you can make a difference. Where no two days are the...",
+      "scrapedAt": "2026-12-04 03:05:36",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-7a8f1d8d",
+      "profileId": "power-platform",
+      "title": "Engineering Lead – Cloud & Software (Active Secret)",
+      "company": "HYERTEK INC",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret",
+      "tags": [
+        "[Dataverse]",
+        "[M365 / PL-400]",
+        "[Dynamics 365]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: United States\n\nURL: https://www.hyertek.com\n\nDescription\nHyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies.\n\nHyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay...",
+      "scrapedAt": "2026-12-04 03:05:36",
+      "dateGroup": "2026-12-04",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
       "id": "jsearch-SERsNjdhQlVhaklWQy1jUUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakZyZEZoUGRtMDJObWcxVkZobFEzTkhhMk00V1VsbllrMVdRWHBCU1hGTWVIcDBaa1o0ZVc1dk4yRTBTRWRVZW5VM2EyTlNXV0Y1TmxOeE9GVkpOSGhvVTJnemIzaFZVVVJPY0ZWc1lXRkNORWgzTUdkbVNVcGtlV013YjI5V1RFdHRlbU5IZUZCeFEzQXphbXRuYVZWV1FrMDRlV3B1UTBocWNHVTFObWxFV2t3dE1IY1NGM001ZDFGaExVZHBURTB5YlhaeU1GQXlUamM1Y1VGSkdpSkJTRTR3UlRkR2NubEtZWGw1ZHpaSGRVOXNURFF3YjFKS09VNHdTMkV6YUVkUjo5MTRmZTgxNg",
       "profileId": "plsql-developer",
       "title": "Associate/Senior Associate, PL/SQL Developer, Wealth Management Technology",
@@ -12608,10 +14294,10 @@
         "[CI/CD & Git]"
       ],
       "source": "linkedin",
-      "description": "Business Function\n\nGroup Technology and Operations (T&O) enables and empowers the bank with an efficient, nimble and resilient infrastructure through a strategic focus on productivity, quality & control, technology, people capability and innovation. In Group T&O, we manage the majority of the Bank's operational processes and inspire to delight our business partners through our multiple banking delivery channels.\n\nWealth Management Technology\n\nAs leaders in financial technology, we architect...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:06:31",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -12628,10 +14314,10 @@
         "[React]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: United States\n\nBounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:06:18",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -12646,10 +14332,10 @@
         "[Java]"
       ],
       "source": "himalayas",
-      "description": "Muito prazer, Sympla A maior e melhor plataforma de ingressos do Brasil!",
+      "description": "",
       "scrapedAt": "2026-12-03 03:06:18",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -12666,10 +14352,10 @@
         "[Docker]"
       ],
       "source": "linkedin",
-      "description": "About the Role As a Senior Fullstack Developer, you will play a crucial role in shaping our digital landscape. Your expertise will directly influence the development of cutting-edge applications that enhance user experiences and meet client demands. What You'll Do - Collaborate with multidisciplinary teams to outline, design, and launch innovative features. - Create and uphold high-quality software solutions using Java along with the Spring Framework. - Architect and implement microservices to...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:06:18",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -12687,10 +14373,10 @@
         "[Microservices]"
       ],
       "source": "linkedin",
-      "description": "We are looking for a Senior Java Developer to build and maintain backend Java and Spring Boot services that keep advertiser billing accounts accurate and in sync across systems.\n\nThe mandatory requirements are GraphQL with Netflix DGS or the Apollo Java client, Spring Data JPA with MySQL or Aurora, 4+ years of backend development with Java and Spring Boot, and event-driven systems with SQS, Kafka, or RabbitMQ.\n\nRECRUITMENT PROCESS\n1. Application — Share a few details about your experience and...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:06:18",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -12705,10 +14391,10 @@
         "[Java]"
       ],
       "source": "linkedin",
-      "description": "Experience: 5 - 20 years\n\nMax Experience: 20\n\nKindly note this is not a AI Engineer positions. We are looking for Java Engineers who has used AI Agents creation for Java development",
+      "description": "",
       "scrapedAt": "2026-12-03 03:06:18",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -12726,10 +14412,10 @@
         "[PostgreSQL]"
       ],
       "source": "iitjobs",
-      "description": "You will design, develop, and maintain scalable backend applications using Java and Spring Boot.\n\nThis role is on-site.\nResponsibilities\n• Build and maintain RESTful APIs to support frontend requirements and service integrations.\n• Optimize application performance and address scalability concerns.\n• Collaborate with frontend developers, database engineers, and QA teams to deliver solutions.\n• Participate in code reviews, unit testing, and debugging to ensure application stability.\n• Write...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:06:18",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -12747,10 +14433,10 @@
         "[React]"
       ],
       "source": "shine",
-      "description": "What This Job Is\nThis role as a Senior Java Developer has a significant impact on the success of our software projects, ensuring the delivery of high-performance applications that meet client specifications and industry standards.\n\nWhat You Will Own\n- Develop and maintain robust applications using Java and Spring Boot.\n- Design and implement microservices architecture to improve scalability and efficiency.\n- Collaborate with front-end developers to seamlessly integrate React.js components with...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:06:18",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -12768,10 +14454,10 @@
         "[Python / Shell]"
       ],
       "source": "foundit",
-      "description": "Location: Pune\n\nExperience: 7–11 Years\n\nAbout The Role\n\nWe are seeking a Lead Engineer / Architect with strong expertise in Java 17, Spring Boot, Python, and AI/LLM engineering to design and build scalable enterprise applications. The role emphasizes AI agents, Model Context Protocol (MCP), vector databases, and graph databases, alongside distributed systems and solution architecture. The candidate will provide hands-on technical leadership and drive architecture decisions for secure...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:06:18",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -12790,10 +14476,10 @@
         "[GitHub]"
       ],
       "source": "linkedin",
-      "description": "Experience: 8–10 Years\n\nLocation: Chennai\n\nWork Mode: Work from Office (WFO) with Options for a few days to WFH.\n\nPreference: Immediate joiners / Short notice candidates\n\nKey Skills Required\n• Strong hands-on expertise in .NET Core, C# and ASP.NET.\n• Angular 13+, JavaScript, HTML, CSS/SCSS.\n• SQL Server – Database design, complex queries and performance optimization.\n• REST APIs, Microservices and Node.js exposure.\n• Telerik / Kendo UI.\n• Microsoft Azure – AKS, API Management, App Services, Key...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:58",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -12812,10 +14498,10 @@
         "[GitHub]"
       ],
       "source": "linkedin",
-      "description": "Full Stack Developer – Experienced\n\nLocation: Hyderabad, Telangana\n\nCompany: Harmony United Medsolutions Pvt. Ltd. (HUMS)\n\nExperience: Minimum 3 Years\n\nEmployment Type: Full-Time\n\nAbout Us\n\nHarmony United Medsolutions Pvt. Ltd. (HUMS) is a dynamic and innovative company dedicated to revolutionizing the healthcare industry. With over 10 plus years of experience, HUMS provides end-to-end healthcare management services, including medical billing, A.R. management, and technology-driven healthcare...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:58",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -12830,10 +14516,10 @@
         "[PostgreSQL]"
       ],
       "source": "zimmer biomet careers",
-      "description": "At Zimmer Biomet, we believe in pushing the boundaries of innovation and driving our mission forward. As a global medical technology leader for nearly 100 years, a patient’s mobility is enhanced by a Zimmer Biomet product or technology every 8 seconds.\n\nAs a Zimmer Biomet team member, you will share in our commitment to providing mobility and renewed life to people around the world. To support our talent team, we focus on development opportunities, robust employee resource groups (ERGs), a...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:58",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -12849,10 +14535,10 @@
         "[GitHub]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote United Kingdom\n\nBeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio.\n\nOur culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself.\n\nThe Role\n\nAs a Senior Software Development...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:58",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": true
     },
@@ -12867,10 +14553,10 @@
         "[.NET]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote\n\nAbout Carrot:\n\nCarrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:58",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -12885,10 +14571,10 @@
         "[GitHub]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: United States\n\nBounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:58",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -12903,10 +14589,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: United States\n\nURL: https://accorafederal.com\n\nDescription\nSenior DevSecOps Engineer\n\nAt Accora, we foster and embrace a distinct set of values that we live by and instill in all aspects of our organization: dedication, commitment, partnership, trust, and recognition. We have incorporated these values into successful delivery for our customers since 1988. B&A believes in ensuring its employees feel deeply connected to Accora, recognizing successes and hard work, and providing...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:58",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -12921,10 +14607,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: United States\n\nURL: https://careers.safely-you.com\n\n*CANDIDATES MUST BE LOCATED IN THE UNITED STATES**\nAbout SafelyYou\nSafelyYou’s passionate mission is to empower safer, more person-centered care across senior living through world-leading AI, industry-changing hardware, and remote expert clinicians, significantly improving outcomes for residents while increasing peace of mind for families and reducing costs for communities.\n\nOriginating in 2015 as the doctoral research of CEO...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:58",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -12939,10 +14625,10 @@
         "[GitHub]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Canada, CA\n\nSenior Full Stack Engineer\n\nAbout Viamo\n\nMobile technology is revolutionizing how organizations engage with their end users. More than 96% of the world’s population has access to a mobile phone, meaning it is now possible to reach nearly every single person on the planet . Yet 3 billion people living in emerging markets still lack access to relevant, timely, and engaging information in their local languages, and their voices remain underheard. The organizations that...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:58",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -12957,10 +14643,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: India\n\nAnovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical support, helpdesk and multilingual support services. With over 200 professional experts across the globe, we service some of the world's most successful Fortune 500 and Fortune 1000 companies.\nAbout the Role\nAnovia...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:58",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -12975,10 +14661,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: San Antonio, TX\n\nWe are currently looking for a Senior Backend Engineer for a 100% remote position on a large federal government healthcare technology project. This role will support the design, development, and modernization of enterprise backend services, APIs, and integration solutions that enable secure, scalable, and maintainable healthcare applications. The engineer will collaborate closely with architects, product owners, QA teams, and DevSecOps personnel to deliver...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:58",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -12994,10 +14680,10 @@
         "[M365 / PL-400]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: India\n\nAnovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical support, helpdesk and multilingual support services. With over 200 professional experts across the globe, we service some of the world's most successful Fortune 500 and Fortune 1000 companies.\nAbout the Role\nAnovia...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:33",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -13013,10 +14699,10 @@
         "[M365 / PL-400]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Pune, IN\n\nAbout The Opportunity\nThis position supports both traditional Citrix-based VDI environments and the organization's transition toward cloud-based VDI and Desktop-as-a-Service (DaaS) platforms, including Dizzion and IBM Cloud. The role requires a strong understanding of endpoint devices, virtual desktops, cloud infrastructure, Microsoft 365, identity management, networking, user profiles, printing, and legal-industry applications to deliver a reliable end-user computing...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:33",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -13037,10 +14723,10 @@
         "[Power Pages]"
       ],
       "source": "aecom jobs",
-      "description": "Company Description\n\nWork with Us. Change the World.\n\nAt AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations.\n\nThere has never been a better time to be at AECOM. With accelerating...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:33",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13062,10 +14748,10 @@
         "[Dynamics 365]"
       ],
       "source": "linkedin",
-      "description": "• Experience: 4–6 years.\n• Type: Full-time.\n• Work model: Hybrid. Three days a week in the Bangalore office is mandatory.\n• Job Location: Bangalore.\n\nWhy join us:\n\nJoin our global Corporate Business Analytics & Automation team. You'll help shape how the organisation uses low-code and AI agents to automate processes and improve decisions, working with stakeholders across India and Europe.\n\nThe Role:\n\nAs a Project Lead, you'll own Power Platform and AI agent solutions from the initial idea...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:33",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13087,10 +14773,10 @@
         "[Dynamics 365]"
       ],
       "source": "foundit",
-      "description": "About Persistent\n\nWe are an AI-led, platform-driven Digital Engineering and Enterprise Modernization partner, combining deep technical expertise and industry experience to help our clients anticipate what's next. Our offerings and proven solutions create a unique competitive advantage for our clients by giving them the power to see beyond and rise above. We work with many industry-leading organizations across the world, including 18 of the Fortune 50 companies, 7 of the 10 top US banks, 9 of...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:33",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13109,10 +14795,10 @@
         "[Model-Driven]"
       ],
       "source": "bebee",
-      "description": "Design, develop, and deploy Microsoft Copilot Studio agents, including Topics, Instructions, Knowledge Sources, Actions, and Orchestration.\n\nBuild and maintain Power Apps (Canvas and Model-Driven Apps) and Power Automate cloud flows to meet business requirements.\n\nDevelop and manage Microsoft Dataverse components, including tables, relationships, business rules, and security models.\n\nIntegrate Copilot agents and Power Platform solutions with enterprise applications using REST APIs...",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:33",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13127,10 +14813,10 @@
         "[Dynamics 365]"
       ],
       "source": "himalayas",
-      "description": "Are you Dynamics 365 Customer Engagement expert? We are looking for a professional and engaging Dynamics 365 Customer Engagement Functional Consultantfor our Data & Dynamics team to be located across Canada!",
+      "description": "",
       "scrapedAt": "2026-12-03 03:05:33",
       "dateGroup": "2026-12-03",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -13149,7 +14835,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:57",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 2, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -13168,7 +14854,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:57",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13188,7 +14874,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:57",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13213,7 +14899,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:39",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13238,7 +14924,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:39",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13259,7 +14945,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:39",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13278,7 +14964,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:39",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 2, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -13296,7 +14982,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -13314,7 +15000,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -13332,7 +15018,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13350,7 +15036,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "remote",
       "isTargetCompany": true
     },
@@ -13370,7 +15056,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13389,7 +15075,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13407,7 +15093,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13425,7 +15111,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13446,7 +15132,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13464,7 +15150,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13483,7 +15169,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": true
     },
@@ -13501,7 +15187,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13519,7 +15205,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -13537,7 +15223,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -13555,7 +15241,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -13570,10 +15256,10 @@
         "[PostgreSQL]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote - USA\n\nClover is reinventing health insurance by working to keep people healthier.\n\nWe value diversity — in backgrounds and in experiences. Healthcare is a universal concern, and we need people from all backgrounds and swaths of life to help build the future of healthcare. Clover's engineering team is empathetic, caring, and supportive. We are deliberate and self-reflective about the engineering team and culture that we are building, seeking engineers that are not only...",
+      "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -13588,10 +15274,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Overland Park, KS, United States\n\nCompany Description\nAt EVERSANA, we are proud to be certified as a Great Place to Work across the globe. We’re fueled by our vision to create a healthier world. How? Our global team of more than 7,000 employees is committed to creating and delivering next-generation commercialization services to the life sciences industry. We are grounded in our cultural beliefs and serve more than 650 clients ranging from innovative biotech start-ups to...",
+      "description": "",
       "scrapedAt": "2026-12-02 03:06:18",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -13609,7 +15295,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:05:42",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13632,7 +15318,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:05:42",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -13650,7 +15336,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:05:42",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -13668,7 +15354,7 @@
       "description": "",
       "scrapedAt": "2026-12-02 03:05:42",
       "dateGroup": "2026-12-02",
-      "dateLabel": "Yesterday",
+      "dateLabel": "Dec 2, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
