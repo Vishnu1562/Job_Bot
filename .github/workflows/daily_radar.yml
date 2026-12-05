@@ -1,7 +1,7 @@
 name: Multi-Profile Job Radar
 
 on:
-  workflow_dispatch: # Punctual daily trigger via external webhook (cron-job.org at 8:35 AM IST) & manual UI runs
+  workflow_dispatch: # Punctual 3x/week trigger (Mon/Wed/Fri at 8:35 AM IST) via external webhook (cron-job.org) & manual UI runs
     inputs:
       force_dispatch:
         description: 'Force email dispatch even if already sent today'

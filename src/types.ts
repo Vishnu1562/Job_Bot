@@ -39,6 +39,7 @@ export interface JobProfile {
   name: string;
   candidateName?: string;
   recipientEmail: string;
+  paused?: boolean;
   experience?: ExperienceConfig;
   queryTerms: string[];
   keywords: (string | RegExp)[];

@@ -639,6 +639,28 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 - **Expected Result**: External companion applications (such as `Interview-Prep-Hub`) can fetch live Job Radar profile definitions and skill tags over HTTPS without duplicating profile registries.
 - **Final State**: Clean, static JSON metadata bridge persisted in `docs/profiles.json`.
 
+#### [HF-065] Paused Profiles (`java-backend`, `plsql-developer`) Retained in Registry & Web Portal
+- **Preconditions**: `getProfiles()` loads all 4 profiles (`power-platform`, `full-stack`, `java-backend`, `plsql-developer`), with `java-backend` and `plsql-developer` configured with `paused: true` and `power-platform` and `full-stack` active (`paused` falsy).
+- **Action**:
+  1. Pipeline iterates over `getProfiles()` on an active run day.
+  2. Active profiles (`power-platform`, `full-stack`) execute scraping (`fetchJobsForProfile`), DB queue updates, and digest dispatch.
+  3. Paused profiles (`java-backend`, `plsql-developer`) skip scraping, DB queue mutations/expiry/pruning, and email dispatch.
+  4. `generateWebPortal(db, profiles, 'docs')` executes with the full `profiles` array.
+- **Expected Result**: Zero JSearch/scraper API calls and zero emails are sent for `java-backend` and `plsql-developer`, while both profiles and their existing cached jobs remain visible in `docs/index.html`, `docs/jobs.json`, and `docs/profiles.json`.
+- **Final State**: RapidAPI quota is conserved for active profiles without removing or hiding paused profiles from the Web Portal.
+
+#### [HF-066] 3-Days-a-Week IST Schedule Guard (Monday, Wednesday, Friday)
+- **Preconditions**: Current timestamp resolves to Monday, Wednesday, or Friday in `Asia/Kolkata` (IST), and `isForceDispatch` is `false`.
+- **Action**: Schedule guard evaluates `shouldExecuteRadarRun(now, { isForceDispatch })`.
+- **Expected Result**: Guard allows pipeline execution (`shouldRun: true`, `istWeekday` is `'Mon'`, `'Wed'`, or `'Fri'`), proceeding to active profile scraping and digest dispatch.
+- **Final State**: Job Radar executes on Mon, Wed, and Fri IST (~52 JSearch API calls/month across 2 active profiles).
+
+#### [HF-067] Manual Override (`--force-dispatch` / `FORCE_DISPATCH=true`) on Off-Days
+- **Preconditions**: Current timestamp resolves to an off-day (Tuesday, Thursday, Saturday, or Sunday in IST), and `isForceDispatch` is `true` (via `--force-dispatch` CLI flag or `FORCE_DISPATCH=true`).
+- **Action**: Pipeline checks schedule guard and executes profile loop.
+- **Expected Result**: Schedule guard permits execution (`shouldRun: true`, `reason: 'force-dispatch'`); active profiles (`power-platform`, `full-stack`) scrape and dispatch normally, while `paused: true` profiles (`java-backend`, `plsql-developer`) remain skipped.
+- **Final State**: Operators can manually trigger active profiles on any day without waking paused profiles.
+
 ---
 
 ### Negative Flows
@@ -711,6 +733,12 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 - **Action**: User presses Escape key or clicks anywhere on dark backdrop overlay.
 - **Expected Result**: Drawer smoothly dismisses and unfreezes body scroll without throwing JavaScript runtime errors.
 - **Final State**: Robust modal state lifecycle.
+
+#### [NF-012] Off-Day Schedule Skip Without Quota Consumption
+- **Preconditions**: Current timestamp resolves to Tuesday, Thursday, Saturday, or Sunday in IST, and `isForceDispatch` is `false`.
+- **Action**: Pipeline evaluates schedule guard at startup.
+- **Expected Result**: Guard returns `shouldRun: false`; pipeline logs clear skip reason (`[ScheduleGuard] ...`), performs zero scraper/JSearch HTTP requests, sends zero emails, does not mutate `jobs.db`, and exits cleanly with status `0`.
+- **Final State**: Zero RapidAPI/SMTP usage on unscheduled days even if an external cron triggers daily.
 
 ---
 
@@ -894,6 +922,20 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 - **Expected Result**: Zero PII or private company exclusions leak into `docs/profiles.json`, while `skillTags` are consistently formatted.
 - **Final State**: Safe, privacy-compliant public profile JSON export.
 
+#### [EC-028] IST Midnight / UTC Boundary Day-of-Week Resolution
+- **Preconditions**: UTC timestamp straddles the IST (`UTC+5:30`) midnight boundary:
+  - Sunday `20:00:00Z` = Monday `01:30:00 IST` (scheduled run day).
+  - Monday `19:00:00Z` = Tuesday `00:30:00 IST` (off-day).
+- **Action**: Schedule guard resolves weekday using `Asia/Kolkata` timezone.
+- **Expected Result**: `2026-12-06T20:00:00Z` evaluates as `'Mon'` (`shouldRun: true`), and `2026-12-07T19:00:00Z` evaluates as `'Tue'` (`shouldRun: false`).
+- **Final State**: GitHub Actions UTC runners always adhere accurately to IST calendar days.
+
+#### [EC-029] All Profiles Paused Graceful Portal-Only Completion
+- **Preconditions**: Every profile passed to pipeline execution has `paused: true` on a scheduled run day.
+- **Action**: Pipeline runs profile loop and portal generation.
+- **Expected Result**: Scraper and mailer callbacks are invoked `0` times, no errors are thrown, and `generateWebPortal` still produces valid portal output for all profiles.
+- **Final State**: Graceful zero-scrape execution without breaking portal generation.
+
 ---
 
 ### Validation Rules
@@ -928,3 +970,4 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 - `REG-002`: Multi-profile pipeline execution across all configured profiles (Power Platform, Full Stack, Java Backend) maintains independent deduplication state.
 - `REG-003`: Modular Domain Architecture & Explicit Naming: Codebase is organized into clean domain modules (`src/profiles/`, `src/scrapers/`, `src/filters/`, `src/email/`, `src/db/`) with self-describing filenames (`profileRegistry.ts`, `powerPlatformProfile.ts`, `fullStackProfile.ts`, `javaBackendProfile.ts`, `scraperCoordinator.ts`, `jobDatabase.ts`, `emailTemplate.ts`, etc.) and zero duplicate wrapper files. All test suites, CLI entry points, and workflows run with 100% test coverage and zero TypeScript resolution errors.
 - `REG-004`: Centralized API Endpoints & Feeds Registry: All external job board APIs (JSearch, Adzuna India, Remotive, Jobicy, Arbeitnow, RemoteOK) and RSS feeds (WeWorkRemotely, Himalayas, NoDesk) are centralized in `src/constants/apiEndpoints.ts` for unified maintainability. Workflow is named `Multi-Profile Job Radar`.
+- `REG-005`: Paused Profile Integrity: Pausing `java-backend` and `plsql-developer` must preserve their profile definitions, matcher/skill-tagger rules, recipient resolution, and historical Web Portal presence without breaking any existing profile or portal tests.

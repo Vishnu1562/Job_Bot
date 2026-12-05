@@ -13,6 +13,7 @@ export function getPlsqlProfile(
     name: 'PL/SQL Developer Job Radar',
     candidateName: 'Minnu',
     recipientEmail: resolveProfileRecipients(defaultRecipient, profileRecipient),
+    paused: true,
     excludedCompanies: [/(?:^|\b)(?:cognizant|cts)(?:\b|$)/i],
     excludedTitleKeywords: [
       'magento',

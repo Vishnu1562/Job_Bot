@@ -12,6 +12,7 @@ export function getJavaBackendProfile(
     name: 'Java & Spring Boot Developer Job Radar',
     candidateName: 'Aswin',
     recipientEmail: resolveProfileRecipients(defaultRecipient, env.RECIPIENT_EMAIL_JAVA),
+    paused: true,
     excludedCompanies: [/(?:^|\b)(?:tcs|tata\s*consultancy(?:\s*services)?)(?:\b|$)/i],
     excludedTitleKeywords: [
       'magento',
