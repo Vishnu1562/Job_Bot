@@ -88,6 +88,79 @@ export function isJobMatchingProfile(job: RawJobListing, profile: JobProfile): b
     return hasPlsqlCore;
   }
 
+  // For Financial Analyst & Audit Support, require finance/audit role title + finance domain context and block coding roles
+  if (profile.id === 'financial-analyst') {
+    const isCodingOrEngineeringTitle =
+      titleLower.includes('developer') ||
+      titleLower.includes('engineer') ||
+      titleLower.includes('programmer') ||
+      titleLower.includes('architect') ||
+      titleLower.includes('devops') ||
+      titleLower.includes('sre');
+
+    if (isCodingOrEngineeringTitle) return false;
+
+    const isFinanceOrAuditTitle =
+      titleLower.includes('financial') ||
+      titleLower.includes('finance') ||
+      titleLower.includes('audit') ||
+      titleLower.includes('assurance') ||
+      titleLower.includes('accounts') ||
+      titleLower.includes('accounting') ||
+      titleLower.includes('fp&a') ||
+      titleLower.includes('fpa') ||
+      titleLower.includes('treasury') ||
+      titleLower.includes('reconciliation') ||
+      titleLower.includes('payroll') ||
+      /\btax\b/i.test(titleLower) ||
+      titleLower.includes('equity') ||
+      titleLower.includes('investment') ||
+      titleLower.includes('fund') ||
+      titleLower.includes('valuation') ||
+      titleLower.includes('credit analyst') ||
+      titleLower.includes('risk analyst') ||
+      titleLower.includes('business analyst') ||
+      titleLower.includes('reporting analyst') ||
+      titleLower.includes('operations analyst');
+
+    if (!isFinanceOrAuditTitle) return false;
+
+    const financeDomainTerms = [
+      'financial',
+      'finance',
+      'audit',
+      'assurance',
+      'accounting',
+      'reconciliation',
+      'cash flow',
+      'tally',
+      'payroll',
+      'fp&a',
+      'fpa',
+      'p&l',
+      'balance sheet',
+      'general ledger',
+      'accounts payable',
+      'accounts receivable',
+      'valuation',
+      'mutual fund',
+      'nism',
+      'treasury',
+      'fund accounting',
+      'taxation',
+      'gst',
+      'tds',
+      'budgeting',
+      'forecasting',
+      'equity research',
+      'structured finance',
+      'statutory',
+      'compliance'
+    ];
+
+    return financeDomainTerms.some((term) => combined.includes(term));
+  }
+
   // Standard matching for other profiles
   return profile.keywords.some((kw) => {
     if (typeof kw === 'string') {

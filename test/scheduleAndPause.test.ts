@@ -10,18 +10,20 @@ import type { Job, JobProfile } from '../src/types.ts';
 
 describe('[HF-065, HF-066, HF-067, NF-012, EC-028, EC-029, REG-005] Paused Profiles & 3-Day IST Schedule Guard', () => {
   describe('[HF-065, REG-005] Profile Pause Configuration & Registry Preservation', () => {
-    it('keeps all 4 profiles in getProfiles() while marking java-backend and plsql-developer as paused (HF-065)', () => {
+    it('keeps all 5 profiles in getProfiles() while marking java-backend and plsql-developer as paused (HF-065, REG-006)', () => {
       const profiles = getProfiles({ RECIPIENT_EMAIL: 'test@example.com' });
-      assert.strictEqual(profiles.length, 4, 'All 4 profiles must remain registered');
+      assert.strictEqual(profiles.length, 5, 'All 5 profiles must remain registered');
 
       const pp = profiles.find((p) => p.id === 'power-platform');
       const fsProfile = profiles.find((p) => p.id === 'full-stack');
       const java = profiles.find((p) => p.id === 'java-backend');
       const plsql = profiles.find((p) => p.id === 'plsql-developer');
+      const finance = profiles.find((p) => p.id === 'financial-analyst');
 
-      assert.ok(pp && fsProfile && java && plsql, 'All 4 profile IDs must exist');
+      assert.ok(pp && fsProfile && java && plsql && finance, 'All 5 profile IDs must exist');
       assert.strictEqual(Boolean(pp.paused), false, 'power-platform must remain active');
       assert.strictEqual(Boolean(fsProfile.paused), false, 'full-stack must remain active');
+      assert.strictEqual(Boolean(finance.paused), false, 'financial-analyst must be active');
       assert.strictEqual(java.paused, true, 'java-backend must be paused');
       assert.strictEqual(plsql.paused, true, 'plsql-developer must be paused');
     });

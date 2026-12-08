@@ -640,10 +640,10 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 - **Final State**: Clean, static JSON metadata bridge persisted in `docs/profiles.json`.
 
 #### [HF-065] Paused Profiles (`java-backend`, `plsql-developer`) Retained in Registry & Web Portal
-- **Preconditions**: `getProfiles()` loads all 4 profiles (`power-platform`, `full-stack`, `java-backend`, `plsql-developer`), with `java-backend` and `plsql-developer` configured with `paused: true` and `power-platform` and `full-stack` active (`paused` falsy).
+- **Preconditions**: `getProfiles()` loads all 5 profiles (`power-platform`, `full-stack`, `java-backend`, `plsql-developer`, `financial-analyst`), with `java-backend` and `plsql-developer` configured with `paused: true` and `power-platform`, `full-stack`, and `financial-analyst` active (`paused` falsy).
 - **Action**:
   1. Pipeline iterates over `getProfiles()` on an active run day.
-  2. Active profiles (`power-platform`, `full-stack`) execute scraping (`fetchJobsForProfile`), DB queue updates, and digest dispatch.
+  2. Active profiles (`power-platform`, `full-stack`, `financial-analyst`) execute scraping (`fetchJobsForProfile`), DB queue updates, and digest dispatch.
   3. Paused profiles (`java-backend`, `plsql-developer`) skip scraping, DB queue mutations/expiry/pruning, and email dispatch.
   4. `generateWebPortal(db, profiles, 'docs')` executes with the full `profiles` array.
 - **Expected Result**: Zero JSearch/scraper API calls and zero emails are sent for `java-backend` and `plsql-developer`, while both profiles and their existing cached jobs remain visible in `docs/index.html`, `docs/jobs.json`, and `docs/profiles.json`.
@@ -658,8 +658,39 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 #### [HF-067] Manual Override (`--force-dispatch` / `FORCE_DISPATCH=true`) on Off-Days
 - **Preconditions**: Current timestamp resolves to an off-day (Tuesday, Thursday, Saturday, or Sunday in IST), and `isForceDispatch` is `true` (via `--force-dispatch` CLI flag or `FORCE_DISPATCH=true`).
 - **Action**: Pipeline checks schedule guard and executes profile loop.
-- **Expected Result**: Schedule guard permits execution (`shouldRun: true`, `reason: 'force-dispatch'`); active profiles (`power-platform`, `full-stack`) scrape and dispatch normally, while `paused: true` profiles (`java-backend`, `plsql-developer`) remain skipped.
+- **Expected Result**: Schedule guard permits execution (`shouldRun: true`, `reason: 'force-dispatch'`); active profiles (`power-platform`, `full-stack`, `financial-analyst`) scrape and dispatch normally, while `paused: true` profiles (`java-backend`, `plsql-developer`) remain skipped.
 - **Final State**: Operators can manually trigger active profiles on any day without waking paused profiles.
+
+#### [HF-068] Financial Analyst & Audit Support Profile (Devendu - Resume-based)
+- **Preconditions**: Candidate CV provided for Devendu M (MBA Finance & Operations 2024–2026, B.Tech, Finance Intern at Viswas Foods Pvt. Ltd., MOS Excel, Power BI, Python, MySQL, Tally Prime, SPSS, NISM-Series-V-A), seeking an entry-level Financial Analyst / Finance & Audit Support role.
+- **Action**:
+  1. Define `financial-analyst` profile in `src/profiles/financeAnalystProfile.ts`:
+     - `id`: `'financial-analyst'`
+     - `name`: `'Financial Analyst & Audit Support Job Radar'`
+     - `candidateName`: `'Devendu'`
+     - `recipientEmail`: `resolveProfileRecipients(env.RECIPIENT_EMAIL, env.RECIPIENT_EMAIL_FINANCE)` — strictly secret/env-driven with zero hardcoded personal email addresses in source code.
+     - `paused`: active (`false` / undefined).
+     - `excludedCompanies`: `[]`.
+     - `targetCompanies`: `DEFAULT_TARGET_COMPANIES` (includes Deloitte, PwC, EY, KPMG, etc.).
+     - `experience`: `minYears: 0`, `maxYears: 2`, `excludedSeniority`: `['director', 'vp', 'vice president', 'head of', 'principal', 'manager', 'senior', 'sr', 'lead', 'staff', 'chief', 'partner', 'intern', 'internship']` (allows entry-level, fresher, junior, associate, graduate roles while rejecting senior/leadership/internship titles).
+     - `queryTerms`: `['financial analyst', 'finance audit associate', 'junior financial analyst', 'accounts finance executive']`.
+     - `skills`: Tags `[Financial Analysis]`, `[Audit & Compliance]`, `[Bank Reconciliation]`, `[Tally Prime]`, `[Payroll Support]`, `[Excel (MOS)]`, `[Power BI]`, `[Python]`, `[MySQL / SQL]`, `[SPSS / Analytics]`, `[NISM / Markets]`.
+     - `defaultTag`: `'[Financial Analyst]'`.
+     - `accentColor`: `'#15803d'`.
+  2. Export and register `getFinanceAnalystProfile` in `src/profiles/profileRegistry.ts` (`getProfiles()` returns 5 profiles).
+  3. Add dedicated matching branch for `financial-analyst` in `src/profiles/jobMatcher.ts` matching Financial Analyst, Junior Financial Analyst, Audit Associate/Support, Accounts & Finance Executive, FP&A Analyst, Financial Reporting/Reconciliation/Treasury roles, and Finance-domain Business Analysts.
+  4. Wire `RECIPIENT_EMAIL_FINANCE` in `.github/workflows/daily_radar.yml` and document it in `.env.example`.
+- **Expected Result**: Matches entry-level Finance, Financial Analyst, Audit Support, and Finance Reporting jobs in India/Remote, tags CV-aligned finance and analytical skills, and resolves recipient emails via `RECIPIENT_EMAIL` + `RECIPIENT_EMAIL_FINANCE`.
+- **Final State**: 5-profile Job Radar ecosystem with active `financial-analyst` profile and GitHub Actions secret support.
+
+#### [HF-069] Finance Profile Personalized Email Digest Rendering
+- **Preconditions**: Matched finance/audit jobs exist for `financial-analyst` profile (`candidateName: 'Devendu'`, `accentColor: '#15803d'`).
+- **Action**: `generateEmailDigestHtml(jobs, profile.name, profile.accentColor, profile.candidateName)` builds HTML and plain-text digests for both non-empty and 0-job states.
+- **Expected Result**:
+  - Subject contains `✨ Financial Analyst & Audit Support Job Radar • ...`.
+  - Greeting addresses `Hey Devendu!` warmly in both HTML and plain text.
+  - Accent color `#15803d` and finance skill tag pills (`[Financial Analysis]`, `[Audit & Compliance]`, `[Tally Prime]`, `[Excel (MOS)]`, `[Power BI]`, etc.) render cleanly.
+- **Final State**: Ready-to-dispatch personalized email digest for Devendu's profile.
 
 ---
 
@@ -739,6 +770,15 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 - **Action**: Pipeline evaluates schedule guard at startup.
 - **Expected Result**: Guard returns `shouldRun: false`; pipeline logs clear skip reason (`[ScheduleGuard] ...`), performs zero scraper/JSearch HTTP requests, sends zero emails, does not mutate `jobs.db`, and exits cleanly with status `0`.
 - **Final State**: Zero RapidAPI/SMTP usage on unscheduled days even if an external cron triggers daily.
+
+#### [NF-013] Finance Profile Rejects Coding, Senior/Manager, Intern & Unrelated Roles
+- **Preconditions**: `financial-analyst` profile is evaluated against conflicting or out-of-bounds listings via `processCandidateJob` / `isJobMatchingProfile` / `isExperienceMatching`.
+- **Action**: Filter & matcher inspect job title, description, and required experience years.
+- **Expected Result**:
+  - Rejects software engineering/coding titles (e.g., `Python Backend Developer`, `Software Engineer - FinTech`, `Full Stack Developer`, `Power BI Developer`) even when finance domain or Python/MySQL/Power BI are mentioned.
+  - Rejects senior/leadership/internship titles (`Senior Financial Analyst`, `Sr. Audit Associate`, `Finance Manager`, `Finance Lead`, `Finance Intern`) and overqualified ranges (`3-5 years`, `4+ years`).
+  - Rejects non-finance roles (e.g., `Sales Executive`, `HR Recruiter`, `Generic Supply Chain Business Analyst` without finance/audit/accounting terms) and spam (`Unpaid Data Entry`).
+- **Final State**: High-precision entry-level finance & audit digest free of engineering/senior/spam noise.
 
 ---
 
@@ -936,6 +976,15 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 - **Expected Result**: Scraper and mailer callbacks are invoked `0` times, no errors are thrown, and `generateWebPortal` still produces valid portal output for all profiles.
 - **Final State**: Graceful zero-scrape execution without breaking portal generation.
 
+#### [EC-030] Finance Profile Zero-Hardcoded-Email, Dual-Recipient & Business Analyst Domain Guard
+- **Preconditions**: `getProfiles({})` invoked without env secrets; `getProfiles` invoked with `RECIPIENT_EMAIL` and `RECIPIENT_EMAIL_FINANCE`; `Business Analyst` job evaluated with vs. without finance context.
+- **Action**: Profile loader resolves recipients and matcher evaluates `Business Analyst` titles.
+- **Expected Result**:
+  - With empty env `{}`, `financial-analyst` has `recipientEmail === ''` and never exposes `devendu14@gmail.com` or any hardcoded address in source.
+  - With `RECIPIENT_EMAIL` and `RECIPIENT_EMAIL_FINANCE`, `resolveProfileRecipients` merges and deduplicates case-insensitively.
+  - `Business Analyst` matches only when combined text contains finance/audit/accounting/cash-flow/reconciliation/Tally/valuation context, and rejects pure non-finance business/supply-chain analyst roles.
+- **Final State**: Privacy-compliant recipient resolution and zero false-positive Business Analyst matches.
+
 ---
 
 ### Validation Rules
@@ -971,3 +1020,4 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 - `REG-003`: Modular Domain Architecture & Explicit Naming: Codebase is organized into clean domain modules (`src/profiles/`, `src/scrapers/`, `src/filters/`, `src/email/`, `src/db/`) with self-describing filenames (`profileRegistry.ts`, `powerPlatformProfile.ts`, `fullStackProfile.ts`, `javaBackendProfile.ts`, `scraperCoordinator.ts`, `jobDatabase.ts`, `emailTemplate.ts`, etc.) and zero duplicate wrapper files. All test suites, CLI entry points, and workflows run with 100% test coverage and zero TypeScript resolution errors.
 - `REG-004`: Centralized API Endpoints & Feeds Registry: All external job board APIs (JSearch, Adzuna India, Remotive, Jobicy, Arbeitnow, RemoteOK) and RSS feeds (WeWorkRemotely, Himalayas, NoDesk) are centralized in `src/constants/apiEndpoints.ts` for unified maintainability. Workflow is named `Multi-Profile Job Radar`.
 - `REG-005`: Paused Profile Integrity: Pausing `java-backend` and `plsql-developer` must preserve their profile definitions, matcher/skill-tagger rules, recipient resolution, and historical Web Portal presence without breaking any existing profile or portal tests.
+- `REG-006`: Finance Profile Integration Integrity: Adding `financial-analyst` updates `getProfiles()` to 5 profiles (3 active: `power-platform`, `full-stack`, `financial-analyst`; 2 paused: `java-backend`, `plsql-developer`), wires `RECIPIENT_EMAIL_FINANCE` in `.github/workflows/daily_radar.yml` and `.env.example`, and keeps all existing profile, portal, and pipeline suites passing.
