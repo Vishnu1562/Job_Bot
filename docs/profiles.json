@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:06:20.384Z",
+  "generatedAt": "2026-12-09T03:06:30.910Z",
   "profiles": [
     {
       "id": "power-platform",
@@ -108,6 +108,35 @@
         "maxYears": 6
       },
       "defaultTag": "[PL/SQL Developer]"
+    },
+    {
+      "id": "financial-analyst",
+      "name": "Financial Analyst & Audit Support Job Radar",
+      "queryTerms": [
+        "financial analyst",
+        "finance audit associate",
+        "junior financial analyst",
+        "accounts finance executive"
+      ],
+      "skillTags": [
+        "[Financial Analysis]",
+        "[Audit & Compliance]",
+        "[Bank Reconciliation]",
+        "[Tally Prime]",
+        "[Payroll Support]",
+        "[Excel (MOS)]",
+        "[Power BI]",
+        "[Python]",
+        "[MySQL / SQL]",
+        "[SPSS / Analytics]",
+        "[NISM / Markets]"
+      ],
+      "accentColor": "#15803d",
+      "experience": {
+        "minYears": 0,
+        "maxYears": 2
+      },
+      "defaultTag": "[Financial Analyst]"
     }
   ]
 }
