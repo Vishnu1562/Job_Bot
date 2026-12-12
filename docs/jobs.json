@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-11T03:07:05.323Z",
-  "totalJobsCount": 1006,
+  "generatedAt": "2026-12-12T14:44:50.717Z",
+  "totalJobsCount": 1025,
   "profiles": [
     {
       "id": "power-platform",
       "name": "Power Platform Job Radar",
       "accentColor": "#742774",
-      "jobsCount": 125
+      "jobsCount": 127
     },
     {
       "id": "full-stack",
       "name": "Full Stack Developer Job Radar",
       "accentColor": "#0284c7",
-      "jobsCount": 555
+      "jobsCount": 570
     },
     {
       "id": "java-backend",
@@ -30,11 +30,54 @@
       "id": "financial-analyst",
       "name": "Financial Analyst & Audit Support Job Radar",
       "accentColor": "#15803d",
-      "jobsCount": 10
+      "jobsCount": 12
+    },
+    {
+      "id": "food-tech-intern",
+      "name": "Food Technology & QA Internship Radar",
+      "accentColor": "#d97706",
+      "jobsCount": 0
     }
   ],
   "jobsByProfile": {
     "power-platform": [
+      {
+        "id": "job-690bcb24",
+        "profileId": "power-platform",
+        "title": "Power Platform Developer",
+        "company": "Virtual Service Operations",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/virtual-service-operations-power-platform-developer?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[M365 / PL-400]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: United States\n\nURL: http://vso-inc.com\n\nDescription\nAre you looking to take the next steps in your career as a Power Platform Developer? Let's chat and see if we are a good match!\n\nVirtual Service Operations is searching for a Power Platform Developer to join our team supporting a federal client. You'll work on a cross-functional agile delivery team to analyze and deliver user stories, features, and enhancements, designing, coding, and implementing custom solutions within the...",
+        "scrapedAt": "2026-12-12 14:43:49",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-5a6e9c2f",
+        "profileId": "power-platform",
+        "title": "Proposal Coordinator (Remote Opportunity)",
+        "company": "Mind Computing",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/mind-computing-proposal-coordinator-remote-opportunity?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[SharePoint Online]",
+          "[Copilot Studio]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: United States\n\nMind Computing is seeking a fulltime, 100% remote Proposal Coordinator to support federal proposal development efforts. This role is ideal for a proposal professional with hands-on experience in federal proposal development and coordination. The position will focus on organizing, coordinating, and supporting the end-to-end proposal process to ensure structure, compliance, and quality.\nThe selected candidate will work closely with the Capture Manager, technical...",
+        "scrapedAt": "2026-12-12 14:43:49",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
       {
         "id": "jsearch-LW5kV3l6UjU5d25seTZKT0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXaTFGZGxaS1VrOW1aM2RJY0VGblltWlNVazl4YnpjM1psTXlORkEzZEdnMGRUTXlSbTVxV21WMVozbHFVMFZKTmsxM1dITlVNRXQxTmtSUk1EWlBSVkJTYTI5MFRTMVZWSFJvVEUxeU5WbFRPSFZ2UkZGbU0yTkRlRTFHUTJOUGIwUTVRMHRaZUhKdGNrNUxXRVZ2UzNjNE5VSnpRVE5SZGs1eVJIQXlRVmRHTjNCM01VVVNGMmd5WjJKaExVTkdRblZMYlRCUVJWQXhOR0pGT0ZGWkdpSkJTRTR3UlRkR2MzWkNVMjlXU2t4eFIxazVZM2QyY2t3MGJraE5iRTExVUVKQjozMDIwNzI2NA",
         "profileId": "power-platform",
@@ -48,10 +91,10 @@
           "[M365 / PL-400]"
         ],
         "source": "linkedin",
-        "description": "Client & Payroll : STL - Sterlite Technologies Limited - Direct Payroll\n\nRequirement: Digitalization Engineer | Power Apps | Power Automate | Power BI | SQL | Digital Transformation\n\nExp: Min 3+ Yrs\n\nLocation : Nellore-6 days work from office\n\nBudget : Max 15 LPA\n\nDigitalization Engineer | Power Apps | Power Automate | Power BI | SQL | Digital Transformation\n\nOther suitable alternatives:\n• Digital Transformation Engineer – Power Platform & Business Process Automation\n• Digitalization Specialist...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:05:57",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -70,10 +113,10 @@
           "[Model-Driven]"
         ],
         "source": "linkedin",
-        "description": "Power Platform\n• Power Apps (Canvas Apps, Model-Driven Apps)\n• Power Automate (Cloud Flows, Triggers, Actions)\n• Power Automate Desktop (PAD)\n• Dataverse, SharePoint, SQL integrations\n\nAI & Intelligent Automation\n• AI Builder (Form Processing, Prediction, Text Recognition)\n• Intelligent automation using AI-driven decision logic\n• OCR, document processing, and data extraction\n• Basic understanding of GenAI / Cognitive Services\n\nThanks & Regards,\n\nDivyanshu | Kriti Madan\n\nRecruitment Lead |...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:05:57",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -91,10 +134,10 @@
           "[PCF]"
         ],
         "source": "shine",
-        "description": "We are urgently hiring for immediate joiner for Microsoft power platform lead position. If interested, please share your profile on hidden_email.\n\nDesired role:\n\nMandatory - Deep technical expertise in Microsoft Power Platform, especially: Model-Driven Apps, Dataverse, Power Automate\nMandatory - Proven experience building enterprise-grade Power Platform solutions\nMandatory - Experience with ALM using Azure DevOps repos and pipelines, or equivalent tools\nSecondary - Strong hands-on experience in...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:05:57",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -115,10 +158,10 @@
           "[Power Pages]"
         ],
         "source": "shine",
-        "description": "Job Title: Senior Microsoft Power Platform Developer (Japanese Bilingual)\n\nLocation: Gurgaon, Haryana, India\n\nExperience: 5+ Years (Minimum 3+ years of hands-on experience in Power Automate)\n\nEmployment Type: Full-Time\n\nRole Overview\n\nWe are seeking an experienced Senior Microsoft Power Platform Developer with strong Japanese bilingual proficiency to design, build, and maintain scalable workflow automation and enterprise data solutions. You will collaborate with global stakeholders and...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:05:57",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -135,10 +178,10 @@
           "[Dynamics 365]"
         ],
         "source": "shine",
-        "description": "JOB PURPOSE\n\nTo design, develop, and maintain business intelligence solutions, digital applications, and automated workflows that enhance operational efficiency, improve data visibility, and support informed business decision-making. The role will leverage Microsoft Power BI, SQL, Azure, and Power Platform technologies to integrate business systems, streamline processes, and deliver reliable, scalable, and user-friendly digital solutions aligned with business needs.\n\nPRINCIPAL...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:05:57",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -158,10 +201,10 @@
           "[Model-Driven]"
         ],
         "source": "linkedin",
-        "description": "Role Summary\n\nLead end-to-end delivery of Microsoft Power Platform solutions (Power Apps, Power Automate, Power BI, Dataverse). Balance stakeholder leadership and team management with hands-on technical guidance, delivering secure, scalable, enterprise-grade outcomes.\n\nKey Responsibilities\n\n• Own stakeholder engagement: discovery, roadmap, prioritization, KPI alignment, executive updates.\n• Lead a team: planning, estimates, reviews, mentoring, and issue unblocking.\n• Architect and guide...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:05:57",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -2707,6 +2750,277 @@
     ],
     "full-stack": [
       {
+        "id": "job-258fea37",
+        "profileId": "full-stack",
+        "title": "Senior Software Engineer, Core Service Interfaces",
+        "company": "Okta",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-back-end-programming-jobs",
+        "tags": [
+          "[PostgreSQL]",
+          "[GitHub]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Canada Remote\n\nSecure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're...",
+        "scrapedAt": "2026-12-12 14:44:19",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jobicy-168504",
+        "profileId": "full-stack",
+        "title": "Software Engineer",
+        "company": "Carrot",
+        "location": "Anywhere",
+        "url": "https://jobicy.com/jobs/168504-software-engineer-19",
+        "tags": [
+          "[.NET]"
+        ],
+        "source": "jobicy",
+        "description": "About Carrot :\n\nCarrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost...",
+        "scrapedAt": "2026-12-12 14:44:19",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jobicy-168497",
+        "profileId": "full-stack",
+        "title": "Financial Data Sales Associate, EMEA",
+        "company": "Databento",
+        "location": "Anywhere",
+        "url": "https://jobicy.com/jobs/168497-financial-data-sales-associate-emea",
+        "tags": [
+          "[GitHub]"
+        ],
+        "source": "jobicy",
+        "description": "The financial industry is growing at a record pace, but our data providers are still stuck in the past — with cumbersome onboarding processes, complicated APIs, slow infrastructure, and expensive licensing costs.\n\nDatabento is the market data platform for modern finance. The company provides real-time and historical data across futures, options, and equities through a unified API. By owning the entire market data stack end-to-end, Databento is the first platform of its kind to combine the...",
+        "scrapedAt": "2026-12-12 14:44:19",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-299abcd8",
+        "profileId": "full-stack",
+        "title": "Healthcare Migration Engineer",
+        "company": "DeepHealth",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/deephealth-healthcare-migration-engineer?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[MSSQL]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Somerville, Massachusetts, United States\n\nDeepHealth is seeking a hands-on Healthcare Migration Engineer to join our technical team. In this role, you'll work with complex data from legacy healthcare systems, developing solutions to extract, clean, transform, and migrate information into our Radiology Information System (RIS). This position combines advanced Microsoft SQL Server development with C# Windows Forms application development. You'll work with unfamiliar datasets...",
+        "scrapedAt": "2026-12-12 14:44:19",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-690bcb24",
+        "profileId": "full-stack",
+        "title": "Power Platform Developer",
+        "company": "Virtual Service Operations",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/virtual-service-operations-power-platform-developer?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: United States\n\nURL: http://vso-inc.com\n\nDescription\nAre you looking to take the next steps in your career as a Power Platform Developer? Let's chat and see if we are a good match!\n\nVirtual Service Operations is searching for a Power Platform Developer to join our team supporting a federal client. You'll work on a cross-functional agile delivery team to analyze and deliver user stories, features, and enhancements, designing, coding, and implementing custom solutions within the...",
+        "scrapedAt": "2026-12-12 14:44:19",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-1996f993",
+        "profileId": "full-stack",
+        "title": "Sr Systems Engineer",
+        "company": "NexusTek",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/nexustek-sr-systems-engineer?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: United States\n\nURL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=567e686e-7575-49d9-b29f-985e7365f987&ccId=19000101_000003\n\nWorking hours: Mon- Friday 8am – 5pm. Some after hours and weekends due to client needs.\nOn-Call: Participate in a rotating on-call schedule ( after hours and weekends).  \nLocation: Remote, work from home - United States. Strong preference for the Pacific or Eastern time zone.\n\nWhy this job is exciting\nOur Sr Systems...",
+        "scrapedAt": "2026-12-12 14:44:19",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": true
+      },
+      {
+        "id": "job-6d5f67a5",
+        "profileId": "full-stack",
+        "title": "Mechanical Engineer, Data Centers - Remote (U.S.)",
+        "company": "AECOM",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/aecom-mechanical-engineer-data-centers-remote-u-s?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Atlanta, GA, United States\n\nCompany Description\nWork with Us. Change the World.\nAt AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations.\nThere has never been a better...",
+        "scrapedAt": "2026-12-12 14:44:19",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-8decea8",
+        "profileId": "full-stack",
+        "title": "Senior Mechanical Engineer, Data Centers - Remote (U.S.)",
+        "company": "AECOM",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/aecom-senior-mechanical-engineer-data-centers-remote-u-s?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Los Angeles, CA, United States\n\nCompany Description\nWork with Us. Change the World.\nAt AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations.\nThere has never been a...",
+        "scrapedAt": "2026-12-12 14:44:19",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-48b862b6",
+        "profileId": "full-stack",
+        "title": "Incident & Escalation Lead- Enterprise Customers",
+        "company": "GitLab",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/gitlab-incident-escalation-lead-enterprise-customers?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Remote, Australia\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI...",
+        "scrapedAt": "2026-12-12 14:44:19",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": true
+      },
+      {
+        "id": "job-3283640b",
+        "profileId": "full-stack",
+        "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+        "company": "GitLab",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Remote, Canada\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as...",
+        "scrapedAt": "2026-12-12 14:44:19",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": true
+      },
+      {
+        "id": "job-2927ecbe",
+        "profileId": "full-stack",
+        "title": "People Systems & Payroll Analyst",
+        "company": "Carrot",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/carrot-people-systems-payroll-analyst?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Remote\n\nAbout Carrot:\n\nCarrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers...",
+        "scrapedAt": "2026-12-12 14:44:19",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-657119cf",
+        "profileId": "full-stack",
+        "title": "Sr. Analytics Engineer - R&D",
+        "company": "Fivetran",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: PHL - Remote\n\nFrom Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven.\n\nAbout Us\n\nFivetran and dbt Labs are bringing together two industry-leading companies with a...",
+        "scrapedAt": "2026-12-12 14:44:19",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-1b08937d",
+        "profileId": "full-stack",
+        "title": "Data Center Electrical Engineer",
+        "company": "Anthropic",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-electrical-engineer?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Remote-Friendly (Travel Required), United States\n\nAbout Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the team\n\nTraining and serving frontier AI models takes compute infrastructure at a scale...",
+        "scrapedAt": "2026-12-12 14:44:19",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-70ef4371",
+        "profileId": "full-stack",
+        "title": "Senior AI Applications Engineer, Finance",
+        "company": "Instacart",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/instacart-senior-ai-applications-engineer-finance?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[GitHub]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: United States - Remote\n\nWe're transforming the grocery industry\n\nAt Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods...",
+        "scrapedAt": "2026-12-12 14:44:19",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-79c43b07",
+        "profileId": "full-stack",
+        "title": "Staff Software Engineer, Batch Processing Platform",
+        "company": "Pinterest",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-batch-processing-platform?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Seattle, WA, US; Remote, US\n\nAbout Pinterest:\n\nMillions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.\n\nDiscover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s...",
+        "scrapedAt": "2026-12-12 14:44:19",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
         "id": "job-53a0ba",
         "profileId": "full-stack",
         "title": "Security Software Engineer",
@@ -2720,7 +3034,7 @@
         "description": "Headquarters: Remote (Canada)\n\nThank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic!\n\nAbout Tailscale\n\nTailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their...",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2738,7 +3052,7 @@
         "description": "Headquarters: Remote - Canada\n\nClover is reinventing health insurance by working to keep people healthier.\n\nWe value diversity — in backgrounds and in experiences. Healthcare is a universal concern, and we need people from all backgrounds and swaths of life to help build the future of healthcare. Clover's development team is empathetic, caring, and supportive. We are deliberate and self-reflective about the development team and culture that we are building, seeking developers that are not only...",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2756,7 +3070,7 @@
         "description": "Headquarters: San Francisco, CA, US; Remote, US\n\nAbout Pinterest:\n\nMillions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.\n\nDiscover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each...",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2774,7 +3088,7 @@
         "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n\nIn 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve authentication of the right user. James Goodfellow, working at Smiths Industries, uncovered the insight that you needed something you have (a card) and something you know (a PIN). Because someone told him they...",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2792,7 +3106,7 @@
         "description": "Headquarters: Remote-Friendly, United States\n\nAbout Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the team\n\nWe're a small team building the physical infrastructure that Anthropic's frontier AI runs on...",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2810,7 +3124,7 @@
         "description": "Headquarters: United States - Remote\n\nTebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking system, Greenhouse. We will only ask you to provide sensitive personal information through our official application portal — not via social media or text message. We do not conduct interviews via instant messaging.\n\nAbout the Role\n\nTebra is building a small, hands-on AI Engineering &...",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2828,7 +3142,7 @@
         "description": "Headquarters: Remote, US (Remote)\n\nAbout Mixpanel\n\nMixpanel is the leading product intelligence and analytics platform, trusted by more than 29,000 companies to help understand how people use the products they build. By combining powerful analytics with AI that knows your business, Mixpanel helps teams see what’s working, diagnose what’s not, and decide what to build next. Learn more at mixpanel.com .\n\nAbout the Team\n\nThe Customer Value Architects team sits inside the revenue organization and...",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2846,7 +3160,7 @@
         "description": "Headquarters: Northeast Asia (Remote)\n\nWho We Are\n\nAt OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.\n\nOKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.\n\nAcross our...",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2861,10 +3175,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: San Francisco, CA, US; Seattle, WA, US; Remote, CA, WA, US\n\nAbout Pinterest:\n\nMillions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.\n\nDiscover a career where you ignite innovation for millions, transform passion into growth...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2879,10 +3193,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: United States | Remote\n\nAbout Upstart\n\nAt Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence.\n\nAs the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2897,10 +3211,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: United States (Remote)\n\nGrafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2915,10 +3229,10 @@
           "[PostgreSQL]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Mexico, Remote\n\nThe salary range for this role is $5,000 - $9,500 per month (Gross in USD)\n\nAbout Sezzle:\n\nWith a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2933,10 +3247,10 @@
           "[PostgreSQL]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote, United Kingdom\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": true
       },
@@ -2951,10 +3265,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: London\n\nAbout ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2969,10 +3283,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Greenville, SC, United States\n\nCompany Description\nWork with Us. Change the World.\nAt AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations.\nThere has never been a...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2987,10 +3301,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: United States - Remote\n\nWe're transforming the grocery industry\n\nAt Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3005,10 +3319,10 @@
           "[PostgreSQL]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: United States | Remote\n\nAbout Upstart\n\nAt Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence.\n\nAs the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3023,10 +3337,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote - USA\n\nReady to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3041,10 +3355,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: United States\n\nAbout us\nHighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale. Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes.\nTo date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. By centralizing conversations, automation...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3059,10 +3373,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Ahmedabad, IN\n\nJunior Boomi Developer\nLocation: Remote (India)\nDevelopment Center: Ahmedabad, Gujarat, India\nHeadquarters: Dallas, USA\nEmployment Type: Full-Time\nDepartment: Engineering / Development\nExperience: 1–2 Years\nAbout the Role\nWe are looking for a motivated Junior Developer with 1–2 years of experience in Boomi and Salesforce technologies to join our development team. The ideal candidate should have a basic understanding of integration platforms, API development, and...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3077,10 +3391,10 @@
           "[PostgreSQL]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote - Brazil\n\nJoin the Tilt team\nAt Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide , we're not just changing how people access financial products — we're creating a new credit system that backs the working, whatever they're working toward.\n\nAbout Blipay\nBlipay is...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3095,10 +3409,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n\nSince the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. Amidst this relentless struggle, the trim tab emerges as an ingenious yet understated marvel. Just as the wheel revolutionized transportation by easing movement over land, the trim tab simplifies flight, allowing for smoother navigation through the skies....",
+        "description": "",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3113,10 +3427,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote (United States)\n\nThank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic!\n\nAbout Tailscale\n\nTailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and...",
+        "description": "",
         "scrapedAt": "2026-12-11 03:06:43",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -19399,6 +19713,42 @@
     ],
     "financial-analyst": [
       {
+        "id": "job-1e819a85",
+        "profileId": "financial-analyst",
+        "title": "Finance Support Specialist",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/sgi-global/jobs/finance-support-specialist",
+        "tags": [
+          "[Financial Analyst]"
+        ],
+        "source": "himalayas",
+        "description": "SGI Global, LLC is seeking an experienced and highly analytical Finance Support Specialist based in Mexico to provide direct support to its U.",
+        "scrapedAt": "2026-12-12 14:44:33",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-15f6069c",
+        "profileId": "financial-analyst",
+        "title": "Accounts Payable Specialist",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/teladoc-health/jobs/accounts-payable-specialist",
+        "tags": [
+          "[Bank Reconciliation]"
+        ],
+        "source": "himalayas",
+        "description": "Join the team leading the next evolution of virtual care.",
+        "scrapedAt": "2026-12-12 14:44:33",
+        "dateGroup": "2026-12-12",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
         "id": "job-3828a36e",
         "profileId": "financial-analyst",
         "title": "Supervisor, Provider Reimbursement and Claims Audit",
@@ -19409,10 +19759,10 @@
           "[Audit & Compliance]"
         ],
         "source": "himalayas",
-        "description": "Position Purpose: Supervisor is responsible for the day to day execution of the annual audit plan which includes overseeing and developing the provider reimbursement staff, maintaining department work processes to complete audits in an accurate and timely fashion and monitoring the corrective action plan (CAP) process for timely resolution and identification of trends to report to management and internal customers.",
+        "description": "",
         "scrapedAt": "2026-12-11 03:07:03",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -19427,10 +19777,10 @@
           "[Bank Reconciliation]"
         ],
         "source": "himalayas",
-        "description": "About Frontier Frontier is a subsidiary of Fresh Prints.",
+        "description": "",
         "scrapedAt": "2026-12-11 03:07:03",
         "dateGroup": "2026-12-11",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Yesterday",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -19588,9 +19938,354 @@
         "tier": "remote",
         "isTargetCompany": true
       }
-    ]
+    ],
+    "food-tech-intern": []
   },
   "allJobs": [
+    {
+      "id": "job-1e819a85",
+      "profileId": "financial-analyst",
+      "title": "Finance Support Specialist",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/sgi-global/jobs/finance-support-specialist",
+      "tags": [
+        "[Financial Analyst]"
+      ],
+      "source": "himalayas",
+      "description": "SGI Global, LLC is seeking an experienced and highly analytical Finance Support Specialist based in Mexico to provide direct support to its U.",
+      "scrapedAt": "2026-12-12 14:44:33",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-15f6069c",
+      "profileId": "financial-analyst",
+      "title": "Accounts Payable Specialist",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/teladoc-health/jobs/accounts-payable-specialist",
+      "tags": [
+        "[Bank Reconciliation]"
+      ],
+      "source": "himalayas",
+      "description": "Join the team leading the next evolution of virtual care.",
+      "scrapedAt": "2026-12-12 14:44:33",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-258fea37",
+      "profileId": "full-stack",
+      "title": "Senior Software Engineer, Core Service Interfaces",
+      "company": "Okta",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-back-end-programming-jobs",
+      "tags": [
+        "[PostgreSQL]",
+        "[GitHub]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Canada Remote\n\nSecure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're...",
+      "scrapedAt": "2026-12-12 14:44:19",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jobicy-168504",
+      "profileId": "full-stack",
+      "title": "Software Engineer",
+      "company": "Carrot",
+      "location": "Anywhere",
+      "url": "https://jobicy.com/jobs/168504-software-engineer-19",
+      "tags": [
+        "[.NET]"
+      ],
+      "source": "jobicy",
+      "description": "About Carrot :\n\nCarrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost...",
+      "scrapedAt": "2026-12-12 14:44:19",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jobicy-168497",
+      "profileId": "full-stack",
+      "title": "Financial Data Sales Associate, EMEA",
+      "company": "Databento",
+      "location": "Anywhere",
+      "url": "https://jobicy.com/jobs/168497-financial-data-sales-associate-emea",
+      "tags": [
+        "[GitHub]"
+      ],
+      "source": "jobicy",
+      "description": "The financial industry is growing at a record pace, but our data providers are still stuck in the past — with cumbersome onboarding processes, complicated APIs, slow infrastructure, and expensive licensing costs.\n\nDatabento is the market data platform for modern finance. The company provides real-time and historical data across futures, options, and equities through a unified API. By owning the entire market data stack end-to-end, Databento is the first platform of its kind to combine the...",
+      "scrapedAt": "2026-12-12 14:44:19",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-299abcd8",
+      "profileId": "full-stack",
+      "title": "Healthcare Migration Engineer",
+      "company": "DeepHealth",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/deephealth-healthcare-migration-engineer?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[MSSQL]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Somerville, Massachusetts, United States\n\nDeepHealth is seeking a hands-on Healthcare Migration Engineer to join our technical team. In this role, you'll work with complex data from legacy healthcare systems, developing solutions to extract, clean, transform, and migrate information into our Radiology Information System (RIS). This position combines advanced Microsoft SQL Server development with C# Windows Forms application development. You'll work with unfamiliar datasets...",
+      "scrapedAt": "2026-12-12 14:44:19",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-690bcb24",
+      "profileId": "full-stack",
+      "title": "Power Platform Developer",
+      "company": "Virtual Service Operations",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/virtual-service-operations-power-platform-developer?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: United States\n\nURL: http://vso-inc.com\n\nDescription\nAre you looking to take the next steps in your career as a Power Platform Developer? Let's chat and see if we are a good match!\n\nVirtual Service Operations is searching for a Power Platform Developer to join our team supporting a federal client. You'll work on a cross-functional agile delivery team to analyze and deliver user stories, features, and enhancements, designing, coding, and implementing custom solutions within the...",
+      "scrapedAt": "2026-12-12 14:44:19",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-1996f993",
+      "profileId": "full-stack",
+      "title": "Sr Systems Engineer",
+      "company": "NexusTek",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/nexustek-sr-systems-engineer?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: United States\n\nURL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=567e686e-7575-49d9-b29f-985e7365f987&ccId=19000101_000003\n\nWorking hours: Mon- Friday 8am – 5pm. Some after hours and weekends due to client needs.\nOn-Call: Participate in a rotating on-call schedule ( after hours and weekends).  \nLocation: Remote, work from home - United States. Strong preference for the Pacific or Eastern time zone.\n\nWhy this job is exciting\nOur Sr Systems...",
+      "scrapedAt": "2026-12-12 14:44:19",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": true
+    },
+    {
+      "id": "job-6d5f67a5",
+      "profileId": "full-stack",
+      "title": "Mechanical Engineer, Data Centers - Remote (U.S.)",
+      "company": "AECOM",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/aecom-mechanical-engineer-data-centers-remote-u-s?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Atlanta, GA, United States\n\nCompany Description\nWork with Us. Change the World.\nAt AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations.\nThere has never been a better...",
+      "scrapedAt": "2026-12-12 14:44:19",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-8decea8",
+      "profileId": "full-stack",
+      "title": "Senior Mechanical Engineer, Data Centers - Remote (U.S.)",
+      "company": "AECOM",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/aecom-senior-mechanical-engineer-data-centers-remote-u-s?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Los Angeles, CA, United States\n\nCompany Description\nWork with Us. Change the World.\nAt AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations.\nThere has never been a...",
+      "scrapedAt": "2026-12-12 14:44:19",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-48b862b6",
+      "profileId": "full-stack",
+      "title": "Incident & Escalation Lead- Enterprise Customers",
+      "company": "GitLab",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-incident-escalation-lead-enterprise-customers?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Remote, Australia\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI...",
+      "scrapedAt": "2026-12-12 14:44:19",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": true
+    },
+    {
+      "id": "job-3283640b",
+      "profileId": "full-stack",
+      "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+      "company": "GitLab",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Remote, Canada\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as...",
+      "scrapedAt": "2026-12-12 14:44:19",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": true
+    },
+    {
+      "id": "job-2927ecbe",
+      "profileId": "full-stack",
+      "title": "People Systems & Payroll Analyst",
+      "company": "Carrot",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/carrot-people-systems-payroll-analyst?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Remote\n\nAbout Carrot:\n\nCarrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers...",
+      "scrapedAt": "2026-12-12 14:44:19",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-657119cf",
+      "profileId": "full-stack",
+      "title": "Sr. Analytics Engineer - R&D",
+      "company": "Fivetran",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: PHL - Remote\n\nFrom Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven.\n\nAbout Us\n\nFivetran and dbt Labs are bringing together two industry-leading companies with a...",
+      "scrapedAt": "2026-12-12 14:44:19",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-1b08937d",
+      "profileId": "full-stack",
+      "title": "Data Center Electrical Engineer",
+      "company": "Anthropic",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-electrical-engineer?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Remote-Friendly (Travel Required), United States\n\nAbout Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the team\n\nTraining and serving frontier AI models takes compute infrastructure at a scale...",
+      "scrapedAt": "2026-12-12 14:44:19",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-70ef4371",
+      "profileId": "full-stack",
+      "title": "Senior AI Applications Engineer, Finance",
+      "company": "Instacart",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/instacart-senior-ai-applications-engineer-finance?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[GitHub]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: United States - Remote\n\nWe're transforming the grocery industry\n\nAt Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods...",
+      "scrapedAt": "2026-12-12 14:44:19",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-79c43b07",
+      "profileId": "full-stack",
+      "title": "Staff Software Engineer, Batch Processing Platform",
+      "company": "Pinterest",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-batch-processing-platform?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Seattle, WA, US; Remote, US\n\nAbout Pinterest:\n\nMillions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.\n\nDiscover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s...",
+      "scrapedAt": "2026-12-12 14:44:19",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-690bcb24",
+      "profileId": "power-platform",
+      "title": "Power Platform Developer",
+      "company": "Virtual Service Operations",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/virtual-service-operations-power-platform-developer?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[M365 / PL-400]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: United States\n\nURL: http://vso-inc.com\n\nDescription\nAre you looking to take the next steps in your career as a Power Platform Developer? Let's chat and see if we are a good match!\n\nVirtual Service Operations is searching for a Power Platform Developer to join our team supporting a federal client. You'll work on a cross-functional agile delivery team to analyze and deliver user stories, features, and enhancements, designing, coding, and implementing custom solutions within the...",
+      "scrapedAt": "2026-12-12 14:43:49",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-5a6e9c2f",
+      "profileId": "power-platform",
+      "title": "Proposal Coordinator (Remote Opportunity)",
+      "company": "Mind Computing",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/mind-computing-proposal-coordinator-remote-opportunity?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[SharePoint Online]",
+        "[Copilot Studio]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: United States\n\nMind Computing is seeking a fulltime, 100% remote Proposal Coordinator to support federal proposal development efforts. This role is ideal for a proposal professional with hands-on experience in federal proposal development and coordination. The position will focus on organizing, coordinating, and supporting the end-to-end proposal process to ensure structure, compliance, and quality.\nThe selected candidate will work closely with the Capture Manager, technical...",
+      "scrapedAt": "2026-12-12 14:43:49",
+      "dateGroup": "2026-12-12",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
     {
       "id": "job-3828a36e",
       "profileId": "financial-analyst",
@@ -19602,10 +20297,10 @@
         "[Audit & Compliance]"
       ],
       "source": "himalayas",
-      "description": "Position Purpose: Supervisor is responsible for the day to day execution of the annual audit plan which includes overseeing and developing the provider reimbursement staff, maintaining department work processes to complete audits in an accurate and timely fashion and monitoring the corrective action plan (CAP) process for timely resolution and identification of trends to report to management and internal customers.",
+      "description": "",
       "scrapedAt": "2026-12-11 03:07:03",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19620,10 +20315,10 @@
         "[Bank Reconciliation]"
       ],
       "source": "himalayas",
-      "description": "About Frontier Frontier is a subsidiary of Fresh Prints.",
+      "description": "",
       "scrapedAt": "2026-12-11 03:07:03",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19641,7 +20336,7 @@
       "description": "Headquarters: Remote (Canada)\n\nThank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic!\n\nAbout Tailscale\n\nTailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their...",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19659,7 +20354,7 @@
       "description": "Headquarters: Remote - Canada\n\nClover is reinventing health insurance by working to keep people healthier.\n\nWe value diversity — in backgrounds and in experiences. Healthcare is a universal concern, and we need people from all backgrounds and swaths of life to help build the future of healthcare. Clover's development team is empathetic, caring, and supportive. We are deliberate and self-reflective about the development team and culture that we are building, seeking developers that are not only...",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19677,7 +20372,7 @@
       "description": "Headquarters: San Francisco, CA, US; Remote, US\n\nAbout Pinterest:\n\nMillions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.\n\nDiscover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each...",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19695,7 +20390,7 @@
       "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n\nIn 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve authentication of the right user. James Goodfellow, working at Smiths Industries, uncovered the insight that you needed something you have (a card) and something you know (a PIN). Because someone told him they...",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19713,7 +20408,7 @@
       "description": "Headquarters: Remote-Friendly, United States\n\nAbout Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the team\n\nWe're a small team building the physical infrastructure that Anthropic's frontier AI runs on...",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19731,7 +20426,7 @@
       "description": "Headquarters: United States - Remote\n\nTebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking system, Greenhouse. We will only ask you to provide sensitive personal information through our official application portal — not via social media or text message. We do not conduct interviews via instant messaging.\n\nAbout the Role\n\nTebra is building a small, hands-on AI Engineering &...",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19749,7 +20444,7 @@
       "description": "Headquarters: Remote, US (Remote)\n\nAbout Mixpanel\n\nMixpanel is the leading product intelligence and analytics platform, trusted by more than 29,000 companies to help understand how people use the products they build. By combining powerful analytics with AI that knows your business, Mixpanel helps teams see what’s working, diagnose what’s not, and decide what to build next. Learn more at mixpanel.com .\n\nAbout the Team\n\nThe Customer Value Architects team sits inside the revenue organization and...",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19767,7 +20462,7 @@
       "description": "Headquarters: Northeast Asia (Remote)\n\nWho We Are\n\nAt OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.\n\nOKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.\n\nAcross our...",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19782,10 +20477,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: San Francisco, CA, US; Seattle, WA, US; Remote, CA, WA, US\n\nAbout Pinterest:\n\nMillions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.\n\nDiscover a career where you ignite innovation for millions, transform passion into growth...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19800,10 +20495,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: United States | Remote\n\nAbout Upstart\n\nAt Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence.\n\nAs the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19818,10 +20513,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: United States (Remote)\n\nGrafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19836,10 +20531,10 @@
         "[PostgreSQL]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Mexico, Remote\n\nThe salary range for this role is $5,000 - $9,500 per month (Gross in USD)\n\nAbout Sezzle:\n\nWith a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19854,10 +20549,10 @@
         "[PostgreSQL]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote, United Kingdom\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": true
     },
@@ -19872,10 +20567,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: London\n\nAbout ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19890,10 +20585,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Greenville, SC, United States\n\nCompany Description\nWork with Us. Change the World.\nAt AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations.\nThere has never been a...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19908,10 +20603,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: United States - Remote\n\nWe're transforming the grocery industry\n\nAt Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19926,10 +20621,10 @@
         "[PostgreSQL]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: United States | Remote\n\nAbout Upstart\n\nAt Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence.\n\nAs the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19944,10 +20639,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote - USA\n\nReady to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19962,10 +20657,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: United States\n\nAbout us\nHighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale. Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes.\nTo date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. By centralizing conversations, automation...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19980,10 +20675,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Ahmedabad, IN\n\nJunior Boomi Developer\nLocation: Remote (India)\nDevelopment Center: Ahmedabad, Gujarat, India\nHeadquarters: Dallas, USA\nEmployment Type: Full-Time\nDepartment: Engineering / Development\nExperience: 1–2 Years\nAbout the Role\nWe are looking for a motivated Junior Developer with 1–2 years of experience in Boomi and Salesforce technologies to join our development team. The ideal candidate should have a basic understanding of integration platforms, API development, and...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -19998,10 +20693,10 @@
         "[PostgreSQL]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote - Brazil\n\nJoin the Tilt team\nAt Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide , we're not just changing how people access financial products — we're creating a new credit system that backs the working, whatever they're working toward.\n\nAbout Blipay\nBlipay is...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -20016,10 +20711,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n\nSince the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. Amidst this relentless struggle, the trim tab emerges as an ingenious yet understated marvel. Just as the wheel revolutionized transportation by easing movement over land, the trim tab simplifies flight, allowing for smoother navigation through the skies....",
+      "description": "",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -20034,10 +20729,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote (United States)\n\nThank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic!\n\nAbout Tailscale\n\nTailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:06:43",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -20054,10 +20749,10 @@
         "[M365 / PL-400]"
       ],
       "source": "linkedin",
-      "description": "Client & Payroll : STL - Sterlite Technologies Limited - Direct Payroll\n\nRequirement: Digitalization Engineer | Power Apps | Power Automate | Power BI | SQL | Digital Transformation\n\nExp: Min 3+ Yrs\n\nLocation : Nellore-6 days work from office\n\nBudget : Max 15 LPA\n\nDigitalization Engineer | Power Apps | Power Automate | Power BI | SQL | Digital Transformation\n\nOther suitable alternatives:\n• Digital Transformation Engineer – Power Platform & Business Process Automation\n• Digitalization Specialist...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:05:57",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -20076,10 +20771,10 @@
         "[Model-Driven]"
       ],
       "source": "linkedin",
-      "description": "Power Platform\n• Power Apps (Canvas Apps, Model-Driven Apps)\n• Power Automate (Cloud Flows, Triggers, Actions)\n• Power Automate Desktop (PAD)\n• Dataverse, SharePoint, SQL integrations\n\nAI & Intelligent Automation\n• AI Builder (Form Processing, Prediction, Text Recognition)\n• Intelligent automation using AI-driven decision logic\n• OCR, document processing, and data extraction\n• Basic understanding of GenAI / Cognitive Services\n\nThanks & Regards,\n\nDivyanshu | Kriti Madan\n\nRecruitment Lead |...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:05:57",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -20097,10 +20792,10 @@
         "[PCF]"
       ],
       "source": "shine",
-      "description": "We are urgently hiring for immediate joiner for Microsoft power platform lead position. If interested, please share your profile on hidden_email.\n\nDesired role:\n\nMandatory - Deep technical expertise in Microsoft Power Platform, especially: Model-Driven Apps, Dataverse, Power Automate\nMandatory - Proven experience building enterprise-grade Power Platform solutions\nMandatory - Experience with ALM using Azure DevOps repos and pipelines, or equivalent tools\nSecondary - Strong hands-on experience in...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:05:57",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -20121,10 +20816,10 @@
         "[Power Pages]"
       ],
       "source": "shine",
-      "description": "Job Title: Senior Microsoft Power Platform Developer (Japanese Bilingual)\n\nLocation: Gurgaon, Haryana, India\n\nExperience: 5+ Years (Minimum 3+ years of hands-on experience in Power Automate)\n\nEmployment Type: Full-Time\n\nRole Overview\n\nWe are seeking an experienced Senior Microsoft Power Platform Developer with strong Japanese bilingual proficiency to design, build, and maintain scalable workflow automation and enterprise data solutions. You will collaborate with global stakeholders and...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:05:57",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -20141,10 +20836,10 @@
         "[Dynamics 365]"
       ],
       "source": "shine",
-      "description": "JOB PURPOSE\n\nTo design, develop, and maintain business intelligence solutions, digital applications, and automated workflows that enhance operational efficiency, improve data visibility, and support informed business decision-making. The role will leverage Microsoft Power BI, SQL, Azure, and Power Platform technologies to integrate business systems, streamline processes, and deliver reliable, scalable, and user-friendly digital solutions aligned with business needs.\n\nPRINCIPAL...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:05:57",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -20164,10 +20859,10 @@
         "[Model-Driven]"
       ],
       "source": "linkedin",
-      "description": "Role Summary\n\nLead end-to-end delivery of Microsoft Power Platform solutions (Power Apps, Power Automate, Power BI, Dataverse). Balance stakeholder leadership and team management with hands-on technical guidance, delivering secure, scalable, enterprise-grade outcomes.\n\nKey Responsibilities\n\n• Own stakeholder engagement: discovery, roadmap, prioritization, KPI alignment, executive updates.\n• Lead a team: planning, estimates, reviews, mentoring, and issue unblocking.\n• Architect and guide...",
+      "description": "",
       "scrapedAt": "2026-12-11 03:05:57",
       "dateGroup": "2026-12-11",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Yesterday",
       "tier": "domestic",
       "isTargetCompany": false
     },

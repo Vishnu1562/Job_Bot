@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T03:07:05.323Z",
+  "generatedAt": "2026-12-12T14:44:50.717Z",
   "profiles": [
     {
       "id": "power-platform",
@@ -137,6 +137,34 @@
         "maxYears": 2
       },
       "defaultTag": "[Financial Analyst]"
+    },
+    {
+      "id": "food-tech-intern",
+      "name": "Food Technology & QA Internship Radar",
+      "queryTerms": [
+        "food technology intern",
+        "food quality assurance intern",
+        "food science R&D intern",
+        "agriculture food intern"
+      ],
+      "skillTags": [
+        "[Paid / Stipend]",
+        "[PPO / Full-Time Conversion]",
+        "[Food Technology]",
+        "[QA / QC]",
+        "[HACCP / Food Safety]",
+        "[Food Microbiology & Lab]",
+        "[Product Development (R&D)]",
+        "[Dairy / Beverages]",
+        "[Agriculture / Agri-Tech]",
+        "[MS Office / Data]"
+      ],
+      "accentColor": "#d97706",
+      "experience": {
+        "minYears": 0,
+        "maxYears": 1
+      },
+      "defaultTag": "[Food Tech Intern]"
     }
   ]
 }
