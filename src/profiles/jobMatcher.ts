@@ -161,6 +161,50 @@ export function isJobMatchingProfile(job: RawJobListing, profile: JobProfile): b
     return financeDomainTerms.some((term) => combined.includes(term));
   }
 
+  // For Food Technology & QA Internship, require intern/trainee title + food/dairy/HACCP/agri domain
+  if (profile.id === 'food-tech-intern') {
+    const isExcludedRoleTitle =
+      titleLower.includes('software') ||
+      titleLower.includes('developer') ||
+      titleLower.includes('programmer') ||
+      titleLower.includes('devops') ||
+      /\b(?:chef|cook|waiter|steward|bartender|delivery|rider)\b/i.test(titleLower);
+
+    if (isExcludedRoleTitle) return false;
+
+    const isInternshipOrTraineeTitle =
+      /\b(?:intern|internship|interns|trainee|trainees|apprentice|student)\b/i.test(titleLower);
+
+    if (!isInternshipOrTraineeTitle) return false;
+
+    const foodAgriDomainPatterns: (string | RegExp)[] = [
+      'food',
+      'haccp',
+      'fssai',
+      'fsms',
+      'iso 22000',
+      'dairy',
+      'milk',
+      'beverage',
+      'beverages',
+      'bakery',
+      'nutraceutical',
+      'sensory evaluation',
+      'microbiology',
+      'agri',
+      'agriculture',
+      'agritech',
+      'agri-tech',
+      'agronomy',
+      /\bcrop\b/i,
+      /\bsoil\b/i
+    ];
+
+    return foodAgriDomainPatterns.some((pattern) =>
+      typeof pattern === 'string' ? combined.includes(pattern) : pattern.test(combined)
+    );
+  }
+
   // Standard matching for other profiles
   return profile.keywords.some((kw) => {
     if (typeof kw === 'string') {

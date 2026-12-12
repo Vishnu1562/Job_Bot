@@ -640,10 +640,10 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 - **Final State**: Clean, static JSON metadata bridge persisted in `docs/profiles.json`.
 
 #### [HF-065] Paused Profiles (`java-backend`, `plsql-developer`) Retained in Registry & Web Portal
-- **Preconditions**: `getProfiles()` loads all 5 profiles (`power-platform`, `full-stack`, `java-backend`, `plsql-developer`, `financial-analyst`), with `java-backend` and `plsql-developer` configured with `paused: true` and `power-platform`, `full-stack`, and `financial-analyst` active (`paused` falsy).
+- **Preconditions**: `getProfiles()` loads all 6 profiles (`power-platform`, `full-stack`, `java-backend`, `plsql-developer`, `financial-analyst`, `food-tech-intern`), with `java-backend` and `plsql-developer` configured with `paused: true` and `power-platform`, `full-stack`, `financial-analyst`, and `food-tech-intern` active (`paused` falsy).
 - **Action**:
   1. Pipeline iterates over `getProfiles()` on an active run day.
-  2. Active profiles (`power-platform`, `full-stack`, `financial-analyst`) execute scraping (`fetchJobsForProfile`), DB queue updates, and digest dispatch.
+  2. Active profiles (`power-platform`, `full-stack`, `financial-analyst`, `food-tech-intern`) execute scraping (`fetchJobsForProfile`), DB queue updates, and digest dispatch.
   3. Paused profiles (`java-backend`, `plsql-developer`) skip scraping, DB queue mutations/expiry/pruning, and email dispatch.
   4. `generateWebPortal(db, profiles, 'docs')` executes with the full `profiles` array.
 - **Expected Result**: Zero JSearch/scraper API calls and zero emails are sent for `java-backend` and `plsql-developer`, while both profiles and their existing cached jobs remain visible in `docs/index.html`, `docs/jobs.json`, and `docs/profiles.json`.
@@ -658,7 +658,7 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 #### [HF-067] Manual Override (`--force-dispatch` / `FORCE_DISPATCH=true`) on Off-Days
 - **Preconditions**: Current timestamp resolves to an off-day (Tuesday, Thursday, Saturday, or Sunday in IST), and `isForceDispatch` is `true` (via `--force-dispatch` CLI flag or `FORCE_DISPATCH=true`).
 - **Action**: Pipeline checks schedule guard and executes profile loop.
-- **Expected Result**: Schedule guard permits execution (`shouldRun: true`, `reason: 'force-dispatch'`); active profiles (`power-platform`, `full-stack`, `financial-analyst`) scrape and dispatch normally, while `paused: true` profiles (`java-backend`, `plsql-developer`) remain skipped.
+- **Expected Result**: Schedule guard permits execution (`shouldRun: true`, `reason: 'force-dispatch'`); active profiles (`power-platform`, `full-stack`, `financial-analyst`, `food-tech-intern`) scrape and dispatch normally, while `paused: true` profiles (`java-backend`, `plsql-developer`) remain skipped.
 - **Final State**: Operators can manually trigger active profiles on any day without waking paused profiles.
 
 #### [HF-068] Financial Analyst & Audit Support Profile (Devendu - Resume-based)
@@ -691,6 +691,39 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
   - Greeting addresses `Hey Devendu!` warmly in both HTML and plain text.
   - Accent color `#15803d` and finance skill tag pills (`[Financial Analysis]`, `[Audit & Compliance]`, `[Tally Prime]`, `[Excel (MOS)]`, `[Power BI]`, etc.) render cleanly.
 - **Final State**: Ready-to-dispatch personalized email digest for Devendu's profile.
+
+#### [HF-070] Food Technology & QA Internship Profile (Nakshatra - South India Only)
+- **Preconditions**: Candidate CV provided for Nakshatra S (Final-year M.Sc. Food Science & Technology 2025–2027, B.Sc. Hons. Agriculture 2020–2024, Highfield Level 3 HACCP, UK FSA Food Allergy, MILCO Dairy & Bighaat internships, Food Analysis, Microbiology, R&D/NPD, QA/QC), seeking paid internships with potential full-time conversion (PPO) strictly in **South India** (Kerala, Tamil Nadu, Karnataka, Telangana, Andhra Pradesh, Puducherry).
+- **Action**:
+  1. Define `food-tech-intern` profile in `src/profiles/foodTechInternProfile.ts`:
+     - `id`: `'food-tech-intern'`
+     - `name`: `'Food Technology & QA Internship Radar'`
+     - `candidateName`: `'Nakshatra'`
+     - `recipientEmail`: `resolveProfileRecipients(env.RECIPIENT_EMAIL, env.RECIPIENT_EMAIL_FOODTECH)` — strictly secret/env-driven with zero hardcoded personal email addresses in source code.
+     - `locationScope`: `'south-india'` — enforces South India-only location matching via `isSouthIndiaLocation` in `src/filters/locationFilter.ts` and `processCandidateJob` in `src/scrapers/scraperUtils.ts`.
+     - `paused`: active (`false` / undefined).
+     - `excludedCompanies`: `[]`.
+     - `targetCompanies`: `DEFAULT_TARGET_COMPANIES`.
+     - `negativeKeywords`: `['no stipend', 'without stipend', 'zero stipend', '0 stipend', 'not paid', 'unpaid role', 'non-paid', 'non paid']` (checked alongside global `NEGATIVE_KEYWORDS` in `containsNegativeKeywords(job, profile)`).
+     - `experience`: `minYears: 0`, `maxYears: 1`, `excludedSeniority`: `['director', 'vp', 'vice president', 'head of', 'principal', 'manager', 'senior', 'sr', 'lead', 'staff', 'chief', 'partner', 'supervisor', 'specialist']` (allows `intern`, `internship`, `trainee`, `apprentice`, `student`).
+     - `queryTerms`: `['food technology intern', 'food quality assurance intern', 'food science R&D intern', 'agriculture food intern']`.
+     - `skills`: Tags `[Paid / Stipend]`, `[PPO / Full-Time Conversion]`, `[Food Technology]`, `[QA / QC]`, `[HACCP / Food Safety]`, `[Food Microbiology & Lab]`, `[Product Development (R&D)]`, `[Dairy / Beverages]`, `[Agriculture / Agri-Tech]`, `[MS Office / Data]`.
+     - `defaultTag`: `'[Food Tech Intern]'`.
+     - `accentColor`: `'#d97706'`.
+  2. Export and register `getFoodTechInternProfile` in `src/profiles/profileRegistry.ts` (`getProfiles()` returns 6 profiles).
+  3. Add dedicated matching branch for `food-tech-intern` in `src/profiles/jobMatcher.ts` requiring internship/trainee title + Food/Dairy/HACCP/FSSAI/Agri domain context and blocking software/hospitality/delivery roles.
+  4. Wire `RECIPIENT_EMAIL_FOODTECH` in `.github/workflows/daily_radar.yml` and document it in `.env.example`.
+- **Expected Result**: Matches paid/unspecified Food Technology, QA/QC, R&D, Food Safety/HACCP, Dairy, and Agri-Food internships in South India cities/states, tags `[Paid / Stipend]` and `[PPO / Full-Time Conversion]` when mentioned, and resolves recipient emails via `RECIPIENT_EMAIL` + `RECIPIENT_EMAIL_FOODTECH`.
+- **Final State**: 6-profile Job Radar ecosystem with active South-India-only `food-tech-intern` profile.
+
+#### [HF-071] Food Tech Internship Personalized Email Digest Rendering
+- **Preconditions**: Matched South India Food Tech internship jobs exist for `food-tech-intern` (`candidateName: 'Nakshatra'`, `accentColor: '#d97706'`).
+- **Action**: `generateEmailDigestHtml(jobs, profile.name, profile.accentColor, profile.candidateName)` renders HTML and plain-text digests for both non-empty and 0-job states.
+- **Expected Result**:
+  - Subject contains `✨ Food Technology & QA Internship Radar • ...`.
+  - Greeting addresses `Hey Nakshatra!` in both HTML and plain text.
+  - Accent color `#d97706` and internship/perk tag pills (`[Paid / Stipend]`, `[PPO / Full-Time Conversion]`, `[Food Technology]`, `[QA / QC]`, `[HACCP / Food Safety]`) render cleanly.
+- **Final State**: Personalized email digest ready for Nakshatra's profile.
 
 ---
 
@@ -779,6 +812,16 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
   - Rejects senior/leadership/internship titles (`Senior Financial Analyst`, `Sr. Audit Associate`, `Finance Manager`, `Finance Lead`, `Finance Intern`) and overqualified ranges (`3-5 years`, `4+ years`).
   - Rejects non-finance roles (e.g., `Sales Executive`, `HR Recruiter`, `Generic Supply Chain Business Analyst` without finance/audit/accounting terms) and spam (`Unpaid Data Entry`).
 - **Final State**: High-precision entry-level finance & audit digest free of engineering/senior/spam noise.
+
+#### [NF-014] Food Tech Internship Rejects North India, Outside India, Unpaid, Full-Time Experienced & Software QA Roles
+- **Preconditions**: `food-tech-intern` profile is evaluated against non-South-India locations, unpaid roles, software/hospitality roles, and experienced full-time roles via `processCandidateJob`.
+- **Action**: Location filter, negative keyword filter, experience filter, and matcher evaluate candidate listings.
+- **Expected Result**:
+  - Rejects North/West/East India locations (`Delhi`, `Noida`, `Gurugram`, `Mumbai`, `Pune`, `Kolkata`, `Ahmedabad`, `Jaipur`, `Chandigarh`) and generic `'India'` without a South India city/state.
+  - Rejects outside-India / remote worldwide locations (`Worldwide`, `Remote (Global)`, `USA`, `UK`, `Dubai`, `Salem, Oregon, USA`).
+  - Rejects unpaid / no-stipend roles (`Unpaid Food Tech Intern`, `No stipend internship`, `Without stipend`).
+  - Rejects software QA/tech internships (`QA Intern - Software Testing`), hospitality/delivery roles (`Chef`, `Delivery Executive`), experienced/senior roles (`Quality Manager`, `Senior Food Technologist`, `3-5 years`), and non-internship full-time executive posts lacking intern/trainee scope.
+- **Final State**: Strictly South India paid/PPO-potential Food Technology & Agri-Food internships retained.
 
 ---
 
@@ -985,6 +1028,12 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
   - `Business Analyst` matches only when combined text contains finance/audit/accounting/cash-flow/reconciliation/Tally/valuation context, and rejects pure non-finance business/supply-chain analyst roles.
 - **Final State**: Privacy-compliant recipient resolution and zero false-positive Business Analyst matches.
 
+#### [EC-031] South India Location Boundary Matching & Word-Boundary Safety
+- **Preconditions**: Locations containing South India cities/states (`Palakkad, Kerala`, `Coimbatore, Tamil Nadu`, `Bengaluru, Karnataka`, `Hyderabad, Telangana`, `Visakhapatnam, Andhra Pradesh`, `Puducherry`, `Kochi (Remote)`) vs. ambiguous foreign lookalikes (`Salem, Oregon, USA`), North/West/East India (`Pune, Maharashtra`, `New Delhi, India`), or generic `Worldwide Remote`.
+- **Action**: `isSouthIndiaLocation(location)` evaluates location strings.
+- **Expected Result**: Accepts all South India states/cities/UTs (Kerala, Tamil Nadu, Karnataka, Telangana, Andhra Pradesh, Puducherry) and rejects `Salem, Oregon, USA`, `New Delhi`, `Mumbai`, `Pune`, `India` (unspecified), and `Worldwide Remote`.
+- **Final State**: Zero North India or outside-India leakage for `locationScope: 'south-india'` profiles while preserving Pan-India + Remote behavior for all other profiles.
+
 ---
 
 ### Validation Rules
@@ -1021,3 +1070,4 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 - `REG-004`: Centralized API Endpoints & Feeds Registry: All external job board APIs (JSearch, Adzuna India, Remotive, Jobicy, Arbeitnow, RemoteOK) and RSS feeds (WeWorkRemotely, Himalayas, NoDesk) are centralized in `src/constants/apiEndpoints.ts` for unified maintainability. Workflow is named `Multi-Profile Job Radar`.
 - `REG-005`: Paused Profile Integrity: Pausing `java-backend` and `plsql-developer` must preserve their profile definitions, matcher/skill-tagger rules, recipient resolution, and historical Web Portal presence without breaking any existing profile or portal tests.
 - `REG-006`: Finance Profile Integration Integrity: Adding `financial-analyst` updates `getProfiles()` to 5 profiles (3 active: `power-platform`, `full-stack`, `financial-analyst`; 2 paused: `java-backend`, `plsql-developer`), wires `RECIPIENT_EMAIL_FINANCE` in `.github/workflows/daily_radar.yml` and `.env.example`, and keeps all existing profile, portal, and pipeline suites passing.
+- `REG-007`: Food Tech Internship Profile Integration Integrity: Adding `food-tech-intern` updates `getProfiles()` to 6 profiles (4 active: `power-platform`, `full-stack`, `financial-analyst`, `food-tech-intern`; 2 paused: `java-backend`, `plsql-developer`), enforces `locationScope: 'south-india'` exclusively for `food-tech-intern`, wires `RECIPIENT_EMAIL_FOODTECH` in `.github/workflows/daily_radar.yml` and `.env.example`, and keeps all existing suites passing.

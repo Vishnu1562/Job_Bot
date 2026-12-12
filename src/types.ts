@@ -39,6 +39,7 @@ export interface JobProfile {
   name: string;
   candidateName?: string;
   recipientEmail: string;
+  locationScope?: 'india-and-remote' | 'south-india';
   paused?: boolean;
   experience?: ExperienceConfig;
   queryTerms: string[];

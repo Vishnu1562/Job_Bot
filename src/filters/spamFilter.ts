@@ -1,4 +1,4 @@
-import type { RawJobListing } from '../types.ts';
+import type { JobProfile, RawJobListing } from '../types.ts';
 
 export const NEGATIVE_KEYWORDS = [
   'unpaid',
@@ -20,9 +20,15 @@ export function validateJob(job: RawJobListing): boolean {
   return true;
 }
 
-export function containsNegativeKeywords(job: RawJobListing): boolean {
+export function containsNegativeKeywords(job: RawJobListing, profile?: JobProfile): boolean {
   const text = `${job.title} ${job.description || ''}`.toLowerCase();
-  return NEGATIVE_KEYWORDS.some((neg) => text.includes(neg));
+  const hasGlobalNegative = NEGATIVE_KEYWORDS.some((neg) => text.includes(neg));
+  if (hasGlobalNegative) return true;
+
+  if (profile?.negativeKeywords && profile.negativeKeywords.length > 0) {
+    return profile.negativeKeywords.some((neg) => text.includes(neg.toLowerCase()));
+  }
+  return false;
 }
 
 export function normalizeUrl(rawUrl: string): string {

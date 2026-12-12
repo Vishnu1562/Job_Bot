@@ -2,6 +2,7 @@ import {
   validateJob,
   isPowerPlatformJob,
   isIndiaLocation,
+  isSouthIndiaLocation,
   containsNegativeKeywords,
   normalizeUrl,
   isCompanyExcluded,
@@ -32,8 +33,12 @@ export function processCandidateJob(
   profile?: JobProfile
 ): Job | null {
   if (!validateJob(raw)) return null;
-  if (!isIndiaLocation(raw.location)) return null;
-  if (containsNegativeKeywords(raw)) return null;
+  const isLocationValid =
+    profile?.locationScope === 'south-india'
+      ? isSouthIndiaLocation(raw.location)
+      : isIndiaLocation(raw.location);
+  if (!isLocationValid) return null;
+  if (containsNegativeKeywords(raw, profile)) return null;
 
   if (profile) {
     if (isCompanyExcluded(raw.company, profile)) return null;

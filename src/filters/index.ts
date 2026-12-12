@@ -1,6 +1,8 @@
 export {
   isIndiaLocation,
+  isSouthIndiaLocation,
   INDIA_LOCATION_KEYWORDS,
+  SOUTH_INDIA_LOCATIONS,
   EXCLUDED_REGIONS
 } from './locationFilter.ts';
 

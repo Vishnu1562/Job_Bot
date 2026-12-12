@@ -50,6 +50,7 @@ jobs:
           RECIPIENT_EMAIL_JAVA: ${{ secrets.RECIPIENT_EMAIL_JAVA }}
           RECIPIENT_EMAIL_PLSQL: ${{ secrets.RECIPIENT_EMAIL_PLSQL }}
           RECIPIENT_EMAIL_FINANCE: ${{ secrets.RECIPIENT_EMAIL_FINANCE }}
+          RECIPIENT_EMAIL_FOODTECH: ${{ secrets.RECIPIENT_EMAIL_FOODTECH }}
           RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
           FORCE_DISPATCH: ${{ inputs.force_dispatch || 'false' }}
         run: npm start
