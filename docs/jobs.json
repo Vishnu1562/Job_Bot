@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-14T03:06:53.653Z",
-  "totalJobsCount": 1045,
+  "generatedAt": "2026-12-16T03:07:13.732Z",
+  "totalJobsCount": 1056,
   "profiles": [
     {
       "id": "power-platform",
       "name": "Power Platform Job Radar",
       "accentColor": "#742774",
-      "jobsCount": 127
+      "jobsCount": 128
     },
     {
       "id": "full-stack",
       "name": "Full Stack Developer Job Radar",
       "accentColor": "#0284c7",
-      "jobsCount": 589
+      "jobsCount": 593
     },
     {
       "id": "java-backend",
@@ -30,7 +30,7 @@
       "id": "financial-analyst",
       "name": "Financial Analyst & Audit Support Job Radar",
       "accentColor": "#15803d",
-      "jobsCount": 13
+      "jobsCount": 19
     },
     {
       "id": "food-tech-intern",
@@ -41,6 +41,25 @@
   ],
   "jobsByProfile": {
     "power-platform": [
+      {
+        "id": "job-6009145a",
+        "profileId": "power-platform",
+        "title": "Sales Analytics Lead",
+        "company": "CDW",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/cdw-sales-analytics-lead?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[SharePoint Online]",
+          "[Copilot Studio]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Remote – USA\n\nThe Sales Analytics Lead is a senior individual contributor on CDW's Strategic Planning & Analytics team who turns sales data into the dashboards, insights and recommendations that sellers, sales leaders and executives act on. The role owns analytics end to end: understanding the business question, sourcing and modeling data from the cloud data warehouse, building trusted Power BI reporting, and presenting clear, decision-ready findings to senior leadership.\nThe...",
+        "scrapedAt": "2026-12-16 03:05:47",
+        "dateGroup": "2026-12-16",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
       {
         "id": "job-690bcb24",
         "profileId": "power-platform",
@@ -2750,74 +2769,73 @@
     ],
     "full-stack": [
       {
-        "id": "job-31ddb1ea",
+        "id": "job-6009145a",
         "profileId": "full-stack",
-        "title": "Forward Deployed Engineer (FDE)",
-        "company": "Databricks",
+        "title": "Sales Analytics Lead",
+        "company": "CDW",
         "location": "Remote Worldwide",
-        "url": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "url": "https://weworkremotely.com/remote-jobs/cdw-sales-analytics-lead?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
         "tags": [
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote - India\n\nP-1619\n\nAs a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs...",
-        "scrapedAt": "2026-12-14 03:06:23",
-        "dateGroup": "2026-12-14",
+        "description": "Headquarters: Remote – USA\n\nThe Sales Analytics Lead is a senior individual contributor on CDW's Strategic Planning & Analytics team who turns sales data into the dashboards, insights and recommendations that sellers, sales leaders and executives act on. The role owns analytics end to end: understanding the business question, sourcing and modeling data from the cloud data warehouse, building trusted Power BI reporting, and presenting clear, decision-ready findings to senior leadership.\nThe...",
+        "scrapedAt": "2026-12-16 03:06:36",
+        "dateGroup": "2026-12-16",
         "dateLabel": "Today's Batch",
         "tier": "remote",
         "isTargetCompany": false
       },
       {
-        "id": "job-2a85f1a8",
+        "id": "job-9227f4e",
         "profileId": "full-stack",
-        "title": "Senior Data Scientist, Product",
-        "company": "Coinbase",
+        "title": "Senior Network Engineer - Peering & Interconnection",
+        "company": "Vultr",
         "location": "Remote Worldwide",
-        "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-product?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "url": "https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-peering-interconnection?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
         "tags": [
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote - UK\n\nReady to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If...",
-        "scrapedAt": "2026-12-14 03:06:23",
-        "dateGroup": "2026-12-14",
+        "description": "Headquarters: Remote - United States\n\nWho We Are\nVultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing...",
+        "scrapedAt": "2026-12-16 03:06:36",
+        "dateGroup": "2026-12-16",
         "dateLabel": "Today's Batch",
         "tier": "remote",
         "isTargetCompany": false
       },
       {
-        "id": "job-7645f8c1",
+        "id": "job-32c0f8e5",
         "profileId": "full-stack",
-        "title": "Java Developer",
-        "company": "Tech Company",
+        "title": "Senior iOS Engineer",
+        "company": "Tilt",
         "location": "Remote Worldwide",
-        "url": "https://himalayas.app/companies/raag-solutions-llc/jobs/java-developer",
+        "url": "https://weworkremotely.com/remote-jobs/tilt-senior-ios-engineer?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
         "tags": [
-          "[Angular]"
+          "[Full Stack]"
         ],
-        "source": "himalayas",
-        "description": "Any Java full stack 5-6 yrs Sr java full stack developer with angular.",
-        "scrapedAt": "2026-12-14 03:06:23",
-        "dateGroup": "2026-12-14",
+        "source": "weworkremotely",
+        "description": "Headquarters: Remote - US\n\nJoin the Tilt team\nAt Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide , we're not just changing how people access financial products — we're creating a new credit system that backs the working, whatever they're working toward.\nThe Opportunity: Senior...",
+        "scrapedAt": "2026-12-16 03:06:36",
+        "dateGroup": "2026-12-16",
         "dateLabel": "Today's Batch",
         "tier": "remote",
         "isTargetCompany": false
       },
       {
-        "id": "job-51ff0444",
+        "id": "job-8ee7e1",
         "profileId": "full-stack",
-        "title": "Desenvolvedor(a) Full Stack Pleno [.NET e Angular]",
+        "title": "Senior .Net Developer",
         "company": "Tech Company",
         "location": "Remote Worldwide",
-        "url": "https://himalayas.app/companies/ed/jobs/desenvolvedor-a-full-stack-pleno-net-e-angular",
+        "url": "https://himalayas.app/companies/baufest/jobs/senior-net-developer",
         "tags": [
-          "[Angular]",
           "[.NET]"
         ],
         "source": "himalayas",
-        "description": "Na ed, desenvolvemos softwares inteligentes e soluções tecnológicasque impulsionam pessoas, negócios e a sociedade.",
-        "scrapedAt": "2026-12-14 03:06:23",
-        "dateGroup": "2026-12-14",
+        "description": "En Baufest, nuestra misión es mejorar la vida con tecnología, generando un impacto positivo en la sociedad.",
+        "scrapedAt": "2026-12-16 03:06:36",
+        "dateGroup": "2026-12-16",
         "dateLabel": "Today's Batch",
         "tier": "remote",
         "isTargetCompany": false
@@ -2833,10 +2851,10 @@
           "[PostgreSQL]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote, Poland\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as...",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:23",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": true
       },
@@ -2851,10 +2869,10 @@
           "[PostgreSQL]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote, Canada\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as...",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:23",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": true
       },
@@ -2869,10 +2887,10 @@
           "[PostgreSQL]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote, Poland\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as...",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:23",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": true
       },
@@ -2887,10 +2905,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Australia\n\nURL: http://www.dragos.com\n\nAbout the Company\n\nAt Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those systems fail, people are immediately at risk. We are the global leader in xOT cybersecurity, combining technology, threat...",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:23",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2905,10 +2923,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote (Canada)\n\nThank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic!\n\nAbout Tailscale\n\nTailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their...",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:23",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2923,10 +2941,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote (United States)\n\nThank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic!\n\nAbout Tailscale\n\nTailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and...",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:23",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2941,10 +2959,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote - UK\n\nZscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud...",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:23",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2959,10 +2977,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote - India\n\nP-1620\n\nAs a Senior Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally with engineering, product, and developer relations to shape long-term strategic priorities and initiatives. FDEs...",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:23",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2977,10 +2995,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Palo Alto, CA, US; Remote, US\n\nAbout Pinterest:\n\nMillions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.\n\nDiscover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s...",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:23",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -2996,10 +3014,10 @@
           "[GitHub]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote - US\n\nWho we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact...",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:23",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3014,10 +3032,10 @@
           "[GitHub]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote - US\n\nWho we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact...",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:23",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3032,10 +3050,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n\nIn 1999, NASA lost contact with its Mars Climate Orbiter after a 9-month journey from Earth. It began its planned orbital insertion maneuver but went out of radio contact after passing behind Mars. While we may never know whether it was destroyed in the atmosphere or re-entered heliocentric space, we can draw the lesson that getting the details (in this case, units) right is critical...",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:23",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3050,10 +3068,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: United States - Remote\n\nWe're transforming the grocery industry\n\nAt Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods...",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:23",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3068,10 +3086,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote Canada\n\nAt Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nAbout the Team\n\nThe Finance team broadly ensures Affirm remains financially sound and strategically positioned for growth. Our team manages financial planning, accounting, pricing, vendor management, tax, investor relations, and corporate development. We deliver timely insights, accurate...",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:23",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": true
       },
@@ -3086,12 +3104,85 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote US\n\nAt Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nAbout the Team\n\nThe Finance team broadly ensures Affirm remains financially sound and strategically positioned for growth. Our team manages financial planning, accounting, pricing, vendor management, tax, investor relations, and corporate development. We deliver timely insights, accurate...",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:23",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": true
+      },
+      {
+        "id": "job-31ddb1ea",
+        "profileId": "full-stack",
+        "title": "Forward Deployed Engineer (FDE)",
+        "company": "Databricks",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "",
+        "scrapedAt": "2026-12-14 03:06:23",
+        "dateGroup": "2026-12-14",
+        "dateLabel": "Dec 14, 2026",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-2a85f1a8",
+        "profileId": "full-stack",
+        "title": "Senior Data Scientist, Product",
+        "company": "Coinbase",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-product?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "",
+        "scrapedAt": "2026-12-14 03:06:23",
+        "dateGroup": "2026-12-14",
+        "dateLabel": "Dec 14, 2026",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-7645f8c1",
+        "profileId": "full-stack",
+        "title": "Java Developer",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/raag-solutions-llc/jobs/java-developer",
+        "tags": [
+          "[Angular]"
+        ],
+        "source": "himalayas",
+        "description": "",
+        "scrapedAt": "2026-12-14 03:06:23",
+        "dateGroup": "2026-12-14",
+        "dateLabel": "Dec 14, 2026",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-51ff0444",
+        "profileId": "full-stack",
+        "title": "Desenvolvedor(a) Full Stack Pleno [.NET e Angular]",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/ed/jobs/desenvolvedor-a-full-stack-pleno-net-e-angular",
+        "tags": [
+          "[Angular]",
+          "[.NET]"
+        ],
+        "source": "himalayas",
+        "description": "",
+        "scrapedAt": "2026-12-14 03:06:23",
+        "dateGroup": "2026-12-14",
+        "dateLabel": "Dec 14, 2026",
+        "tier": "remote",
+        "isTargetCompany": false
       },
       {
         "id": "job-258fea37",
@@ -20057,6 +20148,114 @@
     ],
     "financial-analyst": [
       {
+        "id": "lever-cred-3872db15-6c0d-4711-ad76-85bf935ded1f",
+        "profileId": "financial-analyst",
+        "title": "business analyst – business finance, strategy, and ir",
+        "company": "CRED",
+        "location": "bengaluru",
+        "url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
+        "tags": [
+          "[Financial Analyst]"
+        ],
+        "source": "cred careers",
+        "description": "what is CRED?\n\nCRED is an exclusive community for india’s most trustworthy and creditworthy individuals, where the members are rewarded for good financial behavior. \n\nCRED was born out of a need to bring back the focus on a long lost virtue, one of trust, the idea being to create a community centered around this virtue. a community that constantly strives to become more virtuous in this regard till they finally scale their behavior to create a utopia where being trustworthy is the norm and not...",
+        "scrapedAt": "2026-12-16 03:06:54",
+        "dateGroup": "2026-12-16",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": true
+      },
+      {
+        "id": "job-54592995",
+        "profileId": "financial-analyst",
+        "title": "Financial Analyst",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/salesloft/jobs/financial-analyst",
+        "tags": [
+          "[Financial Analysis]"
+        ],
+        "source": "himalayas",
+        "description": "Job Title: Financial Analyst Location: Remote (PST or MST preferred) ABOUT THE COMPANY: Salesloft is building the next era of enterprise revenue — one where teams make confident decisions powered by AI and real signals.",
+        "scrapedAt": "2026-12-16 03:06:54",
+        "dateGroup": "2026-12-16",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-5e8714e",
+        "profileId": "financial-analyst",
+        "title": "Coding Denials Auditor, Recovery",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/enablecomp/jobs/coding-denials-auditor-recovery",
+        "tags": [
+          "[Audit & Compliance]"
+        ],
+        "source": "himalayas",
+        "description": "EnableComp earned its reputation in the toughest corners of the revenue cycle by solving the complex claims no one else could.",
+        "scrapedAt": "2026-12-16 03:06:54",
+        "dateGroup": "2026-12-16",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-44f61060",
+        "profileId": "financial-analyst",
+        "title": "Accounts Payable Supervisor",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/fujifilm/jobs/accounts-payable-supervisor",
+        "tags": [
+          "[Bank Reconciliation]"
+        ],
+        "source": "himalayas",
+        "description": "Position Overview Oversee processing of vendor invoices, payments, and financial workflows for multiple business units, regions, or subsidiaries from a unified shared services hub.",
+        "scrapedAt": "2026-12-16 03:06:54",
+        "dateGroup": "2026-12-16",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-35aa59c9",
+        "profileId": "financial-analyst",
+        "title": "Auditor Clinical Validation Outpatient Specialty Clinical",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/cotiviti/jobs/auditor-clinical-validation-outpatient-specialty-clinical-9734956115",
+        "tags": [
+          "[Audit & Compliance]"
+        ],
+        "source": "himalayas",
+        "description": "Overview This auditing role will focus on Coding & Clinical Chart Validation for our Outpatient and Specialty audits.",
+        "scrapedAt": "2026-12-16 03:06:54",
+        "dateGroup": "2026-12-16",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-1723ca21",
+        "profileId": "financial-analyst",
+        "title": "Accounts Payable Specialist | AST",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/yempo-solutions/jobs/accounts-payable-specialist-ast",
+        "tags": [
+          "[Bank Reconciliation]"
+        ],
+        "source": "himalayas",
+        "description": "We have an exciting midshift opportunity available for an Accounts Payable Specialist.",
+        "scrapedAt": "2026-12-16 03:06:54",
+        "dateGroup": "2026-12-16",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
         "id": "job-8247ed2",
         "profileId": "financial-analyst",
         "title": "Strategic Outreach Specialist – Financial Advisor Partnerships",
@@ -20067,10 +20266,10 @@
           "[Financial Analyst]"
         ],
         "source": "himalayas",
-        "description": "Mission of the Role To build relationships with financial advisors by initiating outbound conversations, educating them on Pathfinders’ career-first, ROI-driven approach, and scheduling qualified partnership meetings.",
+        "description": "",
         "scrapedAt": "2026-12-14 03:06:37",
         "dateGroup": "2026-12-14",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 14, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -20305,6 +20504,205 @@
   },
   "allJobs": [
     {
+      "id": "lever-cred-3872db15-6c0d-4711-ad76-85bf935ded1f",
+      "profileId": "financial-analyst",
+      "title": "business analyst – business finance, strategy, and ir",
+      "company": "CRED",
+      "location": "bengaluru",
+      "url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
+      "tags": [
+        "[Financial Analyst]"
+      ],
+      "source": "cred careers",
+      "description": "what is CRED?\n\nCRED is an exclusive community for india’s most trustworthy and creditworthy individuals, where the members are rewarded for good financial behavior. \n\nCRED was born out of a need to bring back the focus on a long lost virtue, one of trust, the idea being to create a community centered around this virtue. a community that constantly strives to become more virtuous in this regard till they finally scale their behavior to create a utopia where being trustworthy is the norm and not...",
+      "scrapedAt": "2026-12-16 03:06:54",
+      "dateGroup": "2026-12-16",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": true
+    },
+    {
+      "id": "job-54592995",
+      "profileId": "financial-analyst",
+      "title": "Financial Analyst",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/salesloft/jobs/financial-analyst",
+      "tags": [
+        "[Financial Analysis]"
+      ],
+      "source": "himalayas",
+      "description": "Job Title: Financial Analyst Location: Remote (PST or MST preferred) ABOUT THE COMPANY: Salesloft is building the next era of enterprise revenue — one where teams make confident decisions powered by AI and real signals.",
+      "scrapedAt": "2026-12-16 03:06:54",
+      "dateGroup": "2026-12-16",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-5e8714e",
+      "profileId": "financial-analyst",
+      "title": "Coding Denials Auditor, Recovery",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/enablecomp/jobs/coding-denials-auditor-recovery",
+      "tags": [
+        "[Audit & Compliance]"
+      ],
+      "source": "himalayas",
+      "description": "EnableComp earned its reputation in the toughest corners of the revenue cycle by solving the complex claims no one else could.",
+      "scrapedAt": "2026-12-16 03:06:54",
+      "dateGroup": "2026-12-16",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-44f61060",
+      "profileId": "financial-analyst",
+      "title": "Accounts Payable Supervisor",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/fujifilm/jobs/accounts-payable-supervisor",
+      "tags": [
+        "[Bank Reconciliation]"
+      ],
+      "source": "himalayas",
+      "description": "Position Overview Oversee processing of vendor invoices, payments, and financial workflows for multiple business units, regions, or subsidiaries from a unified shared services hub.",
+      "scrapedAt": "2026-12-16 03:06:54",
+      "dateGroup": "2026-12-16",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-35aa59c9",
+      "profileId": "financial-analyst",
+      "title": "Auditor Clinical Validation Outpatient Specialty Clinical",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/cotiviti/jobs/auditor-clinical-validation-outpatient-specialty-clinical-9734956115",
+      "tags": [
+        "[Audit & Compliance]"
+      ],
+      "source": "himalayas",
+      "description": "Overview This auditing role will focus on Coding & Clinical Chart Validation for our Outpatient and Specialty audits.",
+      "scrapedAt": "2026-12-16 03:06:54",
+      "dateGroup": "2026-12-16",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-1723ca21",
+      "profileId": "financial-analyst",
+      "title": "Accounts Payable Specialist | AST",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/yempo-solutions/jobs/accounts-payable-specialist-ast",
+      "tags": [
+        "[Bank Reconciliation]"
+      ],
+      "source": "himalayas",
+      "description": "We have an exciting midshift opportunity available for an Accounts Payable Specialist.",
+      "scrapedAt": "2026-12-16 03:06:54",
+      "dateGroup": "2026-12-16",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-6009145a",
+      "profileId": "full-stack",
+      "title": "Sales Analytics Lead",
+      "company": "CDW",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/cdw-sales-analytics-lead?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Remote – USA\n\nThe Sales Analytics Lead is a senior individual contributor on CDW's Strategic Planning & Analytics team who turns sales data into the dashboards, insights and recommendations that sellers, sales leaders and executives act on. The role owns analytics end to end: understanding the business question, sourcing and modeling data from the cloud data warehouse, building trusted Power BI reporting, and presenting clear, decision-ready findings to senior leadership.\nThe...",
+      "scrapedAt": "2026-12-16 03:06:36",
+      "dateGroup": "2026-12-16",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-9227f4e",
+      "profileId": "full-stack",
+      "title": "Senior Network Engineer - Peering & Interconnection",
+      "company": "Vultr",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-peering-interconnection?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Remote - United States\n\nWho We Are\nVultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing...",
+      "scrapedAt": "2026-12-16 03:06:36",
+      "dateGroup": "2026-12-16",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-32c0f8e5",
+      "profileId": "full-stack",
+      "title": "Senior iOS Engineer",
+      "company": "Tilt",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/tilt-senior-ios-engineer?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Remote - US\n\nJoin the Tilt team\nAt Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide , we're not just changing how people access financial products — we're creating a new credit system that backs the working, whatever they're working toward.\nThe Opportunity: Senior...",
+      "scrapedAt": "2026-12-16 03:06:36",
+      "dateGroup": "2026-12-16",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-8ee7e1",
+      "profileId": "full-stack",
+      "title": "Senior .Net Developer",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/baufest/jobs/senior-net-developer",
+      "tags": [
+        "[.NET]"
+      ],
+      "source": "himalayas",
+      "description": "En Baufest, nuestra misión es mejorar la vida con tecnología, generando un impacto positivo en la sociedad.",
+      "scrapedAt": "2026-12-16 03:06:36",
+      "dateGroup": "2026-12-16",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-6009145a",
+      "profileId": "power-platform",
+      "title": "Sales Analytics Lead",
+      "company": "CDW",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/cdw-sales-analytics-lead?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[SharePoint Online]",
+        "[Copilot Studio]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Remote – USA\n\nThe Sales Analytics Lead is a senior individual contributor on CDW's Strategic Planning & Analytics team who turns sales data into the dashboards, insights and recommendations that sellers, sales leaders and executives act on. The role owns analytics end to end: understanding the business question, sourcing and modeling data from the cloud data warehouse, building trusted Power BI reporting, and presenting clear, decision-ready findings to senior leadership.\nThe...",
+      "scrapedAt": "2026-12-16 03:05:47",
+      "dateGroup": "2026-12-16",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
       "id": "job-8247ed2",
       "profileId": "financial-analyst",
       "title": "Strategic Outreach Specialist – Financial Advisor Partnerships",
@@ -20315,83 +20713,10 @@
         "[Financial Analyst]"
       ],
       "source": "himalayas",
-      "description": "Mission of the Role To build relationships with financial advisors by initiating outbound conversations, educating them on Pathfinders’ career-first, ROI-driven approach, and scheduling qualified partnership meetings.",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:37",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
-      "tier": "remote",
-      "isTargetCompany": false
-    },
-    {
-      "id": "job-31ddb1ea",
-      "profileId": "full-stack",
-      "title": "Forward Deployed Engineer (FDE)",
-      "company": "Databricks",
-      "location": "Remote Worldwide",
-      "url": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
-      "tags": [
-        "[Full Stack]"
-      ],
-      "source": "weworkremotely",
-      "description": "Headquarters: Remote - India\n\nP-1619\n\nAs a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs...",
-      "scrapedAt": "2026-12-14 03:06:23",
-      "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
-      "tier": "remote",
-      "isTargetCompany": false
-    },
-    {
-      "id": "job-2a85f1a8",
-      "profileId": "full-stack",
-      "title": "Senior Data Scientist, Product",
-      "company": "Coinbase",
-      "location": "Remote Worldwide",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-product?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
-      "tags": [
-        "[Full Stack]"
-      ],
-      "source": "weworkremotely",
-      "description": "Headquarters: Remote - UK\n\nReady to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If...",
-      "scrapedAt": "2026-12-14 03:06:23",
-      "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
-      "tier": "remote",
-      "isTargetCompany": false
-    },
-    {
-      "id": "job-7645f8c1",
-      "profileId": "full-stack",
-      "title": "Java Developer",
-      "company": "Tech Company",
-      "location": "Remote Worldwide",
-      "url": "https://himalayas.app/companies/raag-solutions-llc/jobs/java-developer",
-      "tags": [
-        "[Angular]"
-      ],
-      "source": "himalayas",
-      "description": "Any Java full stack 5-6 yrs Sr java full stack developer with angular.",
-      "scrapedAt": "2026-12-14 03:06:23",
-      "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
-      "tier": "remote",
-      "isTargetCompany": false
-    },
-    {
-      "id": "job-51ff0444",
-      "profileId": "full-stack",
-      "title": "Desenvolvedor(a) Full Stack Pleno [.NET e Angular]",
-      "company": "Tech Company",
-      "location": "Remote Worldwide",
-      "url": "https://himalayas.app/companies/ed/jobs/desenvolvedor-a-full-stack-pleno-net-e-angular",
-      "tags": [
-        "[Angular]",
-        "[.NET]"
-      ],
-      "source": "himalayas",
-      "description": "Na ed, desenvolvemos softwares inteligentes e soluções tecnológicasque impulsionam pessoas, negócios e a sociedade.",
-      "scrapedAt": "2026-12-14 03:06:23",
-      "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -20406,10 +20731,10 @@
         "[PostgreSQL]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote, Poland\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as...",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:23",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": true
     },
@@ -20424,10 +20749,10 @@
         "[PostgreSQL]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote, Canada\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as...",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:23",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": true
     },
@@ -20442,10 +20767,10 @@
         "[PostgreSQL]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote, Poland\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as...",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:23",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": true
     },
@@ -20460,10 +20785,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Australia\n\nURL: http://www.dragos.com\n\nAbout the Company\n\nAt Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those systems fail, people are immediately at risk. We are the global leader in xOT cybersecurity, combining technology, threat...",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:23",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -20478,10 +20803,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote (Canada)\n\nThank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic!\n\nAbout Tailscale\n\nTailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their...",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:23",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -20496,10 +20821,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote (United States)\n\nThank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic!\n\nAbout Tailscale\n\nTailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and...",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:23",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -20514,10 +20839,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote - UK\n\nZscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud...",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:23",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -20532,10 +20857,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote - India\n\nP-1620\n\nAs a Senior Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally with engineering, product, and developer relations to shape long-term strategic priorities and initiatives. FDEs...",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:23",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -20550,10 +20875,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Palo Alto, CA, US; Remote, US\n\nAbout Pinterest:\n\nMillions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.\n\nDiscover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s...",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:23",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -20569,10 +20894,10 @@
         "[GitHub]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote - US\n\nWho we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact...",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:23",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -20587,10 +20912,10 @@
         "[GitHub]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote - US\n\nWho we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact...",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:23",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -20605,10 +20930,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n\nIn 1999, NASA lost contact with its Mars Climate Orbiter after a 9-month journey from Earth. It began its planned orbital insertion maneuver but went out of radio contact after passing behind Mars. While we may never know whether it was destroyed in the atmosphere or re-entered heliocentric space, we can draw the lesson that getting the details (in this case, units) right is critical...",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:23",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -20623,10 +20948,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: United States - Remote\n\nWe're transforming the grocery industry\n\nAt Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods...",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:23",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -20641,10 +20966,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote Canada\n\nAt Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nAbout the Team\n\nThe Finance team broadly ensures Affirm remains financially sound and strategically positioned for growth. Our team manages financial planning, accounting, pricing, vendor management, tax, investor relations, and corporate development. We deliver timely insights, accurate...",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:23",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": true
     },
@@ -20659,12 +20984,85 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote US\n\nAt Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nAbout the Team\n\nThe Finance team broadly ensures Affirm remains financially sound and strategically positioned for growth. Our team manages financial planning, accounting, pricing, vendor management, tax, investor relations, and corporate development. We deliver timely insights, accurate...",
+      "description": "",
       "scrapedAt": "2026-12-14 03:06:23",
       "dateGroup": "2026-12-14",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 14, 2026",
       "tier": "remote",
       "isTargetCompany": true
+    },
+    {
+      "id": "job-31ddb1ea",
+      "profileId": "full-stack",
+      "title": "Forward Deployed Engineer (FDE)",
+      "company": "Databricks",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "",
+      "scrapedAt": "2026-12-14 03:06:23",
+      "dateGroup": "2026-12-14",
+      "dateLabel": "Dec 14, 2026",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-2a85f1a8",
+      "profileId": "full-stack",
+      "title": "Senior Data Scientist, Product",
+      "company": "Coinbase",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-product?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "",
+      "scrapedAt": "2026-12-14 03:06:23",
+      "dateGroup": "2026-12-14",
+      "dateLabel": "Dec 14, 2026",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-7645f8c1",
+      "profileId": "full-stack",
+      "title": "Java Developer",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/raag-solutions-llc/jobs/java-developer",
+      "tags": [
+        "[Angular]"
+      ],
+      "source": "himalayas",
+      "description": "",
+      "scrapedAt": "2026-12-14 03:06:23",
+      "dateGroup": "2026-12-14",
+      "dateLabel": "Dec 14, 2026",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-51ff0444",
+      "profileId": "full-stack",
+      "title": "Desenvolvedor(a) Full Stack Pleno [.NET e Angular]",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/ed/jobs/desenvolvedor-a-full-stack-pleno-net-e-angular",
+      "tags": [
+        "[Angular]",
+        "[.NET]"
+      ],
+      "source": "himalayas",
+      "description": "",
+      "scrapedAt": "2026-12-14 03:06:23",
+      "dateGroup": "2026-12-14",
+      "dateLabel": "Dec 14, 2026",
+      "tier": "remote",
+      "isTargetCompany": false
     },
     {
       "id": "job-1e819a85",
