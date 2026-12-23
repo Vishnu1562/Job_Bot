@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-21T03:06:47.118Z",
-  "totalJobsCount": 1141,
+  "generatedAt": "2026-12-23T03:06:40.966Z",
+  "totalJobsCount": 1171,
   "profiles": [
     {
       "id": "power-platform",
       "name": "Power Platform Job Radar",
       "accentColor": "#742774",
-      "jobsCount": 147
+      "jobsCount": 153
     },
     {
       "id": "full-stack",
       "name": "Full Stack Developer Job Radar",
       "accentColor": "#0284c7",
-      "jobsCount": 616
+      "jobsCount": 632
     },
     {
       "id": "java-backend",
@@ -30,17 +30,137 @@
       "id": "financial-analyst",
       "name": "Financial Analyst & Audit Support Job Radar",
       "accentColor": "#15803d",
-      "jobsCount": 50
+      "jobsCount": 55
     },
     {
       "id": "food-tech-intern",
       "name": "Food Technology & QA Internship Radar",
       "accentColor": "#d97706",
-      "jobsCount": 12
+      "jobsCount": 15
     }
   ],
   "jobsByProfile": {
     "power-platform": [
+      {
+        "id": "job-1cbef6ae",
+        "profileId": "power-platform",
+        "title": "Senior IT Training & Adoption Specialist (Microsoft Dynamics 365)",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/signode/jobs/senior-it-training-adoption-specialist-microsoft-dynamics-365",
+        "tags": [
+          "[Dynamics 365]"
+        ],
+        "source": "himalayas",
+        "description": "About the Role Help our employees succeed with new systems.",
+        "scrapedAt": "2026-12-23 03:05:46",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-clFUcWhrNVYxd3NFMjYweUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVmxaUTNGNVgyRXpjeTFxVGpWQk9VaDBUa3BGWlRJeVpXUXlaazk1UjFkaGVHMU1RbXRPYWpGTWNVOXNRV0l3YzAxcU1GZ3dhbUZpVFVaUFpsZFJZbE53UjFsUWJ6QjVPV0pNV1VFMVMxcHVORFpVWTB4ZlZVbzNOazFFU0ZGMlN6bHlhV2RwVFZOc2QwTjNTbVE1V1hCV1lURlplVE13T0VnMlVIUmtXbXRyWVdjMlgyNFNGMmxFYjNKaE5sZEdSRFpMZDNkamMxQnJYM1phYjFFMEdpSkJTRTR3UlRkSU1EZExTRE54WkVKV2FsQkxlRXhzTkUxbFNpMVhjMnhLT0ZKUjozMDQyMTFmOQ",
+        "profileId": "power-platform",
+        "title": "Power Platform & Agentic AI Technical Lead",
+        "company": "Persistent Systems",
+        "location": "India",
+        "url": "https://in.linkedin.com/jobs/view/power-platform-agentic-ai-technical-lead-at-persistent-systems-4504034621",
+        "tags": [
+          "[Power Automate]",
+          "[Dataverse]",
+          "[Copilot Studio]"
+        ],
+        "source": "linkedin",
+        "description": "About Persistent\n\nWe are an AI-led, platform-driven Digital Engineering and Enterprise Modernization partner, combining deep technical expertise and industry experience to help our clients anticipate what?s next. Our offerings and proven solutions create a unique competitive advantage for our clients by giving them the power to see beyond and rise above. We work with many industry-leading organizations across the world, including 18 of the Fortune 50 companies, 7 of the 10 top US banks, 9 of...",
+        "scrapedAt": "2026-12-23 03:05:46",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-Wlc1Q3pLSzNnTkdGYy1SQUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVmR0ZDFJM1RXMDJZelozUjJkS1JHRnNTVTFUYUVaTlJ6RkhWVFZHVFZoSlFXMUtjbmhMVFZGME4weERWME0zTkZObWVGaEZlV1JVTVdvNFVGWm1kVGMwV0RaV1NGVllaelUwVGkxRFMwTkpMVUpZWTFWbVVsVlZaR2hKU0VGTGRIbFpNVEJrYjNSRWFVdDJSako2VEVGWVVVWlJhM3A0Y25NdFJrZFVVMFkwWmtKRVNGQVNGMmxFYjNKaE5sZEdSRFpMZDNkamMxQnJYM1phYjFFMEdpSkJTRTR3UlRkR1UzZ3RaazVyZW5CWkxVbDZSR1J4U1ROWGNsSlRWME5FV1ZSbjowOTBiZjUyYg",
+        "profileId": "power-platform",
+        "title": "Power Platform Admin",
+        "company": "Cognizant",
+        "location": "Chennai, Tamil Nadu, India",
+        "url": "https://careers.cognizant.com/india-en/jobs/20000357369/power-platform-admin/",
+        "tags": [
+          "[Power Automate]"
+        ],
+        "source": "cognizant careers",
+        "description": "Job Summary\n\nPower Platform Administration\n\nLocation - Chennai, Bangalore, Hyderabad, Pune\n\nExperienced Required - 6 to 12 Years\n\nResponsibilities\nUnattended Bot Management\n\n· Configure, monitor, and troubleshoot unattended Power Automate bots across RDS-enabled Microsoft servers.\n\n· Optimize bot concurrency and resource allocation for multi-session environments.\n\n· Maintain bot health, credential vaults, and execution logs.\nBot Monitoring & Incident Response\n\n· Proactively monitor bot...",
+        "scrapedAt": "2026-12-23 03:05:46",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": true
+      },
+      {
+        "id": "jsearch-R1RtcUREQ2x4dUJ5eWtiS0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWE5UT0VrMmVXSnBRbWN3YTJsUWFqZ3lZa3R2YXkxb2FYaFFUV0UyVDJWYWVXMHRiM1ZoV2xGV1ptOVBlbWt5WkhKSFRsTmtXbUo1U1ZWZlFWRXdTMk5RYzE5UGExaGxTbUZ1Wmt4YWRXdHhZV0U1TjBRemMzRkhiamhOTVhsSmVYQlpMWEI2UWxOeWJrOTVjMGh3YzFOeWNVRlVOR054VVRkdlFYaHlaa05TVDA4dFgxWVNGMmxFYjNKaE5sZEdSRFpMZDNkamMxQnJYM1phYjFFMEdpSkJTRTR3UlRkRmFGTm1kRmQzTVU5Q05FZHhWMmxYWHkxeVFuUnFRWFpXVWkxMzowOWIzNTViMA",
+        "profileId": "power-platform",
+        "title": "Power Platform Professional",
+        "company": "Siemens",
+        "location": "Bagaluru, Karnataka, India",
+        "url": "https://in.linkedin.com/jobs/view/power-platform-professional-at-siemens-4502867567",
+        "tags": [
+          "[Power Automate]",
+          "[SharePoint Online]"
+        ],
+        "source": "linkedin",
+        "description": "Hello Visionary!\n\nWe empower our people to stay resilient and relevant in a constantly evolving world. We’re looking for people who are always searching for creative ways to grow and learn. People who want to make a real impact, now and in the future. Does that sound like you? Then it seems like you’d make a phenomenal addition to our vibrant international team.\n\nWe are looking for a Power Platform Professional.\n\nAt Siemens Mobility, we are committed to shaping the future of smart mobility by...",
+        "scrapedAt": "2026-12-23 03:05:46",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-Zy16YUY3V1k0U053VXVFdEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZazlPYW5KVWQyWlBia3RFUldWQldtOUlabmxJYnpWYVdIRmpNMHBtUW5vMmNFeFpkRGxhVDBGQmRraGlTMEY1VGxSc1NIaERURjl3YlVOTVUxVXdPVWczYUZRdFkzWm9iMkUwTVc1V1dsZHhTRTlMYWsxcFYzZGZkVjlWVUdwR1VHSnlTelF4V205amNITjFiVWhHVTJsbWRHSm9SblZqZDFGc2FHbGtNVzVaUW1wMVVVb1NGMmxFYjNKaE5sZEdSRFpMZDNkamMxQnJYM1phYjFFMEdpSkJTRTR3UlRkR2JVeHNkbmN4VmxKcFlscFRXa2RoVlVkRFpYbEZjMHQ0YlRsMzo5N2MwNGI3OA",
+        "profileId": "power-platform",
+        "title": "Senior Power Platform Engineer",
+        "company": "Roboyo",
+        "location": "India",
+        "url": "https://in.linkedin.com/jobs/view/senior-power-platform-engineer-at-roboyo-4502878283",
+        "tags": [
+          "[Canvas Apps]",
+          "[Power Automate]",
+          "[Dataverse]",
+          "[SharePoint Online]",
+          "[M365 / PL-400]",
+          "[Model-Driven]"
+        ],
+        "source": "linkedin",
+        "description": "Roboyo AI is a category shaper in Applied AI and Agentic Automation. We help leading enterprises move from automation projects and AI experiments into governed, production-grade systems that execute real work across workflows, processes, products and services.\n\nOur heritage is in scaled enterprise automation; our future is Applied AI and Agentic Automation: autonomous agents, AI engineering squads, process orchestration, data and knowledge foundations, and human-in-the-loop governance embedded...",
+        "scrapedAt": "2026-12-23 03:05:46",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-SWpmV0pfclFzZ2pXdkg5V0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVFpUYUUxRGFYSlZRbGxMVDNobWJHZHpURk5WT0V4TFpHSlZNVWxSTFhGUlJ6VTFVVmhUVTBOVE9FTmtlVmRrWWkxQlYyRlBSQzFvUkRWNlNsTnRkVUo2ZDBWRk5FUm1URlJGV0hGaWRqTlVhbTgzUjFGWVNqWlNTV0pETXpjelJURTVXa2xLVkRoeVRuWlFOVk5WTVVOd1NrRjVTVVJmUmpGYWVFNWtlakpYYUhweGJrTVNGMmxFYjNKaE5sZEdSRFpMZDNkamMxQnJYM1phYjFFMEdpSkJTRTR3UlRkR1RVZEJTamRsTmw5V1RuSTFaRzlHTmtWblIydHpjM2cwYVhkbjoyMGYxMTY5Zg",
+        "profileId": "power-platform",
+        "title": "Sr. Power Platform developer (India)",
+        "company": "Important Business",
+        "location": "India",
+        "url": "https://in.jobrapido.com/jobpreview/7462863586088452096",
+        "tags": [
+          "[Canvas Apps]",
+          "[Power Automate]",
+          "[Dataverse]",
+          "[SharePoint Online]",
+          "[Copilot Studio]"
+        ],
+        "source": "jobrapido.com",
+        "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Sr. Power Platform Developer based in India.\n\nThis role offers the opportunity to lead the design and development of enterprise-grade solutions using Microsoft’s modern low-code and AI-powered ecosystem. You will work on innovative digital transformation initiatives that leverage Power Platform, Copilot Studio, SharePoint Online, and Azure services to streamline...",
+        "scrapedAt": "2026-12-23 03:05:46",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
       {
         "id": "jsearch-UzljeG41TllMSlY0UmJvZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTlKT0dZelJIWnNSRlUzVkdWU1VtWlJORE5vU3pObGVHZExPWFpsZUdwUWJqRjVWVVJMVmw4NFRIVldOMlJHU2poRVJra3RXbkZpTm5kWU4yVlRVWHBGVTB0TmFrUlllRUowUzJGTWJuQlJkRFJQYW05WFlsTjJjalpMUm14dFN6QnhTMHhQU1RWZldXUmplblZrTW5WUlNYRmZkbU14UlRaaFdtVk5NRWxYUWpScVlrTVNGMlphWTI5aE5VZFhSV1pNU0doaVNWQTNUV1ZaTFVGUkdpSkJTRTR3UlRkR2RsZGxRVmRhYUMxeVZXdHNkblJKTVVGRFIycFhYMVpTY3pSQjowMDVjYzVhMg",
         "profileId": "power-platform",
@@ -59,10 +179,10 @@
           "[PCF]"
         ],
         "source": "linkedin",
-        "description": "Job Purpose\n\nThe Power Platform Developer II designs, builds, and supports low-code business solutions on the Microsoft Power Platform — primarily Power Apps, Power Automate, and Copilot Studio — replacing manual and spreadsheet-driven processes with secure, scalable, supportable applications, automations, and AI agents. Partnering with business stakeholders and IT teammates, this developer translates requirements into working solutions and owns small to mid-sized efforts end to end with...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:05:47",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -77,10 +197,10 @@
           "[Power Apps Developer]"
         ],
         "source": "shine",
-        "description": "Role Summary\nIn the first few months, you will successfully develop and implement user-friendly applications using Power Apps that enhance business processes and productivity across various teams.\n\nResponsibilities\n- Collaborate with key stakeholders to gather application requirements and gain insights into specific business processes.\n- Design, develop, and deploy applications using Microsoft Power Apps, ensuring they are efficient, scalable, and easy to maintain.\n- Integrate newly developed...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:05:47",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -100,10 +220,10 @@
           "[Dynamics 365]"
         ],
         "source": "linkedin",
-        "description": "Expand Beyond with Nucor\n\nNucor Towers & Structures (NTS) is a new entity within Nucor, the largest recycler and largest manufacturer of steel and steel products in North America, focused on the execution of our strategy to “Expand Beyond” our core business. As a part of Nucor’s New Markets product group, NTS is focused on the exciting growth potential in the power distribution market. Current production facilities are in West Hazleton, PA, Decatur, AL, Crawfordsville, IN and Brigham City, UT...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:05:47",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -124,10 +244,10 @@
           "[Power Pages]"
         ],
         "source": "linkedin",
-        "description": "Company: Trasol Technologies\n\nLocation: Bengaluru, Karnataka (On-site)\n\nExperience: 3+ Years\n\nEmployment Type: Full-Time\n\nHiring: Immediate Joiners Preferred\n\nAbout the Role\n\nTrasol Technologies is looking for an experienced Power Platform & RPA Automation Developer to join our team in Bengaluru.\n\nThe ideal candidate should have strong hands-on experience in Microsoft Power Apps, Power Automate (Cloud & Desktop), and RPA development. You will be responsible for building business applications...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:05:47",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -146,10 +266,10 @@
           "[M365 / PL-400]"
         ],
         "source": "talent.com",
-        "description": "We’re looking for a hands-on Microsoft Power Platform developer to build a procurement workflow app and reporting dashboard within an enterprise Microsoft 365 environment. You’ll work with our delivery team from design and implementation through deployment and handover.\n\nWhat you’ll do\n• Build a Power Apps Canvas app for procurement requests, quotation comparisons, documents, approvals and purchase request-to-purchase order tracking.\n• Use Power Automate to route approvals, send reminders...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:05:47",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -167,10 +287,10 @@
           "[Copilot Studio]"
         ],
         "source": "shine",
-        "description": "Power Platform Engineer\n\nCompany: Aheadrace\n\nWebsite: Visit Website\n\nLinkedIn: Visit LinkedIn\n\nBusiness Type: Small/Medium Business\n\nCompany Type: Product & Service\n\nBusiness Model: B2B\n\nFunding Stage: Pre-seed\n\nIndustry: Information Technology\n\nSalary Range: 12-45 Lacs PA\n\nJob Description\n\nWe are looking for an Microsoft Copilot / Power Platform Engineer who can build Microsoft Copilotbased agentic solutions , configure workflows, and integrate them with enterprise systems. You will work...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:05:47",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -188,10 +308,10 @@
           "[M365 / PL-400]"
         ],
         "source": "xoriant jobs",
-        "description": "Job Requirements\n\nJob Description: Power Platform Administrator – Microsoft Admin\n\nLocation: Bangalore | Experience: 5–7 Years | Work Mode: Hybrid\n\nAbout the Role\n\nWe are looking for an experienced Power Platform Administrator with strong expertise in administering and managing the Microsoft Power Platform environment. The role will be responsible for platform governance, environment management, security administration, user access, licensing, monitoring and ensuring the stability, security and...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:05:47",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -3183,6 +3303,300 @@
     ],
     "full-stack": [
       {
+        "id": "job-f7d5c74",
+        "profileId": "full-stack",
+        "title": "Staff Software Engineer (TS/SCI)",
+        "company": "Okta",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-front-end-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Maryland Remote\n\nSecure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-UExZOXZsRFgtOExqa29wOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamszUmxaVWVuVk9iM1p5VTIxVU5GTlJVVjh3Y1RBNGNXTnFaVzEyZEU5NGNVcHhPVVZIT0RjMVNtdG5Zbk5ET1dkR09TMVFORlozVjNWdlpuZHBURUV0ZVRad01GVnpXRVJIYURkVE1WTmljV2s1U2tFME9EaERWVVpRWVVac1lYZDJOM0pPWlRJek5WUjBlRFY2VW05bWRqaHZObDlCTm5KRE1HcFJhMVJ1Vm1wQmVua1NGMnBxYjNKaE5HVjBTR0p4U1hoak9GQTVkVzFxYTFFMEdpSkJTRTR3UlRkRmNHNXhkR3gyYzBkek9FVXljbXRpWkRVMU0xbG5SakUyZVc5Qjo3YjllZDUxMA",
+        "profileId": "full-stack",
+        "title": "Freelance Agentic Full Stack trainer (Telugu)",
+        "company": "Entri",
+        "location": "India (Remote)",
+        "url": "https://in.linkedin.com/jobs/view/freelance-agentic-full-stack-trainer-telugu-at-entri-4504434700",
+        "tags": [
+          "[GitHub]"
+        ],
+        "source": "linkedin",
+        "description": "Role Description\n\nThis is a part-time, remote role for a Freelance Agentic Full Stack Industry Expert (Telugu) at Entri. The expert will mentor learners in Agentic Full Stack Development and the MERN Stack through live sessions, live coding and hands-on demonstrations. Responsibilities include resolving doubts, reviewing assignments and GitHub code, guiding end-to-end projects, tracking learner progress and preparing learners for jobs through mock interviews, resume reviews and portfolio...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-ek5UUDI5QUY5Ym95dldPRkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbFYwTlRSRlMwNWZVVEpGTkVkaFNVRnRRa2RSYVZSbE0zYzFla2hNWTFSdlQxWkRMVVpKTlZwTFFXMU5VV1l0WkRscmQxSTBTV1ZQTFdoMlQya3dOVXN6VFd4b0xVTk9ZVmRQWjNCek5FSlpSWGhyYlZKUkxUWkpVa3B5TWtkV2NXdFhYekpSZVV3NWRsUldOV0UwYlU5WFZFTk5SR3hHTVZCS1IxazJZblJ6WldzdGJEVVNGMnBxYjNKaE5HVjBTR0p4U1hoak9GQTVkVzFxYTFFMEdpSkJTRTR3UlRkSE9YWkJWemxIVVdOc1NXeElVMHcxTFdKemNGSkZXRTFaVUUxQjo5NGE5ZTgxYQ",
+        "profileId": "full-stack",
+        "title": "Lead Full Stack Developer – React.js & Node.js- Kochi",
+        "company": "Linnk Group",
+        "location": "Kochi, Keralam, India",
+        "url": "https://in.linkedin.com/jobs/view/lead-full-stack-developer-%E2%80%93-react-js-node-js-kochi-at-linnk-group-4504570315",
+        "tags": [
+          "[PostgreSQL]"
+        ],
+        "source": "linkedin",
+        "description": "Greetings from Linnk Group!\n\nJob Title: Lead Full Stack Developer – React.js & Node.js\n\nLocation: Kochi, India\n\nExperience: 8+ Years\n\nEmployment Type: Full-time\n\nJob Summary\n\nWe are looking for an experienced Lead Full Stack Developer with strong expertise in React.js and Node.js to lead development teams and architect scalable enterprise SaaS applications. The role involves hands-on development, technical leadership, and building high-performance solutions across frontend and backend...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-UjBfX2p6LUgyaDVNS0lVRUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWEZQVkROUGJreFBTVVZEVFhBemVtbFlXWGN0T0dOV09GaExSR3RpZWxab1ptNTZXRXBCYW1aRlZWcFRkbTExVjJGb2QzWmZWWGxDTWpkbU1Ga3pRbHBhTFZWc05EaGlWRUZIU0U4NFRVZDFaVXhwWVVaaVVHRllObWh4YW5GT1kxUklWMU5ZZHpaTmIxQjJZak40VTBOZlZEZEZXbTFoVEhKblIyVk5PV0Z0T1RBMmJ6RVNGMnBxYjNKaE5HVjBTR0p4U1hoak9GQTVkVzFxYTFFMEdpSkJTRTR3UlRkRk1VMW9MWEY0VkdWclZHZGFibEYwVDFvM1RsUkZkMmhRTTBGbjo1OTAwYzQ2Zg",
+        "profileId": "full-stack",
+        "title": "Full Stack Developer (Python + React + AWS) - Hyderabad (Contract)",
+        "company": "UFT — Inspired Innovations",
+        "location": "India",
+        "url": "https://www.shine.com/jobs/full-stack-developer-python-react-aws-hyderabad-contract/uft-inspired-innovations/20341643",
+        "tags": [
+          "[PostgreSQL]"
+        ],
+        "source": "shine",
+        "description": "Job Description\nWe are seeking a senior Full Stack Developer with 8-10 years of experience to design, develop, and maintain scalable web applications using Python on the backend and React with TypeScript on the frontend. The role involves building RESTful APIs and microservices, optimizing PostgreSQL databases, deploying on AWS, and collaborating with customer stakeholders to deliver secure, high-performance solutions on Ubuntu.\n\nRequired\nB.E / B.Tech in Computer Science or related field\n8+...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-7da6a670",
+        "profileId": "full-stack",
+        "title": "Senior React Full-stack Developer",
+        "company": "Lemon.io",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Angular]",
+          "[.NET]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: New York, NY\n\nURL: https://lemon.io\n\nLemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.\n\nNew roles for Senior React Full-stack Engineers come in all the time, and several are open right now.\n\nTwo ways to work with clients\n\n• Contract: most roles are contract-based. You join the...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-4294dcb3",
+        "profileId": "full-stack",
+        "title": "Senior IT Operations Specialist",
+        "company": "Hopper",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/hopper-senior-it-operations-specialist?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[GitHub]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: India - Remote\n\nAbout the Role\nCustomer advocacy is at the heart of Hopper, and customer service is an important driver of core business metrics, in particular retention and lifetime customer value.\nAs a Senior IT Operations Specialist, you will be vital in ensuring that Hopper's customer service tools are optimized from a process, maintenance and operational perspective, so the needs of our service delivery teams and our fast-paced business are met.\nYou will join our CS Systems...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-2cc13ab8",
+        "profileId": "full-stack",
+        "title": "Staff Backend Engineer (Go), Application Lifestyle",
+        "company": "GitLab",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Remote, United Kingdom\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": true
+      },
+      {
+        "id": "job-12fe1278",
+        "profileId": "full-stack",
+        "title": "Sr. Litigation & IP Counsel",
+        "company": "HighLevel",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/highlevel-sr-litigation-ip-counsel?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: United States\n\nReporting to : Vice President of Legal\n\nAbout HighLevel\n\nHighLevel is the AI-powered business operating system that has served about 1 million businesses worldwide. We started in 2018 with one conviction: help small businesses get more customers and make more money. That conviction hasn’t changed. What has changed is the scale at which we’re doing it.\n\nWhat started as an agency platform grew into a full operating system with AI at the core, one that now powers how...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-4d637faf",
+        "profileId": "full-stack",
+        "title": "Quality Engineering Lead",
+        "company": "SGS",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/sgs-quality-engineering-lead?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Azure DevOps]",
+          "[GitHub]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Mississauga, ON, Canada\n\nCompany Description\nSGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With over 97,000 employees in 130 countries and operating a network of more than 2,400 offices and laboratories, we provide services to almost every industry by assuring quality and safety of products and services.\nTrusted all over the world, SGS is a...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-5ec55fb5",
+        "profileId": "full-stack",
+        "title": "Senior Software Engineer, Fault Tolerant Quantum Computing",
+        "company": "NVIDIA",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-fault-tolerant-quantum-computing?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: US, CA, Remote\n\nNVIDIA’s CUDA-Q Architecture and FTQC Development team is looking for a Senior Software Engineer to shape how we build and validate software for fault-tolerant quantum computing. We’re seeking strong C++ and Python skills, experience architecting complex software systems, and a research background in quantum error correction (QEC). You’ll be accountable for core components of the CUDA-Q fault-tolerant software platform from design through deployment. We’ll work...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-21fd8de5",
+        "profileId": "full-stack",
+        "title": "Lead Software Engineer - Data Warehouse",
+        "company": "ACT Education Corp.",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/act-education-corp-lead-software-engineer-data-warehouse?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[PostgreSQL]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Iowa City, Iowa, United States\n\nURL: https://act.org\n\nAt ACT, Your Work Makes a Difference\n\nEducation has power – a power that changes lives forever. It creates opportunities that lift up individuals, their families, and sparks societal change that echoes through generations to come. From our grassroots we have fought the good fight for inclusivity in education, and we remain devoted to helping anyone who struggles to access that power. This is what matters to us and we must do...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-amFZVGZlRUVYYmc4VF90Q0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa2hNTTBwc1gxaE5RVzlaVjNGcVVVdHpNVk5sVEVKTllrY3dUMnh1Y0hkbVZGcFdSRkpIYjAxUk1GVlFNWGh4V1haWWNUTXRaRWx6YzFSdE9GcE5WbmR0Y1c5bmVVZHFWVzF3UmxwdldWZGpPRzlYZFRGWGMzQTVhRm8wZG1oRWFYTkVSMHhxWm5ReE1reEZkWGhsYXpWS2EwbHJZbEUxV2xGMFNWcHdiblpCVkhGU0xYZ1NGMnQ2YjNKaE9XRlJTazFNUm1oaVNWQXRVRkJNTUZGdkdpSkJTRTR3UlRkR1luUmpVbGRmTlV0a0xVUjZRazFmYVRCbmQzcEVSMFJxWld0UjpmN2MwYzhiNw",
+        "profileId": "full-stack",
+        "title": "Angular Engineer – Remote (India, US & Germany)",
+        "company": "RemoteJobsOne",
+        "location": "India (Remote)",
+        "url": "https://in.linkedin.com/jobs/view/angular-engineer-%E2%80%93-remote-india-us-germany-at-remotejobsone-4504085301",
+        "tags": [
+          "[Angular]"
+        ],
+        "source": "linkedin",
+        "description": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder.\n\nThis is a fully remote position, open to candidates based in India, United States and Germany.\n\nPay: $90/hr\n\nAs an Angular Engineer, you will work remotely on an hourly paid basis to review AI-generated Angular code, frontend architectures, and technical explanations, as well as produce...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-Q2VMTkpibVVvMjNIN2R0RkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbDlGVWxOcFV5MVFaaTF2WjNNM1VqWklhMm8xWldGRlZXWkVlRlJ0VTBkeVFWcDZaVTgxTUdvM04zUmpaM1pHYVVkV1pUWmpTM3BCWTJkc05EZFVSbXhvWHpNd1RYbDFTMFpTWVVzdFkzaFJSbkJGUmxjdE9YUmxOVUp5ZDBObWRETjFWa0pVUmtvMVNWWTRaRTlXWVhoNmRWZDVUazVtVDBGeE9FSjZTV0Z5VldkdGMyNFNGMnQ2YjNKaE9XRlJTazFNUm1oaVNWQXRVRkJNTUZGdkdpSkJTRTR3UlRkSVh6STJTelZsVEhaSlRsZERRbWt5ZEdseFh6UjRMVk5DT1hwMzphNGQzYThhYQ",
+        "profileId": "full-stack",
+        "title": "Angular Developer - Madipakkam",
+        "company": "Sanvi Engineering And Business Consulting Solutions",
+        "location": "India",
+        "url": "https://in.linkedin.com/jobs/view/angular-developer-madipakkam-at-sanvi-engineering-and-business-consulting-solutions-4503653178",
+        "tags": [
+          "[Angular]"
+        ],
+        "source": "linkedin",
+        "description": "• Job Opening: Angular Developer*- Chennai - Madipakkam\n• Company:* Leading Tourism Brand\n• Location:* Madipakkam, Chennai (Work From Office)\n• Experience:* 3-4 Years\n• Salary:* Rs. 30,000 - Rs. 40,000 per month\n• Joining:* Immediate Joiners Preferred\n\nAbout The Role\n\nWe are looking for a passionate and skilled Angular Developer to join our tech team. You will be responsible for developing and implementing user interface components using Angular concepts and workflows.\n\nKey Responsibilities\n\n•...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-ZDZkcGpSNUNsWU1EQ0MwQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV1pHWlhGQlVFWkRja1pUUlRsWU4zY3dhRzkxYmpkMFpIaERjRXBTTjJ0Q2FsaHlkR1pEWDBaWk9HY3RVRlo0YnpadGJYRlJOMFJQVTFodWVsTnlOMFkxWVV4WVRHTkVjM2hFYm5wM1QySXdUMHBVYTIwMlVtTTNUa0o1TjFOcFFrbHphbWRzVWxSYVFURldUVzFLU2xZMFRFTmlaWEJMT1RGYWJrdG9iRlpaVEhKU1kyZ1NGMnQ2YjNKaE9XRlJTazFNUm1oaVNWQXRVRkJNTUZGdkdpSkJTRTR3UlRkSUxVYzBkMmxuUlRob2FVOXhkRkJNVW5scGNETlFSbFl0T1ROQjo2ZTMzYWI5Mw",
+        "profileId": "full-stack",
+        "title": "Fullstack Developer / Angular Developer",
+        "company": "ADV TECHMINDS",
+        "location": "Haryana, India",
+        "url": "https://www.ziprecruiter.in/jobs/645221151-fullstack-developer-angular-developer-at-adv-techminds",
+        "tags": [
+          "[Angular]",
+          "[.NET]",
+          "[MSSQL]"
+        ],
+        "source": "ziprecruiter india",
+        "description": "Job Responsibilities:\nExp : 3 - 8 years\n\nMandaotry experiance : Asp.net, MVC, C#, SQL, Angular\n\nNo.of Positions : 20\n\nLocation : Gurgaon\n\nSoftware Development using Web development tools such as ASP.NET, MVC, Angular, JS, and jQuery.\n\nWriting SQL Queries, Stored Procedures, Triggers and Views\n\nUtilize established development tools, guidelines, and conventions.\n\nMaintain application source code versions for any changes.\n\nResolve any defects in systems.\n\nPrepare test-based applications for...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-YkNXOWt4dHhOemlWUFZXQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVWhtVERGamFsSXRObTlRYTJobGEwaEZiazE1VWxodmNFZHpUeTEzWjBSWVgxZ3RWSGR1UWtnNVoxZEJNa1ZQVDNWdmJGTldRbUpSVTFwelJqRlhSSFpqVmpBemRuTklia1ZuUjNONVZYYzNORmxWV0U1Q1R6RTROR2huY0hCSmFsOW9SelJpTmtvNFpXbHJVbWRWUjJ4V0xWOXJjWEZhVTFkSVlWTmhMVEZhU1VOcVRub1NGMnQ2YjNKaE9XRlJTazFNUm1oaVNWQXRVRkJNTUZGdkdpSkJTRTR3UlRkSWFXWm9WV051Wm5JeVNtdzJSR2xOUlVSdVlrRkhjMWhsYjJGMzpiNDg1Njc4Yg",
+        "profileId": "full-stack",
+        "title": "Angular Developer (2-5 years)",
+        "company": "Siemens",
+        "location": "Chennai, Tamil Nadu, India",
+        "url": "https://talent500.com/jobs/siemens/angular-developer-2-5-years-chennai-T500_SM_474797/",
+        "tags": [
+          "[Angular]"
+        ],
+        "source": "talent500",
+        "description": "You'll make a difference by: Having proficiency in Angular, JavaScript, HTML5, Web Application Development, node.js, golang, GIT. Having deep knowledge of Angular practices and commonly used modules based on extensive work experience. Having experienced on web application development and REST concepts. Hands on with Extensive unit testing and cypress knowledge for front end applications. Being expert in debugging and Troubleshooting. Demonstrating the flexibility to work on backend with...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-eHdsU1RuMzdFZDh4UTEwakFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVGRWTTBoTExWUldhMjlMVVc5QmFFUTRORkZKYnpoRFIwRjVNelZNVmxWb1p6ZENkamcyWVhKeldGRnBUMk53VFRSUU5FaERVR040WWtWUVRWZzFNV3B5U1ZOSmRqTkxjM1J3WVZkV1dsTm9Za041UzFCVlNGRXRZMVJ4VDA1UFJuazNVSEo2T0hONFJVaFVPSGhGTTNkMmFVNURUWHB2U0hac2JuTkdTVGxNYVhVMVJGb1NGMnQ2YjNKaE9XRlJTazFNUm1oaVNWQXRVRkJNTUZGdkdpSkJTRTR3UlRkR1VIRTVhVXBHY0dRMlpXOWphMkZ5WWtoWmNWRTFNbGhxZWsxQjo3NGE3MDQ3NQ",
+        "profileId": "full-stack",
+        "title": "Applications Developer (Location - Chennai) - Fullstack Angular & >net",
+        "company": "UPS",
+        "location": "Chennai, Tamil Nadu, India",
+        "url": "https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25009896EXTERNALENGLOBAL/Applications-Developer-Location-Chennai-Fullstack-Angular-net",
+        "tags": [
+          "[Angular]",
+          "[.NET]",
+          "[MSSQL]"
+        ],
+        "source": "ups jobs",
+        "description": "Before you apply to a job, select your language preference from the options available at the top right of this page.\n\nExplore your next opportunity at a Fortune Global 500 organization. Envision innovative possibilities, experience our rewarding culture, and work with talented teams that help you become better every day. We know what it takes to lead UPS into tomorrow—people with a unique combination of skill + passion. If you have the qualities and drive to lead yourself or teams, there are...",
+        "scrapedAt": "2026-12-23 03:06:04",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
         "id": "jsearch-RG83NUd2c3NZS2VqRWtXakFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWE0zWW5JeVpsUnhlVVJCYlhoSVVuQkdiR2N3VERZMWVIUmZUMEpzYzJWTVNXUTVjMFZNV2pWcFdqRnhRMGhtYW10TVVHVlhTSFUyVEZWc09VNVBlRjlQZW5kRk9GUTNOWGwwYUcxclMwcDBVVlIzVDB4Zk4wNWthakl4TUdwNWNFczNjMGgyTUV4VVVHUmtYMkpXYzJ4TFFYSnFaa1U0VUdoMVlVOHpWVTB6V1ZJek9YTVNGMm8xWTI5aFgzRXpTV0Z5YVhObFRWQndPVTk0ZDBGTkdpSkJTRTR3UlRkSWFIWk1OamxsZVd0cE1XdGpaVjkwZW5CZldXWnlNVzFzVFRkQjo2MWExZWFlMg",
         "profileId": "full-stack",
         "title": "Java Full stack",
@@ -3193,10 +3607,10 @@
           "[Angular]"
         ],
         "source": "ntt data careers",
-        "description": "Job Requirements\n\nJava full stack dev (java , springboot , microservices ,Angular (relevant 2 yrs), database , any cloud(relevant 1 yrs)\n\nWork Experience\n\nJava, Springboot,Microservice,Angular",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:10",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -3211,10 +3625,10 @@
           "[Angular]"
         ],
         "source": "p&g careers",
-        "description": "Job Location\nHYDERABAD OFFICE APAC PSC GDOP\n\nJob Description\n\nP&G was founded over 180 years ago as a simple soap and candle company. Today, we're the world’s largest consumer goods company and home to iconic, trusted brands that make life a little bit easier in small but meaningful ways. We've spanned three centuries thanks to three simple ideas: leadership, innovation and citizenship. The insight, innovation and passion of hardworking teams have helped us grow into a global company that is...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:10",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -3231,10 +3645,10 @@
           "[Azure DevOps]"
         ],
         "source": "linkedin",
-        "description": "Lead – Full Stack Development (React.js & .NET)\n\nDepartment: Software Development\n\nEmployment Type: Full Time\n\nOverall Experience: 6–10 Years\n\nLocation: Karnataka, India\n\nJob Summary\n\nWe are looking for a hands-on Technical Lead with strong expertise in React.js, ASP.NET Core and SQL Server, along with proven experience in team management and technical leadership.\n\nThe candidate will be responsible for the development, enhancement and maintenance of our enterprise products, including HRMS...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:10",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -3249,10 +3663,10 @@
           "[Angular]"
         ],
         "source": "netapp careers",
-        "description": "Job Summary\n\nWe are seeking a Full Stack Developer (5–8 years exp) to design, build, and develop web applications that drive our AI-powered solutions. This is a hands-on role requiring strong ownership of both front-end and back-end development. Implement scalable, performant applications by Leveraging AI-assisted development tools and intelligent APIs. Collaborate with cross-functional teams to deliver innovative solutions, ensuring reliability, security and user-centric design.\n• Design...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:10",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -3267,10 +3681,10 @@
           "[Angular]"
         ],
         "source": "apna jobs",
-        "description": "Java Full Stack Developer – Spring Boot & Angular (copy below to workday job description field) Build and enhance business-critical applications as a Java Full Stack Developer working with Spring Boot and Angular at Citi. In this role, you will design, develop, and support application systems within Citi's Technology organization, directly contributing to the analysis and programming work that keeps key platforms running smoothly. It's an opportunity to deepen your full stack development...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:10",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -3285,10 +3699,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote\n\nShape the future of trust in the age of AI\nAt Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex problems and making the internet safer for everyone, this is your place .\n\nWhy join us:\n\n• Mission-driven teams: Work alongside industry veterans from Meta, Uber, Citi, and...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:10",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3303,10 +3717,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Sacramento, California, United States\n\nURL: https://cribl.io/\n\nJoin the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice, control, and flexibility to manage and analyze telemetry for both humans and agents, so...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:10",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3321,10 +3735,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote - United States\n\nWho We Are\nVultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:10",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3339,10 +3753,10 @@
           "[Angular]"
         ],
         "source": "linkedin",
-        "description": "Full Stack Engineer – Angular & Web Technologies\n\nCompany Overview\n\nWe are a US-based AI-powered SaaS company transforming how enterprises manage IT and cloud operations. Our hyper-automation and observability platform helps organizations simplify complex multi-cloud environments by bringing monitoring, automation, security, and operations together in a single intelligent platform. By leveraging AI and automation, we enable businesses to reduce operational overhead, improve reliability, and...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:10",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -3357,10 +3771,10 @@
           "[Angular]"
         ],
         "source": "shine",
-        "description": "Senior Angular Developer\n\nAbout the Role:\n\nWe are looking for an experienced Senior Angular Developer with strong hands-on coding expertise and practical experience working with Angular 17 or higher versions.\n\nThe ideal candidate should have excellent programming skills, a strong understanding of modern Angular architecture, and the ability to independently develop scalable, high-performance web applications.\n\nShift Timings:\n\n2 PM - 11 PM\n\nKey Responsibilities:\n• Design, develop, and maintain...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:10",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -3375,10 +3789,10 @@
           "[Angular]"
         ],
         "source": "linkedin",
-        "description": "🚀 We're Hiring | SAP Commerce Frontend Developer (Angular)\n\nWe are looking for experienced SAP Commerce Frontend Developers for a Support Project.\n\n📌 Job Details:\n• Role: SAP Commerce Frontend Developer\n• Experience: 5–6 Years\n• Must-Have Skill: Angular\n• Work Locations: Hyderabad / Bangalore\n• Preferred Location: Chennai\n• Work Mode: Hybrid\n• Shift Timings: US Shifts (Night Shifts)\n• Project Type: Support Project\n• Interview Process: 2 Virtual Rounds\n\n💻 Key Skills & Responsibilities:\n•...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:10",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -3393,10 +3807,10 @@
           "[Angular]"
         ],
         "source": "shine",
-        "description": "Senior Angular Web Developer\n\nAbout the Role\n\nWe are seeking an experienced Senior Angular Web Developer with strong expertise in Angular, TypeScript, JavaScript, HTML5, CSS3, and Java Spring Boot to design, develop, and maintain enterprise scale web applications. The ideal candidate will lead front end architecture initiatives, drive best engineering practices, collaborate with cross-functional teams, and contribute across the full application stack.\n\nKey Responsibilities\n• Design and...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:10",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": true
       },
@@ -3412,10 +3826,10 @@
           "[Azure DevOps]"
         ],
         "source": "quest global",
-        "description": "Job Requirements\n\nResponsibilities\n\n· Demonstrate excellent Leadership, hands on Technical, Design & Architecture skills and lead the team to arrive at optimal solutions for business challenges.\n\n· Able to distill complex technical challenges and requirements to actionable and explainable decisions.\n\n· Lead the Technical team for driving the strategic agenda for product and platform development. Ability to work with Software Architect, Engineering Manager, Product Owner and Dev team.\n\n·...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:10",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -20986,6 +21400,97 @@
     ],
     "financial-analyst": [
       {
+        "id": "job-65253c32",
+        "profileId": "financial-analyst",
+        "title": "Clinical Quality Auditor",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/humana/jobs/clinical-quality-auditor",
+        "tags": [
+          "[Audit & Compliance]"
+        ],
+        "source": "himalayas",
+        "description": "Become a part of our caring community The Quality Assurance, Clinical Professional 2 supports and implements programs to establish high quality standards in clinical products and services.",
+        "scrapedAt": "2026-12-23 03:06:22",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-N3k1NGlUWm5ibHVmRXhTZ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbEZ6Wlc4eFprSnhNV1JVUlhwM1QzTXdhMmh5YzNoV05VZFFTM1ZuV0c0eFNVZGxPVFZYTkVvMGFqaDJPWHAyWHpkbk9EWkJhV1pOY1RCQ1NYb3RNamwxZUVKdWNqa3ljR0phTWpWT1dHcEhaVkJ5VkdsYWFIcGlOV0ZNWVZSR2JuZG5VbWR1UlVOYVpFdHZVM2RhVFRSWlpUbG1RVmRaU1Y5aWNtNVRaV3RxVmpOWmFVSVNGM0Y2YjNKaFgzSmZUelJQU3pRdFJWQXdjRzVoZVVGRkdpSkJTRTR3UlRkR2FIbFljMXBZZGxOWWFuRkphMlozZGtGU1QwMTFTemRVYkZwQjpiMzM5ZDg5NA",
+        "profileId": "financial-analyst",
+        "title": "Finance Auditor - Taxation",
+        "company": "Avenues Consulting",
+        "location": "India",
+        "url": "https://www.shine.com/jobs/finance-auditor-taxation/avenues-consulting/20321640",
+        "tags": [
+          "[Audit & Compliance]"
+        ],
+        "source": "shine",
+        "description": "Role Overview\nThe Finance Auditor position is a critical role within the organization, accountable for ensuring the integrity and accuracy of financial reporting through comprehensive audits and assessments. This role will directly contribute to maintaining compliance with regulatory requirements and enhancing financial processes.\n\nDuties and Responsibilities\n- Conduct detailed audits of financial statements and supporting documentation to verify compliance with statutory regulations....",
+        "scrapedAt": "2026-12-23 03:06:22",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-RlNMeXVwS3I4ZFlvVGJFSEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXblJHVlZSNE5qaGZkM2hWWTJoaGVqQXdhbnB3ZFdrdFVHcEpZemxZUzBKcGRqSllSMUo2UjJ0VE1qbEVPSEJZYWw5blNXMWFUazlmWm0xNFZIRTFVREY1Y0Y5VGNIQkVhVmhhUjNwU2VYSm5kRTVLZURGVWEwOHRWR3BaYUUxTWVFbFdNMHByVERSSExXdHlia3huY0hsVVZUSm1PSEY0YkZONFdIZDNMVXhoV2w5UFh6VVNGM0Y2YjNKaFgzSmZUelJQU3pRdFJWQXdjRzVoZVVGRkdpSkJTRTR3UlRkR2NubDFTVjlXZDBkemFWTkhZVWxMYlZGWGRqSlVWelJuWVdWMzoxMTM1OWI5OA",
+        "profileId": "financial-analyst",
+        "title": "Assurance - Financial Statement Audit - Associate",
+        "company": "PricewaterhouseCoopers (PwC)",
+        "location": "Bengaluru, Karnataka, India",
+        "url": "https://www.instahyre.com/job-592264-assurance-financial-statement-audit-associate-at-pricewaterhousecoopers-pwc-bangalore/",
+        "tags": [
+          "[Audit & Compliance]"
+        ],
+        "source": "instahyre",
+        "description": "As a Financial Statement Audit Associate, you will contribute to financial statement audits at PwC Acceleration Center India, helping teams examine financial reporting, transactions, disclosures, and internal controls for clients. This role offers the chance to develop your understanding of accounting and auditing standards while analyzing data, reviewing financial documents, and documenting audit work. You will use digital tools to interpret information and help teams assess risks of material...",
+        "scrapedAt": "2026-12-23 03:06:22",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": true
+      },
+      {
+        "id": "jsearch-cGhiQW9jRjZtaU9rQmFvOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVGh6VW1GTVJVUXRVMnByWkV0TFRXTkthbkJoUmtsV2FETTFVMGx1TTJjelVFMXNUMDVSVmxOS1MzbEdNRE5QUlV0RVQyYzRkVXAxYmpKbmVXeDRhR3hDZFRob1Z6RnNSbEZRYzNZNU16UnVTRWhDUkRGRGMydDNWazVvT0ZSdk5VeHNlWEV0Um1FdGRYcERWRGhwVkdRME1WVkpVbmRyVkUxVWJtVjFkSFpNWmpKVVQzUVNGM0Y2YjNKaFgzSmZUelJQU3pRdFJWQXdjRzVoZVVGRkdpSkJTRTR3UlRkSVREYzFjRmx0TlhKcVVrcDVjM1V4VjNOMGEyMVZkWFJOYWxoMzo4NDJhOTkxNw",
+        "profileId": "financial-analyst",
+        "title": "Associate Audit & Assurance Gurugram (India)",
+        "company": "Vaish",
+        "location": "India",
+        "url": "https://www.shine.com/jobs/associate-audit-assurance-gurugram-india/vaish/20289150",
+        "tags": [
+          "[Financial Analysis]",
+          "[Audit & Compliance]"
+        ],
+        "source": "shine",
+        "description": "Associate Audit & Assurance Gurugram (India)\n\nA qualified Chartered Accountant (CA) with solid expertise in audit, financial reporting, and assurance services within a professional CA firm environment. Experienced in leading audit assignments, preparing financial statements, evaluating internal controls, and ensuring compliance with applicable accounting standards and regulatory frameworks. Adept at identifying operational and financial risks, strengthening governance processes, and delivering...",
+        "scrapedAt": "2026-12-23 03:06:22",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-S19pS01DZFZ1REp6TWpDcUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa3hGU2pSb2JHVnBaRVJ1YlU5Q1JYUlZlR3BUT1hkeVVqZFVaSHBsTlVrMVRsSkhTVXQxY1ZCeFUyeHFkME01TlU4dFdFOVZTSE5uTFRodVpFSjJjREpKYWtKeWRURXlkWEppTlRkeFVqSjBjVjgyUWpST01qTmxTMTkzTm5KNFdrYzNTRGRaVDFkbWVVNHpka001VFhNdGRVNTFTbkpwYURjM1duTk9Zbk5qU0hsWmJGTVNGM0Y2YjNKaFgzSmZUelJQU3pRdFJWQXdjRzVoZVVGRkdpSkJTRTR3UlRkR1MwVlFkbmMwYzBWV1QzQkdTMEV0WVMxSFFUWnBhVTh4V0VaMzozZWE5NmQwMA",
+        "profileId": "financial-analyst",
+        "title": "Audit Associate - Support Services - Internal Audit",
+        "company": "Kotak Mahindra Bank",
+        "location": "Noida, Uttar Pradesh, India",
+        "url": "https://www.instahyre.com/job-525250-audit-associate-support-services-internal-audit-at-kotak-mahindra-bank-noida/",
+        "tags": [
+          "[Audit & Compliance]"
+        ],
+        "source": "instahyre",
+        "description": "Full-time, on-site Audit Associate role in the Internal Audit function within Support Services in Noida, India. The role supports the internal audit team.\n\nWhat You Will Do:\n\nAssist in the planning, execution and reporting of internal audits. Review financial statements, identify control weaknesses and make recommendations for improvement. Help develop audit programs, conduct fieldwork and document audit findings.\n\nWhy It Might Be a Fit:\n\nSuits someone who wants hands-on exposure to internal...",
+        "scrapedAt": "2026-12-23 03:06:22",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
         "id": "jsearch-X254VGh4MUNyNkxEeER6SEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWE5YYzBWcGFGQmFSVFZQVjFKQ1ZXaEtSRkF3U0dJMFVVSTVaSGxSUVZOSkxXbGlVbTFyUzJSRFVIbHdZMFJNTWtadmNWOVVVbXBrT1haTlEwbFNOazVWZGtSdk1WOUlhVjl1Um1wc2IzWTFkMU14Y3pGcVpEUm9kM1pITm01aExYVjZUVlJxWWpWRWFXcFFTWGRUZVdveFF6VTFiekpTWW1sS2JXbFVVV2hyUjBoZmNUZ1NGM0JhWTI5aFgxaHlVRTFoZEhObFRWQnVObTFLTkVGM0dpSkJTRTR3UlRkR1JuZHFhVFF5TmpWNUxUWjZkV3gxVDI0eWJ6aEhhMWRGVHkxbjplNjI0MjkzYw",
         "profileId": "financial-analyst",
         "title": "Finance Analyst – Management Company Close",
@@ -20997,10 +21502,10 @@
           "[Excel (MOS)]"
         ],
         "source": "linkedin",
-        "description": "About Millennium\n\nMillennium is a global, diversified alternative investment firm, founded in 1989. Defined by evolution, innovation and focus, Millennium’s mission is to deliver results for our investors.\n\nOur people are empowered with both independence and support: the autonomy to pursue ideas with conviction and the backing of a global network committed to collaboration, disciplined risk management and continuous learning. With opportunities to deepen expertise and accelerate development...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:28",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -21016,10 +21521,10 @@
           "[NISM / Markets]"
         ],
         "source": "linkedin",
-        "description": "Role Overview The Financial Analyst plays a critical role in supporting the organization by ensuring accurate financial analysis and modeling to align with customer needs, regulatory standards, and strategic decision-making. Duties and Responsibilities - Construct and maintain comprehensive financial models to facilitate informed business decisions and investment evaluations. - Create detailed information memorandums, teasers, and pitch books for prospective mergers and acquisitions, ensuring...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:28",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -21037,10 +21542,10 @@
           "[NISM / Markets]"
         ],
         "source": "shine",
-        "description": "Position Summary\n\nThe Mergers and Acquisitions Analyst is responsible for delivering accurate financial analyses and insights to facilitate strategic decisions aligned with the organization's growth objectives. This role plays a critical part in ensuring compliance with regulatory standards while supporting the company's M&A activities through comprehensive financial modeling and valuation.\n\nPrincipal Responsibilities\n\n- Execute in-depth financial analysis and develop models to evaluate M...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:28",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -21055,10 +21560,10 @@
           "[Financial Analysis]"
         ],
         "source": "hitachi energy",
-        "description": "Apply today at Hitachi Energy Full time in Bengaluru, India in our Finance department and be part of a diverse and collaborative team. Hitachi Energy is a global technology leader that is advancing a sustainable energy future for all",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:28",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -21077,10 +21582,10 @@
           "[MySQL / SQL]"
         ],
         "source": "linkedin",
-        "description": "Mega Walkin Drive TCS Gurugram on 5th Dec 2026, Saturday-Financial Planning and Analysis, Capital Reporting, Liquidity Reporting.\n\n📅 Date: Saturday, 5th Dec 2026\n\n⏰ Entry Time: 10:00 AM 12:00 PM\n\n📍 Venue: Tata Consultancy Services Limited ,Skyview Corporate Park, TCS GG7, Sector 74A, Gurugram, Haryana 122004\n\nRole: Financial Planning and Analysis, Capital Reporting, Liquidity Reporting.\n\nExperience: 5 years to 15 years\n\nJob Location: Noida\n\nShift Timing:- UK Shift\n\nEligibility\n• 15 years of...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:28",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -21098,10 +21603,10 @@
           "[NISM / Markets]"
         ],
         "source": "parexel",
-        "description": "About Parexel\n\nParexel is a leading global clinical development partner delivering insights-driven clinical and consulting solutions to the life sciences industry. With 22,000+ employees worldwide, we partner with biopharmaceutical companies and research sites to design and deliver patient-focused clinical trials that broaden access and make research a care option for anyone, anywhere.\n\nWe work with focus, agility, and shared purpose, moving with urgency to address patient needs and accelerate...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:28",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -21118,10 +21623,10 @@
           "[NISM / Markets]"
         ],
         "source": "linkedin",
-        "description": "The Opportunity\n\nJoin our Acceleration Center India and help shape the future of business for our diverse client portfolio across geographies and jurisdictions. You’ll work at the heart of global teams across Advisory, Assurance, Tax and Business Services—solving real client challenges through connected collaboration. We’ll help you grow your skills so you can go further. With hands-on learning, cutting-edge tools and an inclusive culture, this is your opportunity to do inspiring work that...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:28",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": true
       },
@@ -21140,10 +21645,10 @@
           "[NISM / Markets]"
         ],
         "source": "linkedin",
-        "description": "Job Description – Associate\n\nDepartment: NBFC & BFSI Audits\n\nLocation: Mumbai\n\nFirm: P G BHAGWAT LLP, Chartered Accountants\n\nAbout The Role-\n\nP G BHAGWAT LLP is looking for motivated and detail-oriented Chartered Accountants to join its NBFC & BFSI Audit team in Mumbai. The role involves conducting statutory and internal audits of Non-Banking Financial Companies (NBFCs), banks, and other financial services entities, with a focus on regulatory compliance, financial reporting, and internal...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:28",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -21159,10 +21664,10 @@
           "[Tally Prime]"
         ],
         "source": "shine",
-        "description": "Purpose of the Role\nThe Audit Associate position is situated within the auditing division and is responsible for executing various audit functions, including statutory audits, internal audits, and tax audits. This role plays a critical part in ensuring compliance with applicable financial regulations and assisting clients in understanding their financial standing.\n\nScope of Work\n- Execute statutory audits in accordance with relevant laws and regulations, ensuring accuracy and adherence to...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:28",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -21177,10 +21682,10 @@
           "[Audit & Compliance]"
         ],
         "source": "shine",
-        "description": "Purpose of the Role\n\nThe Audit & Assurance Associate position resides within the audit department, with accountability for delivering comprehensive audit services to a diverse clientele. This role is critical in ensuring adherence to regulatory frameworks while providing impactful insights that enhance client operations.\n\nScope of Work\n\n- Conduct thorough audits by planning, executing, and finalizing assignments within specified timelines.\n- Prepare accurate financial statements and ensure...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:28",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -21195,10 +21700,10 @@
           "[Audit & Compliance]"
         ],
         "source": "linkedin",
-        "description": "At PwC, our people in audit and assurance focus on providing independent and objective assessments of financial statements, internal controls, and other assurable information enhancing the credibility and reliability of this information with a variety of stakeholders. They evaluate compliance with regulations including assessing governance and risk management processes and related controls.\n\nIn financial statement audit at PwC, you will focus on obtaining reasonable assurance about whether the...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:28",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": true
       },
@@ -21213,10 +21718,10 @@
           "[Audit & Compliance]"
         ],
         "source": "jobleads",
-        "description": "Mumbai, India Full Time 6-9 LPA 0-1 years\nDescription\n\nPerform audit procedures for clients across various industries, ensuring compliance with accounting standards. Assist senior auditors in financial statement review and risk assessment.\nRequirements\n• Qualified CA (Chartered Accountant) or IPCC/CA Finalist.\n• Strong understanding of accounting principles (IND AS, IFRS).\n• Excellent analytical skills and attention to detail.",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:28",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": true
       },
@@ -21232,10 +21737,10 @@
           "[MySQL / SQL]"
         ],
         "source": "stripe careers",
-        "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:28",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "remote",
         "isTargetCompany": true
       },
@@ -21946,6 +22451,62 @@
     ],
     "food-tech-intern": [
       {
+        "id": "jsearch-cnZhMFFFellGTjhib3ZiNkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV3BWWVhKM01saHFRVWRoVldabWVsTnBUa2t4VldOTVNGaFFlSFZRZEdSbGVWWlROMnAxT1doTlRGVXRhRzV3VkV0Uk5FVnBNVmhVWjBwNFdFaDRXRmN3TVRWSk1HaGlTMkpVZEROUVpWZFlRalJKWHpoME5scFlhblpmVEhkMVduVndXWFZ1ZGkxV05uSmhlVUp3VFVwdVYweHBkSEJZUVdSdmNFZGhha0pvTUhJMFJXc1NGM1JFYjNKaE5tMXdURGwxYUdoaVNWQjZabmw2YlVGTkdpSkJTRTR3UlRkSVlsRk9TMk14Y1U5TWJXSnBaRkpEVXpkbFRqTmlSVEYwVUZaQjo3ZjM5MTFmYQ",
+        "profileId": "food-tech-intern",
+        "title": "Food Technology Internship – QC Trainee - FoodTechSafety",
+        "company": "FoodTechSafety",
+        "location": "Bengaluru, Karnataka, India",
+        "url": "https://foodtechsafety.com/job/food-technology-internship-store-operations/",
+        "tags": [
+          "[Food Technology]",
+          "[QA / QC]"
+        ],
+        "source": "foodtechsafety",
+        "description": "Apprentice Trainee / QC Trainee – Stores to support warehouse and store operations in a pharmaceutical manufacturing environment Mumbai and Bengaluru The role",
+        "scrapedAt": "2026-12-23 03:06:39",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-MTZJY1hBRExaOUdLeGFSMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa1IxVUZOTFRYQmZURGxoZW5wckxUVXdUbWR2Um1wamQyVkZZM2gwVWxrMlgyUTJXSEpyTjNWTmVtRldielJLVUVOeVZsWkxiemhSWTE5SVptdHdUVzVHZDNsb1NteFRVblJTWW0xQmRrb3RPRXhpUTNaSlp5MXhaRmhMYURsV1VscFdUM1JsVjJSeFZrVTBkbFJ2T1ZoeVUxRkhUSE5KV1VsemVDMUpkVXhqUkVkV1ZFb1NGM1JFYjNKaE5tMXdURGwxYUdoaVNWQjZabmw2YlVGTkdpSkJTRTR3UlRkR01FUm1jMjVTUzJzeU1GTnVXa1IzZW5WTFRVSlhWSEJOVWpsMzo0ZTAwYmM0ZA",
+        "profileId": "food-tech-intern",
+        "title": "TIG/MIG Welder Apprentice",
+        "company": "Cochin Food Tech Private Limited",
+        "location": "Ernakulam, Keralam, India",
+        "url": "https://myinternships.in/internships/cochin-food-tech-private-limited-is-hiring-tig-mig-welder-apprentice-ernakulam-c9503b",
+        "tags": [
+          "[Paid / Stipend]",
+          "[Food Technology]"
+        ],
+        "source": "myinternships.in",
+        "description": "Cochin Food Tech Private Limited is hiring for TIG/MIG Welder Apprentice in Ernakulam. This opening was listed by Cochin Food Tech Private Limited on the official National Apprenticeship (NAPS) portal of the Government of India and was verified as still open on 24 September 2026.\n\nAbout Cochin Food Tech Private Limited\n\nCochin Food Tech Private Limited is an establishment registered on the National Apprenticeship Promotion Scheme (NAPS) portal (establishment code E10243200057). Registration...",
+        "scrapedAt": "2026-12-23 03:06:39",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-d3NhY08yVmhfWC1tSnRUOUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVkJSY21oMWVUSjZhV3RrZUZKMlJuY3pRbmRPVkROWFduTjBhemRXTVRBeVFYTTJNR3hDVW5oUk5rUmtNWEZ4VlVwM1EyaEpOR2cwVFROTE1GRldOWEZQWmkxQ1pYZDVaMWhNTFdWUWRHeHVkVmhrTjBaWlkyOTZjR3R5ZUZReWFYSnRkamx1Y3kxamRIZG5NalJHUWw4d2JHZDZhbXBvVm1KdlpsQkZRVUpzWVhwa1VYWVNGblZxYjNKaE5tRnhUM05xVkRGelVWQnFTbEJDUlZFYUlrRklUakJGTjBabFRtbFNOVnBUUTJSaFdrNTJWbW8xZUhaRFVVRm9NVEpTZDFFOjY5ZTI2Zjk1",
+        "profileId": "food-tech-intern",
+        "title": "Executive Trainee – Production - FoodTechSafety",
+        "company": "FoodTechSafety",
+        "location": "Alappuzha, Keralam, India",
+        "url": "https://foodtechsafety.com/job/executive-trainee-production/",
+        "tags": [
+          "[Food Tech Intern]"
+        ],
+        "source": "foodtechsafety",
+        "description": "Executive Trainees vacancy at a manufacturing facility in Kohi - Aroor, Kerala. This is an excellent opportunity for fresh graduates in Chemistry who are",
+        "scrapedAt": "2026-12-23 03:06:39",
+        "dateGroup": "2026-12-23",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
         "id": "jsearch-UFhGbjlRY2JfYTQ5LUQ5SUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVVpYWHpoQmIwZEhabEpEV21vMFJ6RkRRMFZ4U1VkUE1GQnBUbGgzZGxsc2FGRkVlVXg2UVhNelVXTk9SRXR4TVRsalp6TmxTSEZYUjB4amEwWjZVMDVtZEZOcVQzaFpjSGgyY214NFMxQnFVemxrUVdGeWVqWTBhM0o1TWxaNGRqUlpjVzQzY0dsZlQxOXdNVWMyVldFNGIxZDZlbVU1ZG1aa1FWSjZiMmwzTTNsVExWZ1NGM1ExWTI5aE5FOXdTVTVIY3pRdFJWQjBURU15ZVZGakdpSkJTRTR3UlRkR1JGOXdWVlV0VVZwUllUWlpaWHBJYXpGSVRGUkxTMlJKTTJ4UjoyNWNlODFjOQ",
         "profileId": "food-tech-intern",
         "title": "Food Technology - Internship",
@@ -21957,10 +22518,10 @@
           "[Food Technology]"
         ],
         "source": "shine",
-        "description": "Food Technology - Internship\n\nAbout the internship:\n\nAs a Food Technology Intern at Metagro Private Limited, you'll support practical food technology work while learning how technical observations, careful testing, and clear records contribute to reliable outcomes.\n• Assist with routine food sample preparation and testing, following provided procedures and handling instructions.\n• Record measurements, observations, and test results accurately, and organize them for review by the team.\n• Help...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:45",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -21978,10 +22539,10 @@
           "[Product Development (R&D)]"
         ],
         "source": "jooble",
-        "description": "Company Description\n\n404 Hunger is Bangalore's first health-focused food brand catering to coders, creators, and tech professionals. We specialize in delivering cold-pressed juices, fruit bowls, and clean snacks directly to workspaces, ensuring that our customers stay fueled for their tasks. With an emphasis on providing real, nutritious food, we take pride in offering functional options that keep energy levels high without relying on unhealthy additives. At 404 Hunger, we craft products that...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:45",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -21999,10 +22560,10 @@
           "[Food Microbiology & Lab]"
         ],
         "source": "careerfit",
-        "description": "Company Description:\nBeginning as a modest caf in 1953, Paradise Food Court Pvt Ltd. (Paradise Biryani) has grown into one of the most admired restaurant chains in the country. It is an iconic fixture in Hyderabad, recognized for serving the best Biryani and award-winning cuisine loved for its purity and taste. With multiple formats including cafes, bakeries, and restaurants, Paradise ensures top-notch quality and hygiene standards. Recognized by respected media for authentic Hyderabadi...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:45",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -22020,10 +22581,10 @@
           "[Dairy / Beverages]"
         ],
         "source": "linkedin",
-        "description": "Job Title\n\nQuality Intern – Anekal\n\nLocation\n\nAnekal\n\nExperience\n\nFresher\n\nRoles and responsibilities\n\nKey Responsibilities\n\n• Inspect raw materials and packaging for quality and compliance.\n• Conduct in-process and finished goods checks to ensure batch consistency.\n• Implement quality control systems and update relevant SOPs.\n• Investigate quality deviations and customer complaints using root cause analysis.\n• Maintain documentation for internal audits and external certifications.\n• Coordinate...",
+        "description": "",
         "scrapedAt": "2026-12-21 03:06:45",
         "dateGroup": "2026-12-21",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 21, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -22186,6 +22747,567 @@
   },
   "allJobs": [
     {
+      "id": "jsearch-cnZhMFFFellGTjhib3ZiNkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV3BWWVhKM01saHFRVWRoVldabWVsTnBUa2t4VldOTVNGaFFlSFZRZEdSbGVWWlROMnAxT1doTlRGVXRhRzV3VkV0Uk5FVnBNVmhVWjBwNFdFaDRXRmN3TVRWSk1HaGlTMkpVZEROUVpWZFlRalJKWHpoME5scFlhblpmVEhkMVduVndXWFZ1ZGkxV05uSmhlVUp3VFVwdVYweHBkSEJZUVdSdmNFZGhha0pvTUhJMFJXc1NGM1JFYjNKaE5tMXdURGwxYUdoaVNWQjZabmw2YlVGTkdpSkJTRTR3UlRkSVlsRk9TMk14Y1U5TWJXSnBaRkpEVXpkbFRqTmlSVEYwVUZaQjo3ZjM5MTFmYQ",
+      "profileId": "food-tech-intern",
+      "title": "Food Technology Internship – QC Trainee - FoodTechSafety",
+      "company": "FoodTechSafety",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://foodtechsafety.com/job/food-technology-internship-store-operations/",
+      "tags": [
+        "[Food Technology]",
+        "[QA / QC]"
+      ],
+      "source": "foodtechsafety",
+      "description": "Apprentice Trainee / QC Trainee – Stores to support warehouse and store operations in a pharmaceutical manufacturing environment Mumbai and Bengaluru The role",
+      "scrapedAt": "2026-12-23 03:06:39",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-MTZJY1hBRExaOUdLeGFSMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa1IxVUZOTFRYQmZURGxoZW5wckxUVXdUbWR2Um1wamQyVkZZM2gwVWxrMlgyUTJXSEpyTjNWTmVtRldielJLVUVOeVZsWkxiemhSWTE5SVptdHdUVzVHZDNsb1NteFRVblJTWW0xQmRrb3RPRXhpUTNaSlp5MXhaRmhMYURsV1VscFdUM1JsVjJSeFZrVTBkbFJ2T1ZoeVUxRkhUSE5KV1VsemVDMUpkVXhqUkVkV1ZFb1NGM1JFYjNKaE5tMXdURGwxYUdoaVNWQjZabmw2YlVGTkdpSkJTRTR3UlRkR01FUm1jMjVTUzJzeU1GTnVXa1IzZW5WTFRVSlhWSEJOVWpsMzo0ZTAwYmM0ZA",
+      "profileId": "food-tech-intern",
+      "title": "TIG/MIG Welder Apprentice",
+      "company": "Cochin Food Tech Private Limited",
+      "location": "Ernakulam, Keralam, India",
+      "url": "https://myinternships.in/internships/cochin-food-tech-private-limited-is-hiring-tig-mig-welder-apprentice-ernakulam-c9503b",
+      "tags": [
+        "[Paid / Stipend]",
+        "[Food Technology]"
+      ],
+      "source": "myinternships.in",
+      "description": "Cochin Food Tech Private Limited is hiring for TIG/MIG Welder Apprentice in Ernakulam. This opening was listed by Cochin Food Tech Private Limited on the official National Apprenticeship (NAPS) portal of the Government of India and was verified as still open on 24 September 2026.\n\nAbout Cochin Food Tech Private Limited\n\nCochin Food Tech Private Limited is an establishment registered on the National Apprenticeship Promotion Scheme (NAPS) portal (establishment code E10243200057). Registration...",
+      "scrapedAt": "2026-12-23 03:06:39",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-d3NhY08yVmhfWC1tSnRUOUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVkJSY21oMWVUSjZhV3RrZUZKMlJuY3pRbmRPVkROWFduTjBhemRXTVRBeVFYTTJNR3hDVW5oUk5rUmtNWEZ4VlVwM1EyaEpOR2cwVFROTE1GRldOWEZQWmkxQ1pYZDVaMWhNTFdWUWRHeHVkVmhrTjBaWlkyOTZjR3R5ZUZReWFYSnRkamx1Y3kxamRIZG5NalJHUWw4d2JHZDZhbXBvVm1KdlpsQkZRVUpzWVhwa1VYWVNGblZxYjNKaE5tRnhUM05xVkRGelVWQnFTbEJDUlZFYUlrRklUakJGTjBabFRtbFNOVnBUUTJSaFdrNTJWbW8xZUhaRFVVRm9NVEpTZDFFOjY5ZTI2Zjk1",
+      "profileId": "food-tech-intern",
+      "title": "Executive Trainee – Production - FoodTechSafety",
+      "company": "FoodTechSafety",
+      "location": "Alappuzha, Keralam, India",
+      "url": "https://foodtechsafety.com/job/executive-trainee-production/",
+      "tags": [
+        "[Food Tech Intern]"
+      ],
+      "source": "foodtechsafety",
+      "description": "Executive Trainees vacancy at a manufacturing facility in Kohi - Aroor, Kerala. This is an excellent opportunity for fresh graduates in Chemistry who are",
+      "scrapedAt": "2026-12-23 03:06:39",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-65253c32",
+      "profileId": "financial-analyst",
+      "title": "Clinical Quality Auditor",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/humana/jobs/clinical-quality-auditor",
+      "tags": [
+        "[Audit & Compliance]"
+      ],
+      "source": "himalayas",
+      "description": "Become a part of our caring community The Quality Assurance, Clinical Professional 2 supports and implements programs to establish high quality standards in clinical products and services.",
+      "scrapedAt": "2026-12-23 03:06:22",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-N3k1NGlUWm5ibHVmRXhTZ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbEZ6Wlc4eFprSnhNV1JVUlhwM1QzTXdhMmh5YzNoV05VZFFTM1ZuV0c0eFNVZGxPVFZYTkVvMGFqaDJPWHAyWHpkbk9EWkJhV1pOY1RCQ1NYb3RNamwxZUVKdWNqa3ljR0phTWpWT1dHcEhaVkJ5VkdsYWFIcGlOV0ZNWVZSR2JuZG5VbWR1UlVOYVpFdHZVM2RhVFRSWlpUbG1RVmRaU1Y5aWNtNVRaV3RxVmpOWmFVSVNGM0Y2YjNKaFgzSmZUelJQU3pRdFJWQXdjRzVoZVVGRkdpSkJTRTR3UlRkR2FIbFljMXBZZGxOWWFuRkphMlozZGtGU1QwMTFTemRVYkZwQjpiMzM5ZDg5NA",
+      "profileId": "financial-analyst",
+      "title": "Finance Auditor - Taxation",
+      "company": "Avenues Consulting",
+      "location": "India",
+      "url": "https://www.shine.com/jobs/finance-auditor-taxation/avenues-consulting/20321640",
+      "tags": [
+        "[Audit & Compliance]"
+      ],
+      "source": "shine",
+      "description": "Role Overview\nThe Finance Auditor position is a critical role within the organization, accountable for ensuring the integrity and accuracy of financial reporting through comprehensive audits and assessments. This role will directly contribute to maintaining compliance with regulatory requirements and enhancing financial processes.\n\nDuties and Responsibilities\n- Conduct detailed audits of financial statements and supporting documentation to verify compliance with statutory regulations....",
+      "scrapedAt": "2026-12-23 03:06:22",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-RlNMeXVwS3I4ZFlvVGJFSEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXblJHVlZSNE5qaGZkM2hWWTJoaGVqQXdhbnB3ZFdrdFVHcEpZemxZUzBKcGRqSllSMUo2UjJ0VE1qbEVPSEJZYWw5blNXMWFUazlmWm0xNFZIRTFVREY1Y0Y5VGNIQkVhVmhhUjNwU2VYSm5kRTVLZURGVWEwOHRWR3BaYUUxTWVFbFdNMHByVERSSExXdHlia3huY0hsVVZUSm1PSEY0YkZONFdIZDNMVXhoV2w5UFh6VVNGM0Y2YjNKaFgzSmZUelJQU3pRdFJWQXdjRzVoZVVGRkdpSkJTRTR3UlRkR2NubDFTVjlXZDBkemFWTkhZVWxMYlZGWGRqSlVWelJuWVdWMzoxMTM1OWI5OA",
+      "profileId": "financial-analyst",
+      "title": "Assurance - Financial Statement Audit - Associate",
+      "company": "PricewaterhouseCoopers (PwC)",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.instahyre.com/job-592264-assurance-financial-statement-audit-associate-at-pricewaterhousecoopers-pwc-bangalore/",
+      "tags": [
+        "[Audit & Compliance]"
+      ],
+      "source": "instahyre",
+      "description": "As a Financial Statement Audit Associate, you will contribute to financial statement audits at PwC Acceleration Center India, helping teams examine financial reporting, transactions, disclosures, and internal controls for clients. This role offers the chance to develop your understanding of accounting and auditing standards while analyzing data, reviewing financial documents, and documenting audit work. You will use digital tools to interpret information and help teams assess risks of material...",
+      "scrapedAt": "2026-12-23 03:06:22",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": true
+    },
+    {
+      "id": "jsearch-cGhiQW9jRjZtaU9rQmFvOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVGh6VW1GTVJVUXRVMnByWkV0TFRXTkthbkJoUmtsV2FETTFVMGx1TTJjelVFMXNUMDVSVmxOS1MzbEdNRE5QUlV0RVQyYzRkVXAxYmpKbmVXeDRhR3hDZFRob1Z6RnNSbEZRYzNZNU16UnVTRWhDUkRGRGMydDNWazVvT0ZSdk5VeHNlWEV0Um1FdGRYcERWRGhwVkdRME1WVkpVbmRyVkUxVWJtVjFkSFpNWmpKVVQzUVNGM0Y2YjNKaFgzSmZUelJQU3pRdFJWQXdjRzVoZVVGRkdpSkJTRTR3UlRkSVREYzFjRmx0TlhKcVVrcDVjM1V4VjNOMGEyMVZkWFJOYWxoMzo4NDJhOTkxNw",
+      "profileId": "financial-analyst",
+      "title": "Associate Audit & Assurance Gurugram (India)",
+      "company": "Vaish",
+      "location": "India",
+      "url": "https://www.shine.com/jobs/associate-audit-assurance-gurugram-india/vaish/20289150",
+      "tags": [
+        "[Financial Analysis]",
+        "[Audit & Compliance]"
+      ],
+      "source": "shine",
+      "description": "Associate Audit & Assurance Gurugram (India)\n\nA qualified Chartered Accountant (CA) with solid expertise in audit, financial reporting, and assurance services within a professional CA firm environment. Experienced in leading audit assignments, preparing financial statements, evaluating internal controls, and ensuring compliance with applicable accounting standards and regulatory frameworks. Adept at identifying operational and financial risks, strengthening governance processes, and delivering...",
+      "scrapedAt": "2026-12-23 03:06:22",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-S19pS01DZFZ1REp6TWpDcUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa3hGU2pSb2JHVnBaRVJ1YlU5Q1JYUlZlR3BUT1hkeVVqZFVaSHBsTlVrMVRsSkhTVXQxY1ZCeFUyeHFkME01TlU4dFdFOVZTSE5uTFRodVpFSjJjREpKYWtKeWRURXlkWEppTlRkeFVqSjBjVjgyUWpST01qTmxTMTkzTm5KNFdrYzNTRGRaVDFkbWVVNHpka001VFhNdGRVNTFTbkpwYURjM1duTk9Zbk5qU0hsWmJGTVNGM0Y2YjNKaFgzSmZUelJQU3pRdFJWQXdjRzVoZVVGRkdpSkJTRTR3UlRkR1MwVlFkbmMwYzBWV1QzQkdTMEV0WVMxSFFUWnBhVTh4V0VaMzozZWE5NmQwMA",
+      "profileId": "financial-analyst",
+      "title": "Audit Associate - Support Services - Internal Audit",
+      "company": "Kotak Mahindra Bank",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://www.instahyre.com/job-525250-audit-associate-support-services-internal-audit-at-kotak-mahindra-bank-noida/",
+      "tags": [
+        "[Audit & Compliance]"
+      ],
+      "source": "instahyre",
+      "description": "Full-time, on-site Audit Associate role in the Internal Audit function within Support Services in Noida, India. The role supports the internal audit team.\n\nWhat You Will Do:\n\nAssist in the planning, execution and reporting of internal audits. Review financial statements, identify control weaknesses and make recommendations for improvement. Help develop audit programs, conduct fieldwork and document audit findings.\n\nWhy It Might Be a Fit:\n\nSuits someone who wants hands-on exposure to internal...",
+      "scrapedAt": "2026-12-23 03:06:22",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-f7d5c74",
+      "profileId": "full-stack",
+      "title": "Staff Software Engineer (TS/SCI)",
+      "company": "Okta",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-front-end-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Maryland Remote\n\nSecure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-UExZOXZsRFgtOExqa29wOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamszUmxaVWVuVk9iM1p5VTIxVU5GTlJVVjh3Y1RBNGNXTnFaVzEyZEU5NGNVcHhPVVZIT0RjMVNtdG5Zbk5ET1dkR09TMVFORlozVjNWdlpuZHBURUV0ZVRad01GVnpXRVJIYURkVE1WTmljV2s1U2tFME9EaERWVVpRWVVac1lYZDJOM0pPWlRJek5WUjBlRFY2VW05bWRqaHZObDlCTm5KRE1HcFJhMVJ1Vm1wQmVua1NGMnBxYjNKaE5HVjBTR0p4U1hoak9GQTVkVzFxYTFFMEdpSkJTRTR3UlRkRmNHNXhkR3gyYzBkek9FVXljbXRpWkRVMU0xbG5SakUyZVc5Qjo3YjllZDUxMA",
+      "profileId": "full-stack",
+      "title": "Freelance Agentic Full Stack trainer (Telugu)",
+      "company": "Entri",
+      "location": "India (Remote)",
+      "url": "https://in.linkedin.com/jobs/view/freelance-agentic-full-stack-trainer-telugu-at-entri-4504434700",
+      "tags": [
+        "[GitHub]"
+      ],
+      "source": "linkedin",
+      "description": "Role Description\n\nThis is a part-time, remote role for a Freelance Agentic Full Stack Industry Expert (Telugu) at Entri. The expert will mentor learners in Agentic Full Stack Development and the MERN Stack through live sessions, live coding and hands-on demonstrations. Responsibilities include resolving doubts, reviewing assignments and GitHub code, guiding end-to-end projects, tracking learner progress and preparing learners for jobs through mock interviews, resume reviews and portfolio...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-ek5UUDI5QUY5Ym95dldPRkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbFYwTlRSRlMwNWZVVEpGTkVkaFNVRnRRa2RSYVZSbE0zYzFla2hNWTFSdlQxWkRMVVpKTlZwTFFXMU5VV1l0WkRscmQxSTBTV1ZQTFdoMlQya3dOVXN6VFd4b0xVTk9ZVmRQWjNCek5FSlpSWGhyYlZKUkxUWkpVa3B5TWtkV2NXdFhYekpSZVV3NWRsUldOV0UwYlU5WFZFTk5SR3hHTVZCS1IxazJZblJ6WldzdGJEVVNGMnBxYjNKaE5HVjBTR0p4U1hoak9GQTVkVzFxYTFFMEdpSkJTRTR3UlRkSE9YWkJWemxIVVdOc1NXeElVMHcxTFdKemNGSkZXRTFaVUUxQjo5NGE5ZTgxYQ",
+      "profileId": "full-stack",
+      "title": "Lead Full Stack Developer – React.js & Node.js- Kochi",
+      "company": "Linnk Group",
+      "location": "Kochi, Keralam, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-full-stack-developer-%E2%80%93-react-js-node-js-kochi-at-linnk-group-4504570315",
+      "tags": [
+        "[PostgreSQL]"
+      ],
+      "source": "linkedin",
+      "description": "Greetings from Linnk Group!\n\nJob Title: Lead Full Stack Developer – React.js & Node.js\n\nLocation: Kochi, India\n\nExperience: 8+ Years\n\nEmployment Type: Full-time\n\nJob Summary\n\nWe are looking for an experienced Lead Full Stack Developer with strong expertise in React.js and Node.js to lead development teams and architect scalable enterprise SaaS applications. The role involves hands-on development, technical leadership, and building high-performance solutions across frontend and backend...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-UjBfX2p6LUgyaDVNS0lVRUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWEZQVkROUGJreFBTVVZEVFhBemVtbFlXWGN0T0dOV09GaExSR3RpZWxab1ptNTZXRXBCYW1aRlZWcFRkbTExVjJGb2QzWmZWWGxDTWpkbU1Ga3pRbHBhTFZWc05EaGlWRUZIU0U4NFRVZDFaVXhwWVVaaVVHRllObWh4YW5GT1kxUklWMU5ZZHpaTmIxQjJZak40VTBOZlZEZEZXbTFoVEhKblIyVk5PV0Z0T1RBMmJ6RVNGMnBxYjNKaE5HVjBTR0p4U1hoak9GQTVkVzFxYTFFMEdpSkJTRTR3UlRkRk1VMW9MWEY0VkdWclZHZGFibEYwVDFvM1RsUkZkMmhRTTBGbjo1OTAwYzQ2Zg",
+      "profileId": "full-stack",
+      "title": "Full Stack Developer (Python + React + AWS) - Hyderabad (Contract)",
+      "company": "UFT — Inspired Innovations",
+      "location": "India",
+      "url": "https://www.shine.com/jobs/full-stack-developer-python-react-aws-hyderabad-contract/uft-inspired-innovations/20341643",
+      "tags": [
+        "[PostgreSQL]"
+      ],
+      "source": "shine",
+      "description": "Job Description\nWe are seeking a senior Full Stack Developer with 8-10 years of experience to design, develop, and maintain scalable web applications using Python on the backend and React with TypeScript on the frontend. The role involves building RESTful APIs and microservices, optimizing PostgreSQL databases, deploying on AWS, and collaborating with customer stakeholders to deliver secure, high-performance solutions on Ubuntu.\n\nRequired\nB.E / B.Tech in Computer Science or related field\n8+...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-7da6a670",
+      "profileId": "full-stack",
+      "title": "Senior React Full-stack Developer",
+      "company": "Lemon.io",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Angular]",
+        "[.NET]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: New York, NY\n\nURL: https://lemon.io\n\nLemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.\n\nNew roles for Senior React Full-stack Engineers come in all the time, and several are open right now.\n\nTwo ways to work with clients\n\n• Contract: most roles are contract-based. You join the...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-4294dcb3",
+      "profileId": "full-stack",
+      "title": "Senior IT Operations Specialist",
+      "company": "Hopper",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/hopper-senior-it-operations-specialist?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[GitHub]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: India - Remote\n\nAbout the Role\nCustomer advocacy is at the heart of Hopper, and customer service is an important driver of core business metrics, in particular retention and lifetime customer value.\nAs a Senior IT Operations Specialist, you will be vital in ensuring that Hopper's customer service tools are optimized from a process, maintenance and operational perspective, so the needs of our service delivery teams and our fast-paced business are met.\nYou will join our CS Systems...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-2cc13ab8",
+      "profileId": "full-stack",
+      "title": "Staff Backend Engineer (Go), Application Lifestyle",
+      "company": "GitLab",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Remote, United Kingdom\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": true
+    },
+    {
+      "id": "job-12fe1278",
+      "profileId": "full-stack",
+      "title": "Sr. Litigation & IP Counsel",
+      "company": "HighLevel",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/highlevel-sr-litigation-ip-counsel?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: United States\n\nReporting to : Vice President of Legal\n\nAbout HighLevel\n\nHighLevel is the AI-powered business operating system that has served about 1 million businesses worldwide. We started in 2018 with one conviction: help small businesses get more customers and make more money. That conviction hasn’t changed. What has changed is the scale at which we’re doing it.\n\nWhat started as an agency platform grew into a full operating system with AI at the core, one that now powers how...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-4d637faf",
+      "profileId": "full-stack",
+      "title": "Quality Engineering Lead",
+      "company": "SGS",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/sgs-quality-engineering-lead?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Azure DevOps]",
+        "[GitHub]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Mississauga, ON, Canada\n\nCompany Description\nSGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With over 97,000 employees in 130 countries and operating a network of more than 2,400 offices and laboratories, we provide services to almost every industry by assuring quality and safety of products and services.\nTrusted all over the world, SGS is a...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-5ec55fb5",
+      "profileId": "full-stack",
+      "title": "Senior Software Engineer, Fault Tolerant Quantum Computing",
+      "company": "NVIDIA",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-fault-tolerant-quantum-computing?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: US, CA, Remote\n\nNVIDIA’s CUDA-Q Architecture and FTQC Development team is looking for a Senior Software Engineer to shape how we build and validate software for fault-tolerant quantum computing. We’re seeking strong C++ and Python skills, experience architecting complex software systems, and a research background in quantum error correction (QEC). You’ll be accountable for core components of the CUDA-Q fault-tolerant software platform from design through deployment. We’ll work...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-21fd8de5",
+      "profileId": "full-stack",
+      "title": "Lead Software Engineer - Data Warehouse",
+      "company": "ACT Education Corp.",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/act-education-corp-lead-software-engineer-data-warehouse?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[PostgreSQL]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Iowa City, Iowa, United States\n\nURL: https://act.org\n\nAt ACT, Your Work Makes a Difference\n\nEducation has power – a power that changes lives forever. It creates opportunities that lift up individuals, their families, and sparks societal change that echoes through generations to come. From our grassroots we have fought the good fight for inclusivity in education, and we remain devoted to helping anyone who struggles to access that power. This is what matters to us and we must do...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-amFZVGZlRUVYYmc4VF90Q0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa2hNTTBwc1gxaE5RVzlaVjNGcVVVdHpNVk5sVEVKTllrY3dUMnh1Y0hkbVZGcFdSRkpIYjAxUk1GVlFNWGh4V1haWWNUTXRaRWx6YzFSdE9GcE5WbmR0Y1c5bmVVZHFWVzF3UmxwdldWZGpPRzlYZFRGWGMzQTVhRm8wZG1oRWFYTkVSMHhxWm5ReE1reEZkWGhsYXpWS2EwbHJZbEUxV2xGMFNWcHdiblpCVkhGU0xYZ1NGMnQ2YjNKaE9XRlJTazFNUm1oaVNWQXRVRkJNTUZGdkdpSkJTRTR3UlRkR1luUmpVbGRmTlV0a0xVUjZRazFmYVRCbmQzcEVSMFJxWld0UjpmN2MwYzhiNw",
+      "profileId": "full-stack",
+      "title": "Angular Engineer – Remote (India, US & Germany)",
+      "company": "RemoteJobsOne",
+      "location": "India (Remote)",
+      "url": "https://in.linkedin.com/jobs/view/angular-engineer-%E2%80%93-remote-india-us-germany-at-remotejobsone-4504085301",
+      "tags": [
+        "[Angular]"
+      ],
+      "source": "linkedin",
+      "description": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder.\n\nThis is a fully remote position, open to candidates based in India, United States and Germany.\n\nPay: $90/hr\n\nAs an Angular Engineer, you will work remotely on an hourly paid basis to review AI-generated Angular code, frontend architectures, and technical explanations, as well as produce...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-Q2VMTkpibVVvMjNIN2R0RkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbDlGVWxOcFV5MVFaaTF2WjNNM1VqWklhMm8xWldGRlZXWkVlRlJ0VTBkeVFWcDZaVTgxTUdvM04zUmpaM1pHYVVkV1pUWmpTM3BCWTJkc05EZFVSbXhvWHpNd1RYbDFTMFpTWVVzdFkzaFJSbkJGUmxjdE9YUmxOVUp5ZDBObWRETjFWa0pVUmtvMVNWWTRaRTlXWVhoNmRWZDVUazVtVDBGeE9FSjZTV0Z5VldkdGMyNFNGMnQ2YjNKaE9XRlJTazFNUm1oaVNWQXRVRkJNTUZGdkdpSkJTRTR3UlRkSVh6STJTelZsVEhaSlRsZERRbWt5ZEdseFh6UjRMVk5DT1hwMzphNGQzYThhYQ",
+      "profileId": "full-stack",
+      "title": "Angular Developer - Madipakkam",
+      "company": "Sanvi Engineering And Business Consulting Solutions",
+      "location": "India",
+      "url": "https://in.linkedin.com/jobs/view/angular-developer-madipakkam-at-sanvi-engineering-and-business-consulting-solutions-4503653178",
+      "tags": [
+        "[Angular]"
+      ],
+      "source": "linkedin",
+      "description": "• Job Opening: Angular Developer*- Chennai - Madipakkam\n• Company:* Leading Tourism Brand\n• Location:* Madipakkam, Chennai (Work From Office)\n• Experience:* 3-4 Years\n• Salary:* Rs. 30,000 - Rs. 40,000 per month\n• Joining:* Immediate Joiners Preferred\n\nAbout The Role\n\nWe are looking for a passionate and skilled Angular Developer to join our tech team. You will be responsible for developing and implementing user interface components using Angular concepts and workflows.\n\nKey Responsibilities\n\n•...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-ZDZkcGpSNUNsWU1EQ0MwQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV1pHWlhGQlVFWkRja1pUUlRsWU4zY3dhRzkxYmpkMFpIaERjRXBTTjJ0Q2FsaHlkR1pEWDBaWk9HY3RVRlo0YnpadGJYRlJOMFJQVTFodWVsTnlOMFkxWVV4WVRHTkVjM2hFYm5wM1QySXdUMHBVYTIwMlVtTTNUa0o1TjFOcFFrbHphbWRzVWxSYVFURldUVzFLU2xZMFRFTmlaWEJMT1RGYWJrdG9iRlpaVEhKU1kyZ1NGMnQ2YjNKaE9XRlJTazFNUm1oaVNWQXRVRkJNTUZGdkdpSkJTRTR3UlRkSUxVYzBkMmxuUlRob2FVOXhkRkJNVW5scGNETlFSbFl0T1ROQjo2ZTMzYWI5Mw",
+      "profileId": "full-stack",
+      "title": "Fullstack Developer / Angular Developer",
+      "company": "ADV TECHMINDS",
+      "location": "Haryana, India",
+      "url": "https://www.ziprecruiter.in/jobs/645221151-fullstack-developer-angular-developer-at-adv-techminds",
+      "tags": [
+        "[Angular]",
+        "[.NET]",
+        "[MSSQL]"
+      ],
+      "source": "ziprecruiter india",
+      "description": "Job Responsibilities:\nExp : 3 - 8 years\n\nMandaotry experiance : Asp.net, MVC, C#, SQL, Angular\n\nNo.of Positions : 20\n\nLocation : Gurgaon\n\nSoftware Development using Web development tools such as ASP.NET, MVC, Angular, JS, and jQuery.\n\nWriting SQL Queries, Stored Procedures, Triggers and Views\n\nUtilize established development tools, guidelines, and conventions.\n\nMaintain application source code versions for any changes.\n\nResolve any defects in systems.\n\nPrepare test-based applications for...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-YkNXOWt4dHhOemlWUFZXQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVWhtVERGamFsSXRObTlRYTJobGEwaEZiazE1VWxodmNFZHpUeTEzWjBSWVgxZ3RWSGR1UWtnNVoxZEJNa1ZQVDNWdmJGTldRbUpSVTFwelJqRlhSSFpqVmpBemRuTklia1ZuUjNONVZYYzNORmxWV0U1Q1R6RTROR2huY0hCSmFsOW9SelJpTmtvNFpXbHJVbWRWUjJ4V0xWOXJjWEZhVTFkSVlWTmhMVEZhU1VOcVRub1NGMnQ2YjNKaE9XRlJTazFNUm1oaVNWQXRVRkJNTUZGdkdpSkJTRTR3UlRkSWFXWm9WV051Wm5JeVNtdzJSR2xOUlVSdVlrRkhjMWhsYjJGMzpiNDg1Njc4Yg",
+      "profileId": "full-stack",
+      "title": "Angular Developer (2-5 years)",
+      "company": "Siemens",
+      "location": "Chennai, Tamil Nadu, India",
+      "url": "https://talent500.com/jobs/siemens/angular-developer-2-5-years-chennai-T500_SM_474797/",
+      "tags": [
+        "[Angular]"
+      ],
+      "source": "talent500",
+      "description": "You'll make a difference by: Having proficiency in Angular, JavaScript, HTML5, Web Application Development, node.js, golang, GIT. Having deep knowledge of Angular practices and commonly used modules based on extensive work experience. Having experienced on web application development and REST concepts. Hands on with Extensive unit testing and cypress knowledge for front end applications. Being expert in debugging and Troubleshooting. Demonstrating the flexibility to work on backend with...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-eHdsU1RuMzdFZDh4UTEwakFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVGRWTTBoTExWUldhMjlMVVc5QmFFUTRORkZKYnpoRFIwRjVNelZNVmxWb1p6ZENkamcyWVhKeldGRnBUMk53VFRSUU5FaERVR040WWtWUVRWZzFNV3B5U1ZOSmRqTkxjM1J3WVZkV1dsTm9Za041UzFCVlNGRXRZMVJ4VDA1UFJuazNVSEo2T0hONFJVaFVPSGhGTTNkMmFVNURUWHB2U0hac2JuTkdTVGxNYVhVMVJGb1NGMnQ2YjNKaE9XRlJTazFNUm1oaVNWQXRVRkJNTUZGdkdpSkJTRTR3UlRkR1VIRTVhVXBHY0dRMlpXOWphMkZ5WWtoWmNWRTFNbGhxZWsxQjo3NGE3MDQ3NQ",
+      "profileId": "full-stack",
+      "title": "Applications Developer (Location - Chennai) - Fullstack Angular & >net",
+      "company": "UPS",
+      "location": "Chennai, Tamil Nadu, India",
+      "url": "https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25009896EXTERNALENGLOBAL/Applications-Developer-Location-Chennai-Fullstack-Angular-net",
+      "tags": [
+        "[Angular]",
+        "[.NET]",
+        "[MSSQL]"
+      ],
+      "source": "ups jobs",
+      "description": "Before you apply to a job, select your language preference from the options available at the top right of this page.\n\nExplore your next opportunity at a Fortune Global 500 organization. Envision innovative possibilities, experience our rewarding culture, and work with talented teams that help you become better every day. We know what it takes to lead UPS into tomorrow—people with a unique combination of skill + passion. If you have the qualities and drive to lead yourself or teams, there are...",
+      "scrapedAt": "2026-12-23 03:06:04",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-1cbef6ae",
+      "profileId": "power-platform",
+      "title": "Senior IT Training & Adoption Specialist (Microsoft Dynamics 365)",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/signode/jobs/senior-it-training-adoption-specialist-microsoft-dynamics-365",
+      "tags": [
+        "[Dynamics 365]"
+      ],
+      "source": "himalayas",
+      "description": "About the Role Help our employees succeed with new systems.",
+      "scrapedAt": "2026-12-23 03:05:46",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-clFUcWhrNVYxd3NFMjYweUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVmxaUTNGNVgyRXpjeTFxVGpWQk9VaDBUa3BGWlRJeVpXUXlaazk1UjFkaGVHMU1RbXRPYWpGTWNVOXNRV0l3YzAxcU1GZ3dhbUZpVFVaUFpsZFJZbE53UjFsUWJ6QjVPV0pNV1VFMVMxcHVORFpVWTB4ZlZVbzNOazFFU0ZGMlN6bHlhV2RwVFZOc2QwTjNTbVE1V1hCV1lURlplVE13T0VnMlVIUmtXbXRyWVdjMlgyNFNGMmxFYjNKaE5sZEdSRFpMZDNkamMxQnJYM1phYjFFMEdpSkJTRTR3UlRkSU1EZExTRE54WkVKV2FsQkxlRXhzTkUxbFNpMVhjMnhLT0ZKUjozMDQyMTFmOQ",
+      "profileId": "power-platform",
+      "title": "Power Platform & Agentic AI Technical Lead",
+      "company": "Persistent Systems",
+      "location": "India",
+      "url": "https://in.linkedin.com/jobs/view/power-platform-agentic-ai-technical-lead-at-persistent-systems-4504034621",
+      "tags": [
+        "[Power Automate]",
+        "[Dataverse]",
+        "[Copilot Studio]"
+      ],
+      "source": "linkedin",
+      "description": "About Persistent\n\nWe are an AI-led, platform-driven Digital Engineering and Enterprise Modernization partner, combining deep technical expertise and industry experience to help our clients anticipate what?s next. Our offerings and proven solutions create a unique competitive advantage for our clients by giving them the power to see beyond and rise above. We work with many industry-leading organizations across the world, including 18 of the Fortune 50 companies, 7 of the 10 top US banks, 9 of...",
+      "scrapedAt": "2026-12-23 03:05:46",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-Wlc1Q3pLSzNnTkdGYy1SQUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVmR0ZDFJM1RXMDJZelozUjJkS1JHRnNTVTFUYUVaTlJ6RkhWVFZHVFZoSlFXMUtjbmhMVFZGME4weERWME0zTkZObWVGaEZlV1JVTVdvNFVGWm1kVGMwV0RaV1NGVllaelUwVGkxRFMwTkpMVUpZWTFWbVVsVlZaR2hKU0VGTGRIbFpNVEJrYjNSRWFVdDJSako2VEVGWVVVWlJhM3A0Y25NdFJrZFVVMFkwWmtKRVNGQVNGMmxFYjNKaE5sZEdSRFpMZDNkamMxQnJYM1phYjFFMEdpSkJTRTR3UlRkR1UzZ3RaazVyZW5CWkxVbDZSR1J4U1ROWGNsSlRWME5FV1ZSbjowOTBiZjUyYg",
+      "profileId": "power-platform",
+      "title": "Power Platform Admin",
+      "company": "Cognizant",
+      "location": "Chennai, Tamil Nadu, India",
+      "url": "https://careers.cognizant.com/india-en/jobs/20000357369/power-platform-admin/",
+      "tags": [
+        "[Power Automate]"
+      ],
+      "source": "cognizant careers",
+      "description": "Job Summary\n\nPower Platform Administration\n\nLocation - Chennai, Bangalore, Hyderabad, Pune\n\nExperienced Required - 6 to 12 Years\n\nResponsibilities\nUnattended Bot Management\n\n· Configure, monitor, and troubleshoot unattended Power Automate bots across RDS-enabled Microsoft servers.\n\n· Optimize bot concurrency and resource allocation for multi-session environments.\n\n· Maintain bot health, credential vaults, and execution logs.\nBot Monitoring & Incident Response\n\n· Proactively monitor bot...",
+      "scrapedAt": "2026-12-23 03:05:46",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": true
+    },
+    {
+      "id": "jsearch-R1RtcUREQ2x4dUJ5eWtiS0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWE5UT0VrMmVXSnBRbWN3YTJsUWFqZ3lZa3R2YXkxb2FYaFFUV0UyVDJWYWVXMHRiM1ZoV2xGV1ptOVBlbWt5WkhKSFRsTmtXbUo1U1ZWZlFWRXdTMk5RYzE5UGExaGxTbUZ1Wmt4YWRXdHhZV0U1TjBRemMzRkhiamhOTVhsSmVYQlpMWEI2UWxOeWJrOTVjMGh3YzFOeWNVRlVOR054VVRkdlFYaHlaa05TVDA4dFgxWVNGMmxFYjNKaE5sZEdSRFpMZDNkamMxQnJYM1phYjFFMEdpSkJTRTR3UlRkRmFGTm1kRmQzTVU5Q05FZHhWMmxYWHkxeVFuUnFRWFpXVWkxMzowOWIzNTViMA",
+      "profileId": "power-platform",
+      "title": "Power Platform Professional",
+      "company": "Siemens",
+      "location": "Bagaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/power-platform-professional-at-siemens-4502867567",
+      "tags": [
+        "[Power Automate]",
+        "[SharePoint Online]"
+      ],
+      "source": "linkedin",
+      "description": "Hello Visionary!\n\nWe empower our people to stay resilient and relevant in a constantly evolving world. We’re looking for people who are always searching for creative ways to grow and learn. People who want to make a real impact, now and in the future. Does that sound like you? Then it seems like you’d make a phenomenal addition to our vibrant international team.\n\nWe are looking for a Power Platform Professional.\n\nAt Siemens Mobility, we are committed to shaping the future of smart mobility by...",
+      "scrapedAt": "2026-12-23 03:05:46",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-Zy16YUY3V1k0U053VXVFdEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZazlPYW5KVWQyWlBia3RFUldWQldtOUlabmxJYnpWYVdIRmpNMHBtUW5vMmNFeFpkRGxhVDBGQmRraGlTMEY1VGxSc1NIaERURjl3YlVOTVUxVXdPVWczYUZRdFkzWm9iMkUwTVc1V1dsZHhTRTlMYWsxcFYzZGZkVjlWVUdwR1VHSnlTelF4V205amNITjFiVWhHVTJsbWRHSm9SblZqZDFGc2FHbGtNVzVaUW1wMVVVb1NGMmxFYjNKaE5sZEdSRFpMZDNkamMxQnJYM1phYjFFMEdpSkJTRTR3UlRkR2JVeHNkbmN4VmxKcFlscFRXa2RoVlVkRFpYbEZjMHQ0YlRsMzo5N2MwNGI3OA",
+      "profileId": "power-platform",
+      "title": "Senior Power Platform Engineer",
+      "company": "Roboyo",
+      "location": "India",
+      "url": "https://in.linkedin.com/jobs/view/senior-power-platform-engineer-at-roboyo-4502878283",
+      "tags": [
+        "[Canvas Apps]",
+        "[Power Automate]",
+        "[Dataverse]",
+        "[SharePoint Online]",
+        "[M365 / PL-400]",
+        "[Model-Driven]"
+      ],
+      "source": "linkedin",
+      "description": "Roboyo AI is a category shaper in Applied AI and Agentic Automation. We help leading enterprises move from automation projects and AI experiments into governed, production-grade systems that execute real work across workflows, processes, products and services.\n\nOur heritage is in scaled enterprise automation; our future is Applied AI and Agentic Automation: autonomous agents, AI engineering squads, process orchestration, data and knowledge foundations, and human-in-the-loop governance embedded...",
+      "scrapedAt": "2026-12-23 03:05:46",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-SWpmV0pfclFzZ2pXdkg5V0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVFpUYUUxRGFYSlZRbGxMVDNobWJHZHpURk5WT0V4TFpHSlZNVWxSTFhGUlJ6VTFVVmhUVTBOVE9FTmtlVmRrWWkxQlYyRlBSQzFvUkRWNlNsTnRkVUo2ZDBWRk5FUm1URlJGV0hGaWRqTlVhbTgzUjFGWVNqWlNTV0pETXpjelJURTVXa2xLVkRoeVRuWlFOVk5WTVVOd1NrRjVTVVJmUmpGYWVFNWtlakpYYUhweGJrTVNGMmxFYjNKaE5sZEdSRFpMZDNkamMxQnJYM1phYjFFMEdpSkJTRTR3UlRkR1RVZEJTamRsTmw5V1RuSTFaRzlHTmtWblIydHpjM2cwYVhkbjoyMGYxMTY5Zg",
+      "profileId": "power-platform",
+      "title": "Sr. Power Platform developer (India)",
+      "company": "Important Business",
+      "location": "India",
+      "url": "https://in.jobrapido.com/jobpreview/7462863586088452096",
+      "tags": [
+        "[Canvas Apps]",
+        "[Power Automate]",
+        "[Dataverse]",
+        "[SharePoint Online]",
+        "[Copilot Studio]"
+      ],
+      "source": "jobrapido.com",
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Sr. Power Platform Developer based in India.\n\nThis role offers the opportunity to lead the design and development of enterprise-grade solutions using Microsoft’s modern low-code and AI-powered ecosystem. You will work on innovative digital transformation initiatives that leverage Power Platform, Copilot Studio, SharePoint Online, and Azure services to streamline...",
+      "scrapedAt": "2026-12-23 03:05:46",
+      "dateGroup": "2026-12-23",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
       "id": "jsearch-UFhGbjlRY2JfYTQ5LUQ5SUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVVpYWHpoQmIwZEhabEpEV21vMFJ6RkRRMFZ4U1VkUE1GQnBUbGgzZGxsc2FGRkVlVXg2UVhNelVXTk9SRXR4TVRsalp6TmxTSEZYUjB4amEwWjZVMDVtZEZOcVQzaFpjSGgyY214NFMxQnFVemxrUVdGeWVqWTBhM0o1TWxaNGRqUlpjVzQzY0dsZlQxOXdNVWMyVldFNGIxZDZlbVU1ZG1aa1FWSjZiMmwzTTNsVExWZ1NGM1ExWTI5aE5FOXdTVTVIY3pRdFJWQjBURU15ZVZGakdpSkJTRTR3UlRkR1JGOXdWVlV0VVZwUllUWlpaWHBJYXpGSVRGUkxTMlJKTTJ4UjoyNWNlODFjOQ",
       "profileId": "food-tech-intern",
       "title": "Food Technology - Internship",
@@ -22197,10 +23319,10 @@
         "[Food Technology]"
       ],
       "source": "shine",
-      "description": "Food Technology - Internship\n\nAbout the internship:\n\nAs a Food Technology Intern at Metagro Private Limited, you'll support practical food technology work while learning how technical observations, careful testing, and clear records contribute to reliable outcomes.\n• Assist with routine food sample preparation and testing, following provided procedures and handling instructions.\n• Record measurements, observations, and test results accurately, and organize them for review by the team.\n• Help...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:45",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22218,10 +23340,10 @@
         "[Product Development (R&D)]"
       ],
       "source": "jooble",
-      "description": "Company Description\n\n404 Hunger is Bangalore's first health-focused food brand catering to coders, creators, and tech professionals. We specialize in delivering cold-pressed juices, fruit bowls, and clean snacks directly to workspaces, ensuring that our customers stay fueled for their tasks. With an emphasis on providing real, nutritious food, we take pride in offering functional options that keep energy levels high without relying on unhealthy additives. At 404 Hunger, we craft products that...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:45",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22239,10 +23361,10 @@
         "[Food Microbiology & Lab]"
       ],
       "source": "careerfit",
-      "description": "Company Description:\nBeginning as a modest caf in 1953, Paradise Food Court Pvt Ltd. (Paradise Biryani) has grown into one of the most admired restaurant chains in the country. It is an iconic fixture in Hyderabad, recognized for serving the best Biryani and award-winning cuisine loved for its purity and taste. With multiple formats including cafes, bakeries, and restaurants, Paradise ensures top-notch quality and hygiene standards. Recognized by respected media for authentic Hyderabadi...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:45",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22260,10 +23382,10 @@
         "[Dairy / Beverages]"
       ],
       "source": "linkedin",
-      "description": "Job Title\n\nQuality Intern – Anekal\n\nLocation\n\nAnekal\n\nExperience\n\nFresher\n\nRoles and responsibilities\n\nKey Responsibilities\n\n• Inspect raw materials and packaging for quality and compliance.\n• Conduct in-process and finished goods checks to ensure batch consistency.\n• Implement quality control systems and update relevant SOPs.\n• Investigate quality deviations and customer complaints using root cause analysis.\n• Maintain documentation for internal audits and external certifications.\n• Coordinate...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:45",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22279,10 +23401,10 @@
         "[Excel (MOS)]"
       ],
       "source": "linkedin",
-      "description": "About Millennium\n\nMillennium is a global, diversified alternative investment firm, founded in 1989. Defined by evolution, innovation and focus, Millennium’s mission is to deliver results for our investors.\n\nOur people are empowered with both independence and support: the autonomy to pursue ideas with conviction and the backing of a global network committed to collaboration, disciplined risk management and continuous learning. With opportunities to deepen expertise and accelerate development...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:28",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22298,10 +23420,10 @@
         "[NISM / Markets]"
       ],
       "source": "linkedin",
-      "description": "Role Overview The Financial Analyst plays a critical role in supporting the organization by ensuring accurate financial analysis and modeling to align with customer needs, regulatory standards, and strategic decision-making. Duties and Responsibilities - Construct and maintain comprehensive financial models to facilitate informed business decisions and investment evaluations. - Create detailed information memorandums, teasers, and pitch books for prospective mergers and acquisitions, ensuring...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:28",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22319,10 +23441,10 @@
         "[NISM / Markets]"
       ],
       "source": "shine",
-      "description": "Position Summary\n\nThe Mergers and Acquisitions Analyst is responsible for delivering accurate financial analyses and insights to facilitate strategic decisions aligned with the organization's growth objectives. This role plays a critical part in ensuring compliance with regulatory standards while supporting the company's M&A activities through comprehensive financial modeling and valuation.\n\nPrincipal Responsibilities\n\n- Execute in-depth financial analysis and develop models to evaluate M...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:28",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22337,10 +23459,10 @@
         "[Financial Analysis]"
       ],
       "source": "hitachi energy",
-      "description": "Apply today at Hitachi Energy Full time in Bengaluru, India in our Finance department and be part of a diverse and collaborative team. Hitachi Energy is a global technology leader that is advancing a sustainable energy future for all",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:28",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22359,10 +23481,10 @@
         "[MySQL / SQL]"
       ],
       "source": "linkedin",
-      "description": "Mega Walkin Drive TCS Gurugram on 5th Dec 2026, Saturday-Financial Planning and Analysis, Capital Reporting, Liquidity Reporting.\n\n📅 Date: Saturday, 5th Dec 2026\n\n⏰ Entry Time: 10:00 AM 12:00 PM\n\n📍 Venue: Tata Consultancy Services Limited ,Skyview Corporate Park, TCS GG7, Sector 74A, Gurugram, Haryana 122004\n\nRole: Financial Planning and Analysis, Capital Reporting, Liquidity Reporting.\n\nExperience: 5 years to 15 years\n\nJob Location: Noida\n\nShift Timing:- UK Shift\n\nEligibility\n• 15 years of...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:28",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22380,10 +23502,10 @@
         "[NISM / Markets]"
       ],
       "source": "parexel",
-      "description": "About Parexel\n\nParexel is a leading global clinical development partner delivering insights-driven clinical and consulting solutions to the life sciences industry. With 22,000+ employees worldwide, we partner with biopharmaceutical companies and research sites to design and deliver patient-focused clinical trials that broaden access and make research a care option for anyone, anywhere.\n\nWe work with focus, agility, and shared purpose, moving with urgency to address patient needs and accelerate...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:28",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22400,10 +23522,10 @@
         "[NISM / Markets]"
       ],
       "source": "linkedin",
-      "description": "The Opportunity\n\nJoin our Acceleration Center India and help shape the future of business for our diverse client portfolio across geographies and jurisdictions. You’ll work at the heart of global teams across Advisory, Assurance, Tax and Business Services—solving real client challenges through connected collaboration. We’ll help you grow your skills so you can go further. With hands-on learning, cutting-edge tools and an inclusive culture, this is your opportunity to do inspiring work that...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:28",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": true
     },
@@ -22422,10 +23544,10 @@
         "[NISM / Markets]"
       ],
       "source": "linkedin",
-      "description": "Job Description – Associate\n\nDepartment: NBFC & BFSI Audits\n\nLocation: Mumbai\n\nFirm: P G BHAGWAT LLP, Chartered Accountants\n\nAbout The Role-\n\nP G BHAGWAT LLP is looking for motivated and detail-oriented Chartered Accountants to join its NBFC & BFSI Audit team in Mumbai. The role involves conducting statutory and internal audits of Non-Banking Financial Companies (NBFCs), banks, and other financial services entities, with a focus on regulatory compliance, financial reporting, and internal...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:28",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22441,10 +23563,10 @@
         "[Tally Prime]"
       ],
       "source": "shine",
-      "description": "Purpose of the Role\nThe Audit Associate position is situated within the auditing division and is responsible for executing various audit functions, including statutory audits, internal audits, and tax audits. This role plays a critical part in ensuring compliance with applicable financial regulations and assisting clients in understanding their financial standing.\n\nScope of Work\n- Execute statutory audits in accordance with relevant laws and regulations, ensuring accuracy and adherence to...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:28",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22459,10 +23581,10 @@
         "[Audit & Compliance]"
       ],
       "source": "shine",
-      "description": "Purpose of the Role\n\nThe Audit & Assurance Associate position resides within the audit department, with accountability for delivering comprehensive audit services to a diverse clientele. This role is critical in ensuring adherence to regulatory frameworks while providing impactful insights that enhance client operations.\n\nScope of Work\n\n- Conduct thorough audits by planning, executing, and finalizing assignments within specified timelines.\n- Prepare accurate financial statements and ensure...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:28",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22477,10 +23599,10 @@
         "[Audit & Compliance]"
       ],
       "source": "linkedin",
-      "description": "At PwC, our people in audit and assurance focus on providing independent and objective assessments of financial statements, internal controls, and other assurable information enhancing the credibility and reliability of this information with a variety of stakeholders. They evaluate compliance with regulations including assessing governance and risk management processes and related controls.\n\nIn financial statement audit at PwC, you will focus on obtaining reasonable assurance about whether the...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:28",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": true
     },
@@ -22495,10 +23617,10 @@
         "[Audit & Compliance]"
       ],
       "source": "jobleads",
-      "description": "Mumbai, India Full Time 6-9 LPA 0-1 years\nDescription\n\nPerform audit procedures for clients across various industries, ensuring compliance with accounting standards. Assist senior auditors in financial statement review and risk assessment.\nRequirements\n• Qualified CA (Chartered Accountant) or IPCC/CA Finalist.\n• Strong understanding of accounting principles (IND AS, IFRS).\n• Excellent analytical skills and attention to detail.",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:28",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": true
     },
@@ -22514,10 +23636,10 @@
         "[MySQL / SQL]"
       ],
       "source": "stripe careers",
-      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:28",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "remote",
       "isTargetCompany": true
     },
@@ -22532,10 +23654,10 @@
         "[Angular]"
       ],
       "source": "ntt data careers",
-      "description": "Job Requirements\n\nJava full stack dev (java , springboot , microservices ,Angular (relevant 2 yrs), database , any cloud(relevant 1 yrs)\n\nWork Experience\n\nJava, Springboot,Microservice,Angular",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:10",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22550,10 +23672,10 @@
         "[Angular]"
       ],
       "source": "p&g careers",
-      "description": "Job Location\nHYDERABAD OFFICE APAC PSC GDOP\n\nJob Description\n\nP&G was founded over 180 years ago as a simple soap and candle company. Today, we're the world’s largest consumer goods company and home to iconic, trusted brands that make life a little bit easier in small but meaningful ways. We've spanned three centuries thanks to three simple ideas: leadership, innovation and citizenship. The insight, innovation and passion of hardworking teams have helped us grow into a global company that is...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:10",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22570,10 +23692,10 @@
         "[Azure DevOps]"
       ],
       "source": "linkedin",
-      "description": "Lead – Full Stack Development (React.js & .NET)\n\nDepartment: Software Development\n\nEmployment Type: Full Time\n\nOverall Experience: 6–10 Years\n\nLocation: Karnataka, India\n\nJob Summary\n\nWe are looking for a hands-on Technical Lead with strong expertise in React.js, ASP.NET Core and SQL Server, along with proven experience in team management and technical leadership.\n\nThe candidate will be responsible for the development, enhancement and maintenance of our enterprise products, including HRMS...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:10",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22588,10 +23710,10 @@
         "[Angular]"
       ],
       "source": "netapp careers",
-      "description": "Job Summary\n\nWe are seeking a Full Stack Developer (5–8 years exp) to design, build, and develop web applications that drive our AI-powered solutions. This is a hands-on role requiring strong ownership of both front-end and back-end development. Implement scalable, performant applications by Leveraging AI-assisted development tools and intelligent APIs. Collaborate with cross-functional teams to deliver innovative solutions, ensuring reliability, security and user-centric design.\n• Design...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:10",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22606,10 +23728,10 @@
         "[Angular]"
       ],
       "source": "apna jobs",
-      "description": "Java Full Stack Developer – Spring Boot & Angular (copy below to workday job description field) Build and enhance business-critical applications as a Java Full Stack Developer working with Spring Boot and Angular at Citi. In this role, you will design, develop, and support application systems within Citi's Technology organization, directly contributing to the analysis and programming work that keeps key platforms running smoothly. It's an opportunity to deepen your full stack development...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:10",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22624,10 +23746,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote\n\nShape the future of trust in the age of AI\nAt Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex problems and making the internet safer for everyone, this is your place .\n\nWhy join us:\n\n• Mission-driven teams: Work alongside industry veterans from Meta, Uber, Citi, and...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:10",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -22642,10 +23764,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Sacramento, California, United States\n\nURL: https://cribl.io/\n\nJoin the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice, control, and flexibility to manage and analyze telemetry for both humans and agents, so...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:10",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -22660,10 +23782,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote - United States\n\nWho We Are\nVultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:10",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -22678,10 +23800,10 @@
         "[Angular]"
       ],
       "source": "linkedin",
-      "description": "Full Stack Engineer – Angular & Web Technologies\n\nCompany Overview\n\nWe are a US-based AI-powered SaaS company transforming how enterprises manage IT and cloud operations. Our hyper-automation and observability platform helps organizations simplify complex multi-cloud environments by bringing monitoring, automation, security, and operations together in a single intelligent platform. By leveraging AI and automation, we enable businesses to reduce operational overhead, improve reliability, and...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:10",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22696,10 +23818,10 @@
         "[Angular]"
       ],
       "source": "shine",
-      "description": "Senior Angular Developer\n\nAbout the Role:\n\nWe are looking for an experienced Senior Angular Developer with strong hands-on coding expertise and practical experience working with Angular 17 or higher versions.\n\nThe ideal candidate should have excellent programming skills, a strong understanding of modern Angular architecture, and the ability to independently develop scalable, high-performance web applications.\n\nShift Timings:\n\n2 PM - 11 PM\n\nKey Responsibilities:\n• Design, develop, and maintain...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:10",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22714,10 +23836,10 @@
         "[Angular]"
       ],
       "source": "linkedin",
-      "description": "🚀 We're Hiring | SAP Commerce Frontend Developer (Angular)\n\nWe are looking for experienced SAP Commerce Frontend Developers for a Support Project.\n\n📌 Job Details:\n• Role: SAP Commerce Frontend Developer\n• Experience: 5–6 Years\n• Must-Have Skill: Angular\n• Work Locations: Hyderabad / Bangalore\n• Preferred Location: Chennai\n• Work Mode: Hybrid\n• Shift Timings: US Shifts (Night Shifts)\n• Project Type: Support Project\n• Interview Process: 2 Virtual Rounds\n\n💻 Key Skills & Responsibilities:\n•...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:10",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22732,10 +23854,10 @@
         "[Angular]"
       ],
       "source": "shine",
-      "description": "Senior Angular Web Developer\n\nAbout the Role\n\nWe are seeking an experienced Senior Angular Web Developer with strong expertise in Angular, TypeScript, JavaScript, HTML5, CSS3, and Java Spring Boot to design, develop, and maintain enterprise scale web applications. The ideal candidate will lead front end architecture initiatives, drive best engineering practices, collaborate with cross-functional teams, and contribute across the full application stack.\n\nKey Responsibilities\n• Design and...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:10",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": true
     },
@@ -22751,10 +23873,10 @@
         "[Azure DevOps]"
       ],
       "source": "quest global",
-      "description": "Job Requirements\n\nResponsibilities\n\n· Demonstrate excellent Leadership, hands on Technical, Design & Architecture skills and lead the team to arrive at optimal solutions for business challenges.\n\n· Able to distill complex technical challenges and requirements to actionable and explainable decisions.\n\n· Lead the Technical team for driving the strategic agenda for product and platform development. Ability to work with Software Architect, Engineering Manager, Product Owner and Dev team.\n\n·...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:06:10",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22776,10 +23898,10 @@
         "[PCF]"
       ],
       "source": "linkedin",
-      "description": "Job Purpose\n\nThe Power Platform Developer II designs, builds, and supports low-code business solutions on the Microsoft Power Platform — primarily Power Apps, Power Automate, and Copilot Studio — replacing manual and spreadsheet-driven processes with secure, scalable, supportable applications, automations, and AI agents. Partnering with business stakeholders and IT teammates, this developer translates requirements into working solutions and owns small to mid-sized efforts end to end with...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:05:47",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22794,10 +23916,10 @@
         "[Power Apps Developer]"
       ],
       "source": "shine",
-      "description": "Role Summary\nIn the first few months, you will successfully develop and implement user-friendly applications using Power Apps that enhance business processes and productivity across various teams.\n\nResponsibilities\n- Collaborate with key stakeholders to gather application requirements and gain insights into specific business processes.\n- Design, develop, and deploy applications using Microsoft Power Apps, ensuring they are efficient, scalable, and easy to maintain.\n- Integrate newly developed...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:05:47",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22817,10 +23939,10 @@
         "[Dynamics 365]"
       ],
       "source": "linkedin",
-      "description": "Expand Beyond with Nucor\n\nNucor Towers & Structures (NTS) is a new entity within Nucor, the largest recycler and largest manufacturer of steel and steel products in North America, focused on the execution of our strategy to “Expand Beyond” our core business. As a part of Nucor’s New Markets product group, NTS is focused on the exciting growth potential in the power distribution market. Current production facilities are in West Hazleton, PA, Decatur, AL, Crawfordsville, IN and Brigham City, UT...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:05:47",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22841,10 +23963,10 @@
         "[Power Pages]"
       ],
       "source": "linkedin",
-      "description": "Company: Trasol Technologies\n\nLocation: Bengaluru, Karnataka (On-site)\n\nExperience: 3+ Years\n\nEmployment Type: Full-Time\n\nHiring: Immediate Joiners Preferred\n\nAbout the Role\n\nTrasol Technologies is looking for an experienced Power Platform & RPA Automation Developer to join our team in Bengaluru.\n\nThe ideal candidate should have strong hands-on experience in Microsoft Power Apps, Power Automate (Cloud & Desktop), and RPA development. You will be responsible for building business applications...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:05:47",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22863,10 +23985,10 @@
         "[M365 / PL-400]"
       ],
       "source": "talent.com",
-      "description": "We’re looking for a hands-on Microsoft Power Platform developer to build a procurement workflow app and reporting dashboard within an enterprise Microsoft 365 environment. You’ll work with our delivery team from design and implementation through deployment and handover.\n\nWhat you’ll do\n• Build a Power Apps Canvas app for procurement requests, quotation comparisons, documents, approvals and purchase request-to-purchase order tracking.\n• Use Power Automate to route approvals, send reminders...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:05:47",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22884,10 +24006,10 @@
         "[Copilot Studio]"
       ],
       "source": "shine",
-      "description": "Power Platform Engineer\n\nCompany: Aheadrace\n\nWebsite: Visit Website\n\nLinkedIn: Visit LinkedIn\n\nBusiness Type: Small/Medium Business\n\nCompany Type: Product & Service\n\nBusiness Model: B2B\n\nFunding Stage: Pre-seed\n\nIndustry: Information Technology\n\nSalary Range: 12-45 Lacs PA\n\nJob Description\n\nWe are looking for an Microsoft Copilot / Power Platform Engineer who can build Microsoft Copilotbased agentic solutions , configure workflows, and integrate them with enterprise systems. You will work...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:05:47",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -22905,10 +24027,10 @@
         "[M365 / PL-400]"
       ],
       "source": "xoriant jobs",
-      "description": "Job Requirements\n\nJob Description: Power Platform Administrator – Microsoft Admin\n\nLocation: Bangalore | Experience: 5–7 Years | Work Mode: Hybrid\n\nAbout the Role\n\nWe are looking for an experienced Power Platform Administrator with strong expertise in administering and managing the Microsoft Power Platform environment. The role will be responsible for platform governance, environment management, security administration, user access, licensing, monitoring and ensuring the stability, security and...",
+      "description": "",
       "scrapedAt": "2026-12-21 03:05:47",
       "dateGroup": "2026-12-21",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 21, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
