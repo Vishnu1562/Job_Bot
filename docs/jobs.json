@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-30T03:06:26.003Z",
-  "totalJobsCount": 1263,
+  "generatedAt": "2027-01-01T03:06:57.099Z",
+  "totalJobsCount": 1290,
   "profiles": [
     {
       "id": "power-platform",
       "name": "Power Platform Job Radar",
       "accentColor": "#742774",
-      "jobsCount": 175
+      "jobsCount": 181
     },
     {
       "id": "full-stack",
       "name": "Full Stack Developer Job Radar",
       "accentColor": "#0284c7",
-      "jobsCount": 675
+      "jobsCount": 687
     },
     {
       "id": "java-backend",
@@ -30,7 +30,7 @@
       "id": "financial-analyst",
       "name": "Financial Analyst & Audit Support Job Radar",
       "accentColor": "#15803d",
-      "jobsCount": 77
+      "jobsCount": 86
     },
     {
       "id": "food-tech-intern",
@@ -41,6 +41,135 @@
   ],
   "jobsByProfile": {
     "power-platform": [
+      {
+        "id": "jsearch-b1pTWF9kNTBPdlBKNGFqY0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXakpNT0ZWMGFsRmpSbE41UlhKRGVWQnZjVVpaVWxsSVRWRktSMlExYzJwalRXcEhTR3BFV21SbFoxUkxUa0ZKTkRaMFNDMXpOVmh3U1dSWFEwUldWbU4zTTFOdVpFaFlRVnBDV1U1RGJWaDZSalJ1WWxFeVltRmpYM1J1VkdWUE9FOVpYMGgxZERNM1ozSmpUMU14Wm5GYWFsZHVWMHhqUVhCTFpUUkVSVGRGTmxSd09VOFNGaTFDWXpOaE5IWnBTbk5IY1doMlkxQXlPVzVIUVZFYUlrRklUakJGTjBacVEyOXZVVzVMUzNoc2NXNVBjMmxoUkhNeE5YTlZUWEpSWkhjOjQ4MmY4Mzhh",
+        "profileId": "power-platform",
+        "title": "Power Platform Developer – AI & Automation",
+        "company": "Applix",
+        "location": "India",
+        "url": "https://in.linkedin.com/jobs/view/power-platform-developer-%E2%80%93-ai-automation-at-applix-4506294250",
+        "tags": [
+          "[Canvas Apps]",
+          "[Power Automate]",
+          "[Dataverse]",
+          "[SharePoint Online]",
+          "[M365 / PL-400]",
+          "[Copilot Studio]",
+          "[Model-Driven]",
+          "[Power Pages]",
+          "[PCF]"
+        ],
+        "source": "linkedin",
+        "description": "About Applix\n\nApplix partners with enterprises to accelerate digital transformation through modern technology, automation, and AI-driven solutions. We help businesses streamline operations, improve productivity, and build scalable solutions using Microsoft technologies and emerging AI capabilities.\n\nAbout the Role\n\nWe are looking for a skilled Power Platform Developer with 2–4 years of hands-on experience in building business applications, automating workflows, and developing intelligent...",
+        "scrapedAt": "2027-01-01 03:05:43",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-cnhJMGRCNGF4a0NqaTFwX0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZWHBmVTAwdFZFZHBTbVJ4ZWtKdlVrOWpVbXB1Y0RCVE4weEdlakZxVEY5blVIQlNTemwzUlRaNlpteDBOR05YYnpadWJXRTFaV3RaYW14cVh6UlJRMGd5Tld0Zk0xY3RMWEZ6TkdWSlFqUjBRV1phVlVOUWFrY3dTa05IY1ZGTFMwVnNiVU5PUTNjNGVtaE1XV05aZEhrd2FWUlpjRFpLTnkxU09XcHhlR1J2V2xJMVdsTVNGaTFDWXpOaE5IWnBTbk5IY1doMlkxQXlPVzVIUVZFYUlrRklUakJGTjBjeFEwRlRlSFpaU1hocVRIVllkbTVCVTFsdGJGRjFXVGM0ZUhjOmI1MGE4ZThi",
+        "profileId": "power-platform",
+        "title": "PowerApps Developer",
+        "company": "InfoCepts",
+        "location": "Pune, Maharashtra, India",
+        "url": "https://in.linkedin.com/jobs/view/powerapps-developer-at-infocepts-4501942561",
+        "tags": [
+          "[Canvas Apps]",
+          "[Power Automate]",
+          "[Dataverse]",
+          "[SharePoint Online]",
+          "[PCF]"
+        ],
+        "source": "linkedin",
+        "description": "Position: Power Platform Lead Developer\n\nPurpose of the Position: Lead the design and delivery of custom business applications and workflow automation using Microsoft Power Platform, while providing Power BI development support during periods of lower Power Platform demand.\n\nLocation: Nagpur\n\nKey Result Areas and Activities\n• Lead Microsoft data pipelines and integrations\n• Build and review SQL, models and automation workflows\n• Integrate Power Automate and Power Platform services\n• Estimate...",
+        "scrapedAt": "2027-01-01 03:05:43",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-NlhmX0NSWUV2MHRRd3dZcEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZbEprVkhGb2NreDBPSGN6TVhwaU5UZFVkMHBHVWt4cVNHMW1iVTExV1ZKcWVFVmZSM05wY21KV1NqTXpVV1ZOYTIxcWRtZHFXVk0yYW5OdmJsQm9NbmQ1ZG5wd1ZsRlZRa0pVTVdwMVVUbFdhREJUU2xScU1UVnlaRXN0Vld3dGFsVm5PVWxrTUdKVmRsZHRSR0pDTlc5TFQwUkJObTAxYUdwVWRWVllORTEyU2xKdmQzQVNGaTFDWXpOaE5IWnBTbk5IY1doMlkxQXlPVzVIUVZFYUlrRklUakJGTjBWbFRFc3dkVlJNT1dwdmJVYzVUVTVvYW1sRVVrNXBkMnBzVGtFOjU1NzNmZDJl",
+        "profileId": "power-platform",
+        "title": "Power Platform Developer - Copilot Studio, Power Apps, Power Automate",
+        "company": "CONVERSE PLACEMENT SERVICES INDIA PRIVATE LIMITED",
+        "location": "India",
+        "url": "https://www.shine.com/jobs/power-platform-developer-copilot-studio-power-apps-power-automate/converse-placement-services-india-private-limited/20553563",
+        "tags": [
+          "[Power Automate]",
+          "[Copilot Studio]"
+        ],
+        "source": "shine",
+        "description": "Role Summary\nAs a Power Platform Developer, you will play a crucial role in creating innovative solutions that streamline business processes and enhance operational efficiency. Within the first few months, you will be expected to design and implement applications that meet the specific needs of users and stakeholders.\n\nResponsibilities\n- Collaborate with stakeholders to gather and analyze requirements to understand business objectives.\n- Design and build applications using Power Apps that align...",
+        "scrapedAt": "2027-01-01 03:05:43",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-eTlQYUlYeTN6eUhaM0E3cUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVWxJTWxSd1lVMUlOMUpQYlhRNExVTXRNVGhQV1V0TlNFOXJiVUZZUjNkdk5qa3lVSEJIV0V4aVV6QldXa1ZsUjNOS1EwSm5iMmR3ZGxSeVVGa3pOVVZUTWtRemFIWmFORmxIT1hkUVpVaEtYMDQ1VDFoSFVpMXJOWG93VkRJMVREbE1UMmM0VkV3NGVsZFhVVzB4UTBwRVRVdHZSbTVoU0VSV2FYQlFheTFDY1MxTlVGSVNGaTFDWXpOaE5IWnBTbk5IY1doMlkxQXlPVzVIUVZFYUlrRklUakJGTjBoRE56VTBRM2x3YW1Rd1V5MWFjR3hhYVZCS2VWVm5RMk10TTFFOjhhMjI4MWY4",
+        "profileId": "power-platform",
+        "title": "Power Platform Consultant",
+        "company": "Infosys",
+        "location": "Bengaluru, Karnataka, India",
+        "url": "https://in.linkedin.com/jobs/view/power-platform-consultant-at-infosys-4505292807",
+        "tags": [
+          "[Power Apps Developer]"
+        ],
+        "source": "linkedin",
+        "description": "Primary skills:Technology->Microsoft Technologies->PowerApps,Technology->Microsoft Technologies->Windows PowerShell\n\nA day in the life of an Infoscion\n\n• As part of the Infosys consulting team, your primary role would be to actively aid the consulting team in different phases of the project including problem definition, effort estimation, diagnosis, solution generation and design and deployment\n• You will explore the alternatives to the recommended solutions based on research that includes...",
+        "scrapedAt": "2027-01-01 03:05:43",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": true
+      },
+      {
+        "id": "jsearch-UEZwWXFPSS04dmQzcGFxZEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVFphUzBaNWVFRlZSVkpPV1Y5bkxYbElaVjlqWkcxT1oyWndja1J5U21JNVZrVktUMHBoT0RCdmJtaExRbmRZVEhsTmFHcEhSRFk1ZDI1U2VrcG1lbXd3ZDBsVlkxcEJNRjl0YWpkNU1IZGFNVzFXV2xKRGVqWlFXR3BYVEU1dVZERlBlblJtWWtvMlUzVlhNUzFqYUZSc2IyUk5aRVI2UkhNMk9HRTVPSE5VVlRoT1Fsb1NGaTFDWXpOaE5IWnBTbk5IY1doMlkxQXlPVzVIUVZFYUlrRklUakJGTjBWSmFWOVhVRTF0UzBOUWJpMDRiM1F5ZUZKamQwbDJVbTVIWDFFOmZiYTIwODM4",
+        "profileId": "power-platform",
+        "title": "Power Automate and Power Apps Developer",
+        "company": "Uplers",
+        "location": "Bengaluru, Karnataka, India",
+        "url": "https://platform.uplers.com/talent/all-opportunities/HR1179523901976458",
+        "tags": [
+          "[Power Automate]",
+          "[SharePoint Online]",
+          "[M365 / PL-400]",
+          "[Dynamics 365]"
+        ],
+        "source": "platform.uplers.com",
+        "description": "Experience: 3.00 + years\nSalary: Confidential (based on experience)\nShift: (GMT+05:30) Asia/Kolkata (IST)\nOpportunity Type: Hybrid (Bengaluru)\nPlacement Type: Full time Permanent Position\n(*Note: This is a requirement for one of Uplers' client - Sigmoid)\n\nWhat do you need for this opportunity?\n\nMust have skills required:\nPower Automate, Power Apps, Microsoft Power Platform, Rest APIs, JSON, RPA, Azure, Power Platform CoE, CI/CD, AI Builder, Dynamics 365, Microsoft 365\n\nSigmoid is Looking...",
+        "scrapedAt": "2027-01-01 03:05:43",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-QkdObVYxOXQxNFAwOGduOUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZV0ZmYW5semNVOWFSRmxUT1U4MlZqWkZUSHBWZUZJNFZHTnljVFpJYzJSZk1uQjRjMFZuT0VSeE0zTjFSR3BPV0VGRGEzQTJZakF6YlZoVExVbHNNR2g0U1VWdWRYbHpabkIyUW1KSVptbFNjRWg2YzNjMWJteENXak5KVjFGWFExOW5RMEUyWmpaTExXbG1lV0ZUZDJGelpraG1VbmxJZVdaaGEyaG5MVEo0YVZWVkxUa1NGaTFDWXpOaE5IWnBTbk5IY1doMlkxQXlPVzVIUVZFYUlrRklUakJGTjBnelNIZDNZVFU1YVhCaFFYQTFaVXRGUzFacmNFNTJXRTEyZVVFOmI1MGE4ZThi",
+        "profileId": "power-platform",
+        "title": "Power Apps Developer",
+        "company": "MobileProgramming",
+        "location": "Madurai, Tamil Nadu, India",
+        "url": "https://www.glassdoor.co.in/job-listing/power-apps-developer-mobile-programming-JV_IC2833210_KO0,20_KE21,39.htm?jl=1009193481528",
+        "tags": [
+          "[Canvas Apps]",
+          "[Power Automate]",
+          "[Dataverse]",
+          "[SharePoint Online]",
+          "[M365 / PL-400]",
+          "[Model-Driven]"
+        ],
+        "source": "glassdoor",
+        "description": "Candidate Skill:\nPower Apps, Power Automate, Microsoft Power Platform, SharePoint, Dataverse, Power BI, REST APIs, Microsoft 365 Integration, Workflow Automation.\n\nExperience:\n4+ Years\n\nCity:\nMadurai, Chennai\n\nCountry:\nIndia\n\nJob Description:\nWe are looking for a skilled Power Apps Developer to design, develop, and maintain business applications using the Microsoft Power Platform. The ideal candidate should have hands-on experience with Power Apps, Power Automate, and Microsoft 365...",
+        "scrapedAt": "2027-01-01 03:05:43",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
       {
         "id": "jsearch-ZVRwSG9UakZUX1RnRlMycUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV2N4VDFCM1RVb3hOVGh2YjJoaVkxUTRkRWhQWlVKSlpEQlNWM2QxZFdOR2FEVk9hVFpoUkRjdGNscHdRblJ5VkhkbllVVTVZelJRVlhGWVREWXhVVGRPYlRGMWEwZGxNa3B3VW1VdFYxWmtVMDlwV2xkQ05UTlJTVWhKTkhack1ESklhRXAxWmpsa09XSmFjamd6Y2tWTFJHWkRkbTFDZWtwU1YyZDJNR1Z3V1Zad1VuY1NGeTF1VVRCaE56TnNUblZtYzIxTVVWQXlaRE5pYjFGUkdpSkJTRTR3UlRkR1IyZzRMUzB0VXkxamVHeDVkR3hMVTJSS1psbFJlamhaU2t0QjpjYzBjYjMxOQ",
         "profileId": "power-platform",
@@ -54,10 +183,10 @@
           "[Copilot Studio]"
         ],
         "source": "linkedin",
-        "description": "We are looking for a Microsoft Power Platform Developer with hands-on experience in Microsoft Power Automate, Microsoft Copilot Studio, and SharePoint. The role focuses on designing and developing business process automation solutions and AI-powered agents to streamline enterprise workflows.\n\nYou will work closely with business and technical teams to understand business requirements, identify automation opportunities, and build solutions that integrate with enterprise applications, APIs, and...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:41",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -72,10 +201,10 @@
           "[Power Automate]"
         ],
         "source": "jobleads",
-        "description": "Key Responsibilities:\n• Design, develop, and test PowerApps applications.\n• Automate business processes using Power Automate.\n• Integrate Power Platform solutions with other systems.\n• Collaborate with stakeholders to gather requirements and provide solutions.\n• Maintain and enhance existing Power Platform applications.\n• Ensure adherence to security and governance policies.\nRequirements/Qualifications:\n• Significant experience in PowerApps development.\n• Strong understanding of Power Automate...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:41",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -94,10 +223,10 @@
           "[Dynamics 365]"
         ],
         "source": "iitjobs",
-        "description": "Build and deploy business applications using the Microsoft Power Platform and Dynamics 365.\n\nResponsibilities\n\n• Design and implement custom canvas and model-driven Power Apps solutions to automate business processes.\n\n• Leverage Power Automate to automate workflows and integrate Power Apps with Dynamics 365 and external data sources.\n\n• Utilize Common Data Service (CDS) for data modeling and management within applications.\n\n• Develop user-friendly interfaces and ensure seamless user...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:41",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -117,10 +246,10 @@
           "[Model-Driven]"
         ],
         "source": "linkedin",
-        "description": "About CIBC:\n\nCIBC is a leading North American bank, with a history of more than 150 years of living our purpose - to help make your ambition a reality. Client relationships are at the center of our strategy, and our growth is enabled by a highly engaged and connected global team. From digital banking to community impact, we’re proud to drive progress for our clients and our communities. Recognized for our culture, award-winning innovation and community investment, CIBC continues to evolve by...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:41",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -137,10 +266,10 @@
           "[Copilot Studio]"
         ],
         "source": "linkedin",
-        "description": "About Persistent\n\nWe are an AI-led, platform-driven Digital Engineering and Enterprise Modernization partner, combining deep technical expertise and industry experience to help our clients anticipate what?s next. Our offerings and proven solutions create a unique competitive advantage for our clients by giving them the power to see beyond and rise above. We work with many industry-leading organizations across the world, including 18 of the Fortune 50 companies, 7 of the 10 top US banks, 9 of...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:41",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -159,10 +288,10 @@
           "[Copilot Studio]"
         ],
         "source": "foundit",
-        "description": "We are seeking a highly skilled Microsoft Copilot & Power Platform Technical Lead to design, develop, and scale intelligent business solutions using Microsoft Copilot Studio, Power Automate, SharePoint Online, and Azure AI services. This role will work closely with business stakeholders, product owners, and enterprise technology teams to deliver secure, scalable, and enterprise-grade AI agents, workflow automation, and integrated digital solutions that drive operational efficiency and business...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:41",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -182,10 +311,10 @@
           "[Model-Driven]"
         ],
         "source": "orbia",
-        "description": "About Orbia:\n\nOrbia Advance Corporation is a Purpose-led company with big aspirations. We are out to advance life around the world while maximising value to our shareholders, customers and employees. The Company is passionate about the topics that define how people will live and thrive tomorrow: the future of cities, buildings, agriculture, and materials. Orbia Advance Corporation has five business groups which offer innovative solutions across multiple industries including building and...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:41",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -3794,6 +3923,228 @@
     ],
     "full-stack": [
       {
+        "id": "job-317c741d",
+        "profileId": "full-stack",
+        "title": "Senior Backend Developer (Python)",
+        "company": "Proxify AB",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-back-end-programming-jobs",
+        "tags": [
+          "[PostgreSQL]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Sweden\n\nURL: http://career.proxify.io\n\nThe Role:\n\nWe are looking for a Senior Python Developer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products.\n\nWhat we are looking for:\n\n•\n5+ years of experience building products with Python and Django.\n\n•\nHigh proficiency in SQL with experience using databases like PostgreSQL.\n\n•\nExperience scaling cloud infrastructures with...",
+        "scrapedAt": "2027-01-01 03:06:05",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "remoteok-1139578",
+        "profileId": "full-stack",
+        "title": "Founding Software Engineer",
+        "company": "Neuroscale AI",
+        "location": "Worldwide Remote",
+        "url": "https://remoteok.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+        "tags": [
+          "[PostgreSQL]"
+        ],
+        "source": "remoteok",
+        "description": "About Neuroscale\nNeuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI agents that work across every step. Teams run Arbi as their ATS or CRM, or sync the ATS they already have and use Arbi alongside it.\nWe're backed by top operators and investors, and we're growing fast....",
+        "scrapedAt": "2027-01-01 03:06:05",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-6898f491",
+        "profileId": "full-stack",
+        "title": "Senior Software Engineer, Data Governance (US)",
+        "company": "TRM Labs",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/trm-labs-senior-software-engineer-data-governance-us?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: United States\n\nBuild a Safer World.\nTRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure.\nThe Data Platform team builds highly available, scalable data infrastructure for TRM's products...",
+        "scrapedAt": "2027-01-01 03:06:05",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-3473fdba",
+        "profileId": "full-stack",
+        "title": "Senior Performance Engineer - DGX Cloud",
+        "company": "NVIDIA",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-performance-engineer-dgx-cloud?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: US, CA, Santa Clara\n\nNVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people.\nToday, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision...",
+        "scrapedAt": "2027-01-01 03:06:05",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-5569fbfd",
+        "profileId": "full-stack",
+        "title": "Marketing Engineer",
+        "company": "Outmarket AI",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/outmarket-ai-marketing-engineer?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[GitHub]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Remote US\n\nAbout Outmarket\nOutmarket is the AI platform that leading insurance teams use to outperform the market. It works inside the systems an agency already runs on, brings each client’s information into one place, and does the work behind every account across commercial lines, personal lines and employee benefits. More than 10,000 insurance professionals at over 300 firms, from independent agencies to 30 of the 100 largest U.S. brokers, rely on Outmarket. Our mission is to...",
+        "scrapedAt": "2027-01-01 03:06:05",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-1cb18d46",
+        "profileId": "full-stack",
+        "title": "ETL/Data Integration Developer (Remote Opportunity)",
+        "company": "Mind Computing",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/mind-computing-etl-data-integration-developer-remote-opportunity?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[PostgreSQL]",
+          "[MSSQL]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: United States\n\nMind Computing is seeking a fulltime, 100% remote ETL/Data Integration Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience designing, developing, and maintaining data integration solutions, with strong expertise in Extract, Transform, and Load (ETL) processes, AWS cloud services, and data architecture. This individual will collaborate with cross-functional teams to build scalable, secure...",
+        "scrapedAt": "2027-01-01 03:06:05",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-151bf560",
+        "profileId": "full-stack",
+        "title": "Senior MLOps Engineer (AdTech)",
+        "company": "Fluent, LLC",
+        "location": "Remote Worldwide",
+        "url": "https://weworkremotely.com/remote-jobs/fluent-llc-senior-mlops-engineer-adtech?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+        "tags": [
+          "[Full Stack]"
+        ],
+        "source": "weworkremotely",
+        "description": "Headquarters: Toronto, Ontario, Canada\n\nWe are seeking a Senior MLOps Engineer based in Canada to join our data and machine learning team. This role will co-own MLOps practices at Fluent Media and establish standards for model deployment, serving, scaling and infrastructure efficiency. Working with ML scientists, Data Engineering and Product, this engineer will ensure models support accurate ad selection through reliable production systems at an optimal cost to serve.\nWhat You’ll Do\n\n• Partner...",
+        "scrapedAt": "2027-01-01 03:06:05",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-SXVfMW42S3ZWc05mczNHYkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVUp4ZFZsa1V6bFRNVlk0YjFwbFVsbDBObTVsUjJZeWNVTnJhVE4yV1VOcE9WRTNibkZNYkZGV1JtUnFhMXBCVTBaMU1VOW1VMnBaYURaRFJYQlpXa1V6YUVoR2JXMHdURWhoVm5ocmRYaHNjVUZqWmtOQlMzUnBRa3QwZFVGNVN5MVBRMkV0YWtKMGJ6Qk5UM2R2VmtwMWMxcFFlSE13TVhFMFlsUm1XSEpGYlU5V1pta1NGMFJDWnpOaExVODJURTlFWVd0UVNWQXpjamN5TFVGTkdpSkJTRTR3UlRkR1h6QmxjRlF3VHpKUU9DMHpNMHBxVFRKR1MyVjNNbmd0YzA1MzpmZmE2NGQ2NA",
+        "profileId": "full-stack",
+        "title": "Senior Full Stack Developer(6-8 years)",
+        "company": "Techostinger India Private Limited",
+        "location": "Noida, Uttar Pradesh, India",
+        "url": "https://www.shine.com/jobs/senior-full-stack-developer6-8-years/techostinger-india-private-limited/20567924",
+        "tags": [
+          "[PostgreSQL]"
+        ],
+        "source": "shine",
+        "description": "Senior Full Stack Developer (6-8 years)\n\nExperience: 6-8 Years\n\nEmployment Type: Full-Time\n\nWork Mode: Work From Office (WFO)\n\nLocation: Greater Noida\n\nCompany: Techostinger India Private Limited\n\nAbout the Role: We are looking for an experienced Senior Full Stack Developer with 6-8 years of experience in building scalable web applications using Node.js, React.js, and modern AI technologies. The ideal candidate should have strong expertise in frontend and backend development, along with...",
+        "scrapedAt": "2027-01-01 03:06:05",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-elVLN01vakR0NHFXdGQ3N0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGx6VVdGVWRVNVhZbUZKWW5KT1JGZFNlbk5TY1dJMGJqSnFRM1ZRWDFOckxVVjJjWFJSYTI5SVdEZDNWMFJhUVdsc2FFVmFTWGx3WnpkMlZUWjRVV05CU2xweWFrVTFNRlkzV25SdWJYRTJSbHBJYnpSbE0zTXlhblJMWHpWVFduVkdORUpuWVVaNFdVTjNjVGQ0UmpWa01saFBWRTVsYlhkTVRWazViR2RHVEhONk1HZ1NGMFJDWnpOaExVODJURTlFWVd0UVNWQXpjamN5TFVGTkdpSkJTRTR3UlRkSE9GVlNVMjFHVFU5UFlrNXFRVzVUY214MllVSkdTMVZhVG5sUjoxYTJmOTMxNg",
+        "profileId": "full-stack",
+        "title": "Node.Js Full Stack Developer",
+        "company": "Zemoso Technologies",
+        "location": "Pune, Maharashtra, India",
+        "url": "https://in.linkedin.com/jobs/view/node-js-full-stack-developer-at-zemoso-technologies-4504759355",
+        "tags": [
+          "[Angular]"
+        ],
+        "source": "linkedin",
+        "description": "Location - Pune/Mumbai (Hybrid)\n\nNotice Period - Immediate Joiners only\n\nAbout us:\n\nZemoso is an AI-native product engineering company helping Fortune 500 companies and\n\nhigh-growth enterprises turn complex ideas into production.\n\nWe work with enterprise teams to build production-grade AI agents for real business workflows,\n\ndriving measurable outcomes and ROI. We also help engineering organizations modernize how\n\nsoftware is built, applying AI across the SDLC to move from idea to production...",
+        "scrapedAt": "2027-01-01 03:06:05",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-Y3pUeXJTTlBvSjdfRGFnWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbmhPZGpkSE1XbDZhMWxPTkZkS1F6bE1jRE5MUlRkVU9XbFBkalZETURsVk5USk9OVlpNYjFCT1RIVnhNVE5tU2sxVFNHeDBNbkpLWldOTFFrMUZZMDFhYTBaMlNrRllialJYYmt0Qk5rMVpaRXRPWW1rNU5uaE9hRGxPUmpGeE0wTm5kbU0zT1dOUmNtWlNUa051ZUUwNVlqTjBVV3RxUjBGUFN6Y3RXbDlMZUY5c01XRVNGMFJDWnpOaExVODJURTlFWVd0UVNWQXpjamN5TFVGTkdpSkJTRTR3UlRkRlppMXlSa0ZpUmxOS00xcElVMUZyTUZoeFlYZFVjbTA0YTJabjozOTdlMjRhZQ",
+        "profileId": "full-stack",
+        "title": "Full Stack Engineer, Kivi",
+        "company": "Sarvam AI",
+        "location": "Bengaluru, Karnataka, India",
+        "url": "https://www.sarvam.ai/careers/jobs/ea60e03a-dc05-4fe3-818e-f94f98404e19",
+        "tags": [
+          "[PostgreSQL]"
+        ],
+        "source": "sarvam ai",
+        "description": "About Sarvam\n\nSarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC.\n\nAbout the...",
+        "scrapedAt": "2027-01-01 03:06:05",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-VFVzbmNhTlFOMWl5cEhDcUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbGxaYURoT2QwSmxXR2hIVVVkMFh6bENWVGxUZFZwNWNuSkVkMDQwT0dsNE5IaFJWekJXY0hOdGVVcGFSMmhITURobFpqUTRTVGRUU2tFMmNFMWtZbU5oUkVGWlUyaDZaRlpFWTJwdWNUbE9TbE42ZUVOUVQwWndaR1psWkVGSU56VnJkME51ZFdWbmNFWkJWbVo0YzNoUWRtaExXRlJTWjNKdk0xbFFjWGRyYlZjeU5rVVNGMFJDWnpOaExVODJURTlFWVd0UVNWQXpjamN5TFVGTkdpSkJTRTR3UlRkSFRreDBjRWx6YWtjeFpGQmliak5NU1ZsNVMxcEZNR1ZSVERSbjo2MTkyNDFlMA",
+        "profileId": "full-stack",
+        "title": "AI Product Engineer (AI-enabled full-stack engineer)",
+        "company": "Zones India",
+        "location": "Noida, Uttar Pradesh, India",
+        "url": "https://in.linkedin.com/jobs/view/ai-product-engineer-ai-enabled-full-stack-engineer-at-zones-india-4507019087",
+        "tags": [
+          "[.NET]",
+          "[MSSQL]",
+          "[Azure DevOps]",
+          "[GitHub]"
+        ],
+        "source": "linkedin",
+        "description": "Description\n\nCompany Overview:\n\nWhen it comes to IT solution providers, there are a lot of choices. But when it comes to providers with innovative and differentiating end-to-end service offerings, there’s only one: Zones – First Choice for IT.TM\n\nZones is a global Solution Provider of end-to-end IT solutions with an unmatched supply chain. Positioned to be the IT partner you need, Zones, a Minority Business Enterprise (MBE) in business for over 35 years, specializes in Digital Workplace, cloud...",
+        "scrapedAt": "2027-01-01 03:06:05",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-cEVqZXR0Y1BMR1JReEZieEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV3RUYzBsMWVHWjNUMEpQTTJKRVVWVlZhQzE1Y21WTUxUWlhkM3B5TlhrMmR5MVRPRGgzYzJ4eWIwUnNlamxZVkhORFptcDZhMnhvV1hobVdWQm1RVFEwY0U5Q2REQTFUek5CYkRGWGNYQlFhbTVyYW5GMVQzWnZVRzFrUmxObGJteDVkVlpLTUU1VFNrWnZjRXM0WkZGVVltdGhkak5rUjJzNVdrRmhlSFp0WkdsaU4xb1NGMFJDWnpOaExVODJURTlFWVd0UVNWQXpjamN5TFVGTkdpSkJTRTR3UlRkSWJqVTJVRkZVVm5aTWIzcHhRbU5PVWxOaU1WTnNjMFJoVG10Mzo4YjNlMjhhNg",
+        "profileId": "full-stack",
+        "title": "Sr Fullstack Developer",
+        "company": "UPS",
+        "location": "Chennai, Tamil Nadu, India",
+        "url": "https://www.jobs-ups.com/imea/en/job/R24020208/Sr-Fullstack-Developer",
+        "tags": [
+          "[Angular]",
+          "[.NET]",
+          "[MSSQL]"
+        ],
+        "source": "ups jobs",
+        "description": "Before you apply to a job, select your language preference from the options available at the top right of this page.\n\nExplore your next opportunity at a Fortune Global 500 organization. Envision innovative possibilities, experience our rewarding culture, and work with talented teams that help you become better every day. We know what it takes to lead UPS into tomorrow—people with a unique combination of skill + passion. If you have the qualities and drive to lead yourself or teams, there are...",
+        "scrapedAt": "2027-01-01 03:06:05",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
         "id": "jsearch-WEhmdkVlZ3ZjNy1JdzZuUUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXblkxY1d4VGJIRkNaa3AzWDE4emRtdDBVWFJJU2pKamRqbFVlVzR0VVZwRWVEaG5jREUyVVhkWU1GWmpiRWxaZG5SQ05VOUVTM05EY1dGV1dUUnhia2hsVG14eGFVTkdZM2xJUVRNM1FrNXpkbFp4UkUxeVprOTVUa010VWxVeVEyVmplR1p2TFZwWE9VRm9lV2g1T1c1MmJUUmFWVEJhTlhOT2RFUmFhVVpXZEVoUmRIVVNGME5ZVlRCaE5uRndSRkJNVVRGbE9GQnlOazl6YTBGekdpSkJTRTR3UlRkRlozWkxZVk5tUm0xV1pHVkNRa0ZKUjI1b1NHRlJjek5wYlZGbjo2OTNiMTgxYQ",
         "profileId": "full-stack",
         "title": "Full stack Developer(React, Node.js & SharePoint Integration)",
@@ -3806,10 +4157,10 @@
           "[MSSQL]"
         ],
         "source": "linkedin",
-        "description": "Job Title: Full Stack Developer (React, Node.js & SharePoint Integration)\n\nLocation: Hyderabad\n\nExperience: 7+ years\n\nNotice Period: Immediate to 15 Days\n\nAbout the Role\n\nWe are looking for a skilled Full Stack Developer to build scalable web applications and seamless enterprise integrations. You will be responsible for developing responsive user interfaces with React, building robust backend services and APIs using Node.js, and integrating our custom applications with Microsoft...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:58",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -3825,10 +4176,10 @@
           "[GitHub]"
         ],
         "source": "indeed",
-        "description": "Senior Full-Stack Developer (Node.js and React in TypeScript). Full-time contract, fully remote within India, starting January 2027. Senior individual contributor: you own features end to end, across the API and the browser, from requirements to production.\n\nPay: ₹2,37,000 per month (equivalent of US$2,500), full-time. Fluent English is required.\n\nSpacePointe builds payment and commerce technology for merchants. Behind our Android point-of-sale devices sits a platform of services and web...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:58",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -3844,10 +4195,10 @@
           "[.NET]"
         ],
         "source": "linkedin",
-        "description": "Company Description DynaMiles Tech is a technology solutions company that helps businesses innovate, automate, and scale through modern digital solutions. The team specializes in custom application and web development, AI integrations, intelligent chatbots, and business process automation. With a mission to align technology with real business objectives, DynaMiles Tech focuses on delivering reliable, scalable, and practical solutions that drive measurable impact. The company also provides...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:58",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -3863,10 +4214,10 @@
           "[GitHub]"
         ],
         "source": "shine",
-        "description": "Full Stack Developer (Java | AWS | React)\n\nAbout the Role We are looking for an experienced Full Stack Developer (Java, AWS & React) to join our engineering team supporting the BMW Connected Customer ecosystem, including PERSEUS / ConCat applications. The role involves designing, developing, testing, deploying, and maintaining scalable, secure, and cloud-native applications that support connected vehicle services, customer personalization, and digital experiences. The ideal candidate should...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:58",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -3881,10 +4232,10 @@
           "[PostgreSQL]"
         ],
         "source": "linkedin",
-        "description": "Organization OverviewCompany Description\n\nQAD | Redzone is redefining manufacturing and supply chains through an intelligent, adaptive platform that connects people, processes, and technology into a single System of Action. Founded in 1979 and headquartered in Miami, Florida, the company serves manufacturers across more than 100 countries in industries including automotive, consumer products, food and beverage, high technology, industrial equipment, and life sciences.\n\nThe platform is built on...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:58",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -3899,10 +4250,10 @@
           "[PostgreSQL]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Ashburn, Virginia\n\nJob Description\nJob Description Job Title: Software QA / Test Automation Engineer\nNumber of positions: 2, Mid and Senior Level\nLocation: 100 % remote BUT local to MD, VA, DC\nType: Contract, 1 year expected\nCompensation: W-2 only, negotiable\nHours: 40 hours/week\nSecurity Clearance: FAA end client, requires citizenship with Public Trust\nResponsibilities\n\n• Design, develop, and maintain automated testing frameworks and QA standards.\n• Implement automated unit...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:58",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3918,10 +4269,10 @@
           "[GitHub]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Houston, NA, United States\n\nCompany Description\nWNS, part of Capgemini, is an Agentic AI-powered leader in intelligent operations and transformation, serving more than 700 clients across 10 industries, including Banking and Financial Services, Healthcare, Insurance, Shipping and Logistics, and Travel and Hospitality. We bring together deep domain excellence - WNS’ core differentiator - with AI-powered platforms and analytics to help businesses innovate, scale, adapt and build...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:58",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3936,10 +4287,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: United States\n\nAbout the team\nThe API team is responsible for the programmatic interface to ClickHouse Cloud. The team owns the public API and a growing part of the tools built on it, such as the Terraform provider and the command-line interface. Customers, partners and AI agents use them to create, configure and operate their services at scale. Every product team in ClickHouse Cloud exposes its features through this interface, so the team also sets the API standards and builds...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:58",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3954,10 +4305,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: Remote - United States\n\nWho We Are\nVultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:58",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3972,10 +4323,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: US, CA, Santa Clara\n\nNVIDIA is redefining accelerated computing and powering the next era of artificial intelligence. Our data-center platforms bring together GPUs, CPUs, networking, systems, and software to solve some of the world’s most exciting computing problems. We are looking for a Senior System Software Engineer to join NVIDIA’s GPU Performance and Power Management Software team. You will be responsible for architecting production software for performance states (P-states)...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:58",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -3990,10 +4341,10 @@
           "[Full Stack]"
         ],
         "source": "weworkremotely",
-        "description": "Headquarters: India Remote\n\nWho are we and what do we do?\n\nBrowserStack is the world's leading software testing platform powering over two million tests every day across 22 global data centers. BrowserStack's products help developers build bug-free software for the 5 billion internet users accessing websites and mobile applications through millions of combinations of digital environments—devices, browsers, operating systems, and versions. We help Tesco, Shell, NVIDIA, Discovery, Wells Fargo...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:58",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "remote",
         "isTargetCompany": true
       },
@@ -4008,10 +4359,10 @@
           "[Angular]"
         ],
         "source": "linkedin",
-        "description": "Line of Service\nAdvisory\n\nIndustry/Sector\nNot Applicable\n\nSpecialism\nSAP\n\nManagement Level\nSenior Associate\n\nJob Description & Summary\nA career within Enterprise Architecture services, will provide you with the opportunity to bring our clients a competitive advantage through defining their technology objectives, assessing solution options, and devising architectural solutions that help them achieve both strategic goals and meet operational requirements. We help build software and design data...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:05:58",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": true
       },
@@ -4305,7 +4656,7 @@
           "[GitHub]"
         ],
         "source": "remoteok",
-        "description": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and frontend, in a regulated environment where quality and reliability matter.\n\nð Location: We are open to...",
+        "description": "",
         "scrapedAt": "2026-12-28 03:06:03",
         "dateGroup": "2026-12-28",
         "dateLabel": "Dec 28, 2026",
@@ -22686,6 +23037,180 @@
     ],
     "financial-analyst": [
       {
+        "id": "jsearch-WTA2eWJLVnVRZ1VEVFNGeUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbEJFV0ZvdFFWcEtUa3N0UzBRemEwUmFWWFoxVmw4eFJ6UlNNWEZQVW01elZISkNSVGx1VVhabk9WaHhNVXB4Um5wbU1WWlpaM0IxU1haWVQyaGxjazlaWDE5M1pXbG1WV2xEVXkxbGNqVlhTMGhpTWxSRVJsOWZTVmsyU2xOb0xXdENYMnRHU1RGUE9XTmZVWEJOYTBzNWNuVlZXV2h1WDBFd1JWUjZiSEJIVWs5MVRFUVNGMGw0WnpOaE5sZHlSbVZ4ZURWT2IxQTFOR1pYYVZGWkdpSkJTRTR3UlRkSFpsbHJhMEp6ZFVScVZXSk5VblJRVDNBd1gwdE5kbGRtYTNGUjo0ZWVmM2I2Yw",
+        "profileId": "financial-analyst",
+        "title": "Financial Analyst - Business Support Executive, MIS, B.com",
+        "company": "ProTEAM Solutions Private Limited",
+        "location": "Thane, Maharashtra, India",
+        "url": "https://in.linkedin.com/jobs/view/financial-analyst-business-support-executive-mis-b-com-at-proteam-solutions-private-limited-4506598850",
+        "tags": [
+          "[Financial Analysis]",
+          "[Audit & Compliance]"
+        ],
+        "source": "linkedin",
+        "description": "About the Position The Financial Analyst will be responsible for evaluating financial data and generating reports that inform business strategies and operations. This role requires a thorough understanding of finance, Management Information Systems (MIS), and business support, with an emphasis on delivering accurate insights to facilitate informed decision-making within the organization. Accountabilities - Conduct detailed analysis of financial data and produce comprehensive reports to aid...",
+        "scrapedAt": "2027-01-01 03:06:27",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-X1ZQVkZrLUVRRjBmb0oxR0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGxxUmtKc2VqWTBSMko1YjA0elNVNTBOVlJxVUZoM0xWTlFiVUZwVGt4TmVXUlViRjlaZERab2FGazFOR0pCZHpjNFdEaHRWbFUwYlY4MGNuSTFVekJZUTNrM1dsWktaMHR3Tm1kaWNISkdRMTlNZHpSUlp5MDVSSGRqUm1OU2IzaDVNVzFQYVUxUFRuWklOMmxyZVhwQ1RIRnVNR3A2V2pOQ1MweHBhRkpmVDJGaFVFa1NGMGw0WnpOaE5sZHlSbVZ4ZURWT2IxQTFOR1pYYVZGWkdpSkJTRTR3UlRkSVNtb3plbVIwWTFCWVRFNWZjSGRTVVhwUGNURlpMVjk1VURabjphZGZkNzI5Yw",
+        "profileId": "financial-analyst",
+        "title": "Financial Analyst (Entry Level)",
+        "company": "Jobfern",
+        "location": "India",
+        "url": "https://www.shine.com/jobs/financial-analyst-entry-level/jobfern/20575893?jobtype=cr&position_in_results=15",
+        "tags": [
+          "[Financial Analysis]",
+          "[Bank Reconciliation]",
+          "[Excel (MOS)]",
+          "[NISM / Markets]"
+        ],
+        "source": "shine",
+        "description": "Financial Analyst (Entry Level)\n\nThe Analyst will be an integral member of the finance team at Cascade, a private equity firm in the health care industry. Cascade is a large and growing firm with over $3b of healthcare assets under management. We have a best-in-class transaction team that has closed about $1b in transactions in the last 12 months.\n\nThe ideal candidate will evaluate and analyze new opportunities and perform monthly analysis on Cascades current portfolio under management....",
+        "scrapedAt": "2027-01-01 03:06:27",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-akM2N3VBRTZDS0k2YzV5bkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV2R4UlZGRFNubzRPRzVFVjA5VE0wZHVZVWxxU2s5U1VXMUpRM1YwY1Zsc2RWVnZTVTVXWVRSYVZWWnhhazQ1Y0cxemRWbEhYelYwVUMxSFpsSk9kSEpmTldKUU0wVmxlV2MyVUVaMVNUVmlNM1paT1VkaExWSmZjRGxHUmtkcWVXUjRaeloxVEdwTFFrOXpjUzFZY3pGSk5VcEhWbkpxTlRJek0wZ3dVMk5WYW5sa1VqZ1NGMGw0WnpOaE5sZHlSbVZ4ZURWT2IxQTFOR1pYYVZGWkdpSkJTRTR3UlRkRlpsWXdkRjkyVlc5alFUbFJhMGgyVkVWT2Rta3dUSFU1TkRWMzo3MDI0YjA5Yw",
+        "profileId": "financial-analyst",
+        "title": "Financial Planning & Analysis (FP&A) | Business Controlling",
+        "company": "Siemens",
+        "location": "Thane, Maharashtra, India",
+        "url": "https://in.linkedin.com/jobs/view/financial-planning-analysis-fp-a-business-controlling-at-siemens-4506756096",
+        "tags": [
+          "[Financial Analysis]",
+          "[Bank Reconciliation]",
+          "[Excel (MOS)]",
+          "[Power BI]",
+          "[NISM / Markets]"
+        ],
+        "source": "linkedin",
+        "description": "A Snapshot of Your Day (Business Finance Professional – FP&A & Controlling)\n\nAs a Business Finance Professional – FP&A & Controlling at Siemens Energy, you will play a key role in driving financial planning, business performance analysis, and strategic decision-making. You will work closely with cross-functional teams to translate financial data into meaningful business insights, support operational excellence, and contribute to sustainable business growth.\n\nIn this role, you will be...",
+        "scrapedAt": "2027-01-01 03:06:27",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-bDJscWpIbWtISWtjSmk1NkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbHAwWjBkRmNuUjRlbmx6WTFsalRFdHlRazVFZWpOWVRrTlNRVVpyTm14MmRVOUhVM0phVDFGdlRXZEpSVmRvVUdzd09IZDRlVjlEU0Zrd1dWUkhSSFl0YzNCcmNuUlVZbk00YmxCNE1GZ3dZVVV6YVZreE1VTXpOMGxFUkdKUWVsaDFjMkpGUTNGWlZXMWZZa1JMV2pneFlqQlZORXRYV1RWUmFXTmxUbGRpWjNoSWExOFNGMGw0WnpOaE5sZHlSbVZ4ZURWT2IxQTFOR1pYYVZGWkdpSkJTRTR3UlRkR1JraENTMHBaYTNWa2FubFNTWGxVYUZRNFgwaGZVR1kwWjJwQjplZjRiZDgzZA",
+        "profileId": "financial-analyst",
+        "title": "Financial Planning Analyst - Budgeting, Variance Analysis, Forecasting",
+        "company": "Auditics Private Limited",
+        "location": "Navi Mumbai, Maharashtra, India",
+        "url": "https://in.linkedin.com/jobs/view/financial-planning-analyst-budgeting-variance-analysis-forecasting-at-auditics-private-limited-4505858357",
+        "tags": [
+          "[Financial Analysis]"
+        ],
+        "source": "linkedin",
+        "description": "Role Overview The Financial Planning Analyst plays a critical role in ensuring the accuracy and integrity of the organization's financial planning and analysis functions. This position is essential for maintaining regulatory standards while providing insights that enhance decision-making and promote the financial health of the business. Duties and Responsibilities - Develop and maintain comprehensive financial models that facilitate effective budgeting and forecasting processes. - Conduct...",
+        "scrapedAt": "2027-01-01 03:06:27",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-QXFiQzFsWXZTY25ibnc5Q0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVk41VlZWZlNVWmlkV013TW5OTFpXVTBVM0JPUkMxRmQwSnVSbmh6VkdZM2VITmZjbFJwZUd4Nk9XMXhRalZKWDJZd1pVcFdiMXBtTlVOdFJXWlZUbEEwTkZWbGFHUlNkVGt3WTA4MWVVWTNOMlJRUVdGU2JsSk9OMUZUVlZsQmQyOVZiSFYzVWsxcE9GaFFkazVtTm1sS1gxRkdZMHg1U0RNeGR6aHFZbXhHVFV0MGFsa1NGMGw0WnpOaE5sZHlSbVZ4ZURWT2IxQTFOR1pYYVZGWkdpSkJTRTR3UlRkSFQwZFBaV2RSTFMxRmFrZEpXbWgyYW1JNGVGUmZZemd0VjFkQjplOTdjYmNjYQ",
+        "profileId": "financial-analyst",
+        "title": "Finance Analytics Specialist",
+        "company": "UPS",
+        "location": "India",
+        "url": "https://in.linkedin.com/jobs/view/finance-analytics-specialist-at-ups-4506570536",
+        "tags": [
+          "[Financial Analysis]",
+          "[Audit & Compliance]",
+          "[Excel (MOS)]",
+          "[Power BI]",
+          "[MySQL / SQL]"
+        ],
+        "source": "linkedin",
+        "description": "Avant de postuler à un emploi, sélectionnez votre langue de préférence parmi les options disponibles en haut à droite de cette page.\n\nDécouvrez votre prochaine opportunité au sein d'une organisation qui compte parmi les 500 plus importantes entreprises mondiales. Envisagez des opportunités innovantes, découvrez notre culture enrichissante et travaillez avec des équipes talentueuses qui vous poussent à vous développer chaque jour. Nous savons ce qu’il faut faire pour diriger UPS vers l'avenir...",
+        "scrapedAt": "2027-01-01 03:06:27",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "jsearch-ZUdCSGU0d0FEZDhXZEUzZUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGRrVFc5UFIyNXJVM2xOZDB4RGJEVkpkV280ZEZoM2VtZDFiRTFaY1RVdFpFSjZkekEyU210bmRsUXlPSGx5VTJWb1ZGUm9WRWc0ZDFWb1dXMWZabmxwZFRCaFZqZHFhMFpQVjNoQmVFSjBjeloxWWtwdE5scHFjbTFCVVRad1ZGZzFSVEpUTldvd01WTkNlRzE0VXpBNVV6Z3hhMUJ1ZUdjNE9Va3lVa3h1VTJScE5qVVNGMGw0WnpOaE5sZHlSbVZ4ZURWT2IxQTFOR1pYYVZGWkdpSkJTRTR3UlRkSGF6SnphRkpJVGt0QlZuQjNjVGhQU0VSSGJFRmlja3R2ZGpsMzo1YmViMWM2MA",
+        "profileId": "financial-analyst",
+        "title": "Financial Analyst | Savli, India",
+        "company": "Hitachi Energy",
+        "location": "Savli, Gujarat, India",
+        "url": "https://www.hitachienergy.com/careers/open-jobs/details/JID3-228069",
+        "tags": [
+          "[Financial Analysis]"
+        ],
+        "source": "hitachi energy",
+        "description": "Apply today at Hitachi Energy Full time in Savli, India in our Finance department and be part of a diverse and collaborative team. Hitachi Energy is a global technology leader that is advancing a sustainable energy future for all",
+        "scrapedAt": "2027-01-01 03:06:27",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "domestic",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-62695075",
+        "profileId": "financial-analyst",
+        "title": "Product Owner, Technical - AI Finance",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/bjak/jobs/product-owner-technical-ai-finance-6096051235",
+        "tags": [
+          "[Financial Analyst]"
+        ],
+        "source": "himalayas",
+        "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
+        "scrapedAt": "2027-01-01 03:06:27",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-2a230687",
+        "profileId": "financial-analyst",
+        "title": "Product Owner, Technical - AI Finance",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/bjak/jobs/product-owner-technical-ai-finance-5926548994",
+        "tags": [
+          "[Financial Analyst]"
+        ],
+        "source": "himalayas",
+        "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
+        "scrapedAt": "2027-01-01 03:06:27",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
+        "id": "job-4102ebb1",
+        "profileId": "financial-analyst",
+        "title": "Product Owner, Technical - AI Finance",
+        "company": "Tech Company",
+        "location": "Remote Worldwide",
+        "url": "https://himalayas.app/companies/bjak/jobs/product-owner-technical-ai-finance-558708183",
+        "tags": [
+          "[Financial Analyst]"
+        ],
+        "source": "himalayas",
+        "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
+        "scrapedAt": "2027-01-01 03:06:27",
+        "dateGroup": "2027-01-01",
+        "dateLabel": "Today's Batch",
+        "tier": "remote",
+        "isTargetCompany": false
+      },
+      {
         "id": "job-1b4b027a",
         "profileId": "financial-analyst",
         "title": "60600 Admin - Finance - Accountant",
@@ -22696,10 +23221,10 @@
           "[Bank Reconciliation]"
         ],
         "source": "himalayas",
-        "description": "JOB DESCRIPTION Job Title: Accountant (MAI) Department: Finance Reports to: Senior Accountant Effective Date: FLSA: Exempt __________________________________________________________________________________________________________ SUMMARY The accountant is responsible for maintaining the general ledger accounts of Make an Impact and other assigned entities, including receivables, liabilities, net assets, revenues and expenses.",
+        "description": "",
         "scrapedAt": "2026-12-30 03:06:11",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -22714,10 +23239,10 @@
           "[Financial Analysis]"
         ],
         "source": "himalayas",
-        "description": "Join a short, paid project that tests whether AI coding agents work as well on instructions written in the target language as they do in English.",
+        "description": "",
         "scrapedAt": "2026-12-30 03:06:11",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -22732,10 +23257,10 @@
           "[Financial Analysis]"
         ],
         "source": "himalayas",
-        "description": "Join a short, paid project that tests whether AI coding agents work as well on instructions written in the target language as they do in English.",
+        "description": "",
         "scrapedAt": "2026-12-30 03:06:11",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "remote",
         "isTargetCompany": false
       },
@@ -22750,10 +23275,10 @@
           "[Financial Analysis]"
         ],
         "source": "linkedin",
-        "description": "Role Overview The Financial Planning Analyst plays a critical role in ensuring the accuracy and integrity of the organization's financial planning and analysis functions. This position is essential for maintaining regulatory standards while providing insights that enhance decision-making and promote the financial health of the business. Duties and Responsibilities - Develop and maintain comprehensive financial models that facilitate effective budgeting and forecasting processes. - Conduct...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:06:11",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -22768,10 +23293,10 @@
           "[Financial Analysis]"
         ],
         "source": "linkedin",
-        "description": "Job Description\n\nOracle is seeking a Financial Analyst to support financial planning and business performance through budgeting, forecasting, variance analysis, financial reporting, and data-driven insights.\n\nIn this role, you will prepare and consolidate budgets and forecasts, analyze actual financial results against plans, identify key performance and variance drivers, and translate financial data into actionable insights. You will partner with cross-functional teams to support business...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:06:11",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": true
       },
@@ -22786,10 +23311,10 @@
           "[Audit & Compliance]"
         ],
         "source": "shine",
-        "description": "Key Responsibilities\nPerform sanctions screening on customer and counterparties in accordance with regulatory and policy requirements.\nConduct Know Your Customer (KYC) due diligence and ongoing customer risk assessments.\nExecute AML transaction monitoring and investigate alerts for potential money laundering activity.\nAnalyze customer data and transaction patterns to identify unusual or high-risk activity.\nCollaborate with global investigations teams to resolve escalations and support case...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:06:11",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -22805,10 +23330,10 @@
           "[Audit & Compliance]"
         ],
         "source": "linkedin",
-        "description": "Job Summary\n\nResponsible for the preparation of analyses and reports for department managers. Supports the annual budget process, expense and/or staffing forecasts or statistical reporting.\n\nKey Responsibilities\n\nPrepares analyses and reports for department managers. Works with assigned organizational unit(s) to develop annual budgets, expense and staffing forecasts, and statistical reporting. Supports month end close. Prepares and consolidates financial data. Prepares statistical reporting...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:06:11",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -22825,10 +23350,10 @@
           "[Tally Prime]"
         ],
         "source": "linkedin",
-        "description": "About the Position The Accounts Auditor role is critical to the finance team, responsible for ensuring that financial practices comply with regulatory standards and internal policies. The successful candidate will focus on conducting comprehensive audits and providing assurance on the accuracy and completeness of financial records. Accountabilities - Execute concurrent audits and internal audits to evaluate the effectiveness of financial controls. - Perform thorough voucher verification and...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:06:11",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -22844,10 +23369,10 @@
           "[Excel (MOS)]"
         ],
         "source": "linkedin",
-        "description": "Job Description: Chartered Accountant (Fresher or 1–2 Years Experience)\n\nLocation: Shivaji Nagar, Pune\n\nPosition Type: Full-time\n\nExperience: Fresher or up to 2 years post-qualification\n\nKey Responsibilities\n\nReview and verification of accounting entries and ledgers\n\nPreparation of monthly MIS reports and financial analytics\n\nSupport in monthly and year-end closure activities\n\nAssistance in audit processes and coordination with statutory/internal auditors\n\nEnsuring compliance with applicable...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:06:11",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": false
       },
@@ -22862,10 +23387,10 @@
           "[Audit & Compliance]"
         ],
         "source": "linkedin",
-        "description": "Requisition Id: 1769076\n\nAs a global leader in assurance, tax, transaction and advisory services, we hire and develop the most passionate people in their field to help build a better working world. This starts with a culture that believes in giving you the training, opportunities and creative freedom. At EY, we don't just focus on who you are now, but who you can become. We believe that it’s your career and ‘It’s yours to build’ which means potential here is limitless and we'll provide you with...",
+        "description": "",
         "scrapedAt": "2026-12-30 03:06:11",
         "dateGroup": "2026-12-30",
-        "dateLabel": "Today's Batch",
+        "dateLabel": "Dec 30, 2026",
         "tier": "domestic",
         "isTargetCompany": true
       },
@@ -24558,6 +25083,531 @@
   },
   "allJobs": [
     {
+      "id": "jsearch-WTA2eWJLVnVRZ1VEVFNGeUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbEJFV0ZvdFFWcEtUa3N0UzBRemEwUmFWWFoxVmw4eFJ6UlNNWEZQVW01elZISkNSVGx1VVhabk9WaHhNVXB4Um5wbU1WWlpaM0IxU1haWVQyaGxjazlaWDE5M1pXbG1WV2xEVXkxbGNqVlhTMGhpTWxSRVJsOWZTVmsyU2xOb0xXdENYMnRHU1RGUE9XTmZVWEJOYTBzNWNuVlZXV2h1WDBFd1JWUjZiSEJIVWs5MVRFUVNGMGw0WnpOaE5sZHlSbVZ4ZURWT2IxQTFOR1pYYVZGWkdpSkJTRTR3UlRkSFpsbHJhMEp6ZFVScVZXSk5VblJRVDNBd1gwdE5kbGRtYTNGUjo0ZWVmM2I2Yw",
+      "profileId": "financial-analyst",
+      "title": "Financial Analyst - Business Support Executive, MIS, B.com",
+      "company": "ProTEAM Solutions Private Limited",
+      "location": "Thane, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/financial-analyst-business-support-executive-mis-b-com-at-proteam-solutions-private-limited-4506598850",
+      "tags": [
+        "[Financial Analysis]",
+        "[Audit & Compliance]"
+      ],
+      "source": "linkedin",
+      "description": "About the Position The Financial Analyst will be responsible for evaluating financial data and generating reports that inform business strategies and operations. This role requires a thorough understanding of finance, Management Information Systems (MIS), and business support, with an emphasis on delivering accurate insights to facilitate informed decision-making within the organization. Accountabilities - Conduct detailed analysis of financial data and produce comprehensive reports to aid...",
+      "scrapedAt": "2027-01-01 03:06:27",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-X1ZQVkZrLUVRRjBmb0oxR0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGxxUmtKc2VqWTBSMko1YjA0elNVNTBOVlJxVUZoM0xWTlFiVUZwVGt4TmVXUlViRjlaZERab2FGazFOR0pCZHpjNFdEaHRWbFUwYlY4MGNuSTFVekJZUTNrM1dsWktaMHR3Tm1kaWNISkdRMTlNZHpSUlp5MDVSSGRqUm1OU2IzaDVNVzFQYVUxUFRuWklOMmxyZVhwQ1RIRnVNR3A2V2pOQ1MweHBhRkpmVDJGaFVFa1NGMGw0WnpOaE5sZHlSbVZ4ZURWT2IxQTFOR1pYYVZGWkdpSkJTRTR3UlRkSVNtb3plbVIwWTFCWVRFNWZjSGRTVVhwUGNURlpMVjk1VURabjphZGZkNzI5Yw",
+      "profileId": "financial-analyst",
+      "title": "Financial Analyst (Entry Level)",
+      "company": "Jobfern",
+      "location": "India",
+      "url": "https://www.shine.com/jobs/financial-analyst-entry-level/jobfern/20575893?jobtype=cr&position_in_results=15",
+      "tags": [
+        "[Financial Analysis]",
+        "[Bank Reconciliation]",
+        "[Excel (MOS)]",
+        "[NISM / Markets]"
+      ],
+      "source": "shine",
+      "description": "Financial Analyst (Entry Level)\n\nThe Analyst will be an integral member of the finance team at Cascade, a private equity firm in the health care industry. Cascade is a large and growing firm with over $3b of healthcare assets under management. We have a best-in-class transaction team that has closed about $1b in transactions in the last 12 months.\n\nThe ideal candidate will evaluate and analyze new opportunities and perform monthly analysis on Cascades current portfolio under management....",
+      "scrapedAt": "2027-01-01 03:06:27",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-akM2N3VBRTZDS0k2YzV5bkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV2R4UlZGRFNubzRPRzVFVjA5VE0wZHVZVWxxU2s5U1VXMUpRM1YwY1Zsc2RWVnZTVTVXWVRSYVZWWnhhazQ1Y0cxemRWbEhYelYwVUMxSFpsSk9kSEpmTldKUU0wVmxlV2MyVUVaMVNUVmlNM1paT1VkaExWSmZjRGxHUmtkcWVXUjRaeloxVEdwTFFrOXpjUzFZY3pGSk5VcEhWbkpxTlRJek0wZ3dVMk5WYW5sa1VqZ1NGMGw0WnpOaE5sZHlSbVZ4ZURWT2IxQTFOR1pYYVZGWkdpSkJTRTR3UlRkRlpsWXdkRjkyVlc5alFUbFJhMGgyVkVWT2Rta3dUSFU1TkRWMzo3MDI0YjA5Yw",
+      "profileId": "financial-analyst",
+      "title": "Financial Planning & Analysis (FP&A) | Business Controlling",
+      "company": "Siemens",
+      "location": "Thane, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/financial-planning-analysis-fp-a-business-controlling-at-siemens-4506756096",
+      "tags": [
+        "[Financial Analysis]",
+        "[Bank Reconciliation]",
+        "[Excel (MOS)]",
+        "[Power BI]",
+        "[NISM / Markets]"
+      ],
+      "source": "linkedin",
+      "description": "A Snapshot of Your Day (Business Finance Professional – FP&A & Controlling)\n\nAs a Business Finance Professional – FP&A & Controlling at Siemens Energy, you will play a key role in driving financial planning, business performance analysis, and strategic decision-making. You will work closely with cross-functional teams to translate financial data into meaningful business insights, support operational excellence, and contribute to sustainable business growth.\n\nIn this role, you will be...",
+      "scrapedAt": "2027-01-01 03:06:27",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-bDJscWpIbWtISWtjSmk1NkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbHAwWjBkRmNuUjRlbmx6WTFsalRFdHlRazVFZWpOWVRrTlNRVVpyTm14MmRVOUhVM0phVDFGdlRXZEpSVmRvVUdzd09IZDRlVjlEU0Zrd1dWUkhSSFl0YzNCcmNuUlVZbk00YmxCNE1GZ3dZVVV6YVZreE1VTXpOMGxFUkdKUWVsaDFjMkpGUTNGWlZXMWZZa1JMV2pneFlqQlZORXRYV1RWUmFXTmxUbGRpWjNoSWExOFNGMGw0WnpOaE5sZHlSbVZ4ZURWT2IxQTFOR1pYYVZGWkdpSkJTRTR3UlRkR1JraENTMHBaYTNWa2FubFNTWGxVYUZRNFgwaGZVR1kwWjJwQjplZjRiZDgzZA",
+      "profileId": "financial-analyst",
+      "title": "Financial Planning Analyst - Budgeting, Variance Analysis, Forecasting",
+      "company": "Auditics Private Limited",
+      "location": "Navi Mumbai, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/financial-planning-analyst-budgeting-variance-analysis-forecasting-at-auditics-private-limited-4505858357",
+      "tags": [
+        "[Financial Analysis]"
+      ],
+      "source": "linkedin",
+      "description": "Role Overview The Financial Planning Analyst plays a critical role in ensuring the accuracy and integrity of the organization's financial planning and analysis functions. This position is essential for maintaining regulatory standards while providing insights that enhance decision-making and promote the financial health of the business. Duties and Responsibilities - Develop and maintain comprehensive financial models that facilitate effective budgeting and forecasting processes. - Conduct...",
+      "scrapedAt": "2027-01-01 03:06:27",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-QXFiQzFsWXZTY25ibnc5Q0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVk41VlZWZlNVWmlkV013TW5OTFpXVTBVM0JPUkMxRmQwSnVSbmh6VkdZM2VITmZjbFJwZUd4Nk9XMXhRalZKWDJZd1pVcFdiMXBtTlVOdFJXWlZUbEEwTkZWbGFHUlNkVGt3WTA4MWVVWTNOMlJRUVdGU2JsSk9OMUZUVlZsQmQyOVZiSFYzVWsxcE9GaFFkazVtTm1sS1gxRkdZMHg1U0RNeGR6aHFZbXhHVFV0MGFsa1NGMGw0WnpOaE5sZHlSbVZ4ZURWT2IxQTFOR1pYYVZGWkdpSkJTRTR3UlRkSFQwZFBaV2RSTFMxRmFrZEpXbWgyYW1JNGVGUmZZemd0VjFkQjplOTdjYmNjYQ",
+      "profileId": "financial-analyst",
+      "title": "Finance Analytics Specialist",
+      "company": "UPS",
+      "location": "India",
+      "url": "https://in.linkedin.com/jobs/view/finance-analytics-specialist-at-ups-4506570536",
+      "tags": [
+        "[Financial Analysis]",
+        "[Audit & Compliance]",
+        "[Excel (MOS)]",
+        "[Power BI]",
+        "[MySQL / SQL]"
+      ],
+      "source": "linkedin",
+      "description": "Avant de postuler à un emploi, sélectionnez votre langue de préférence parmi les options disponibles en haut à droite de cette page.\n\nDécouvrez votre prochaine opportunité au sein d'une organisation qui compte parmi les 500 plus importantes entreprises mondiales. Envisagez des opportunités innovantes, découvrez notre culture enrichissante et travaillez avec des équipes talentueuses qui vous poussent à vous développer chaque jour. Nous savons ce qu’il faut faire pour diriger UPS vers l'avenir...",
+      "scrapedAt": "2027-01-01 03:06:27",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-ZUdCSGU0d0FEZDhXZEUzZUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGRrVFc5UFIyNXJVM2xOZDB4RGJEVkpkV280ZEZoM2VtZDFiRTFaY1RVdFpFSjZkekEyU210bmRsUXlPSGx5VTJWb1ZGUm9WRWc0ZDFWb1dXMWZabmxwZFRCaFZqZHFhMFpQVjNoQmVFSjBjeloxWWtwdE5scHFjbTFCVVRad1ZGZzFSVEpUTldvd01WTkNlRzE0VXpBNVV6Z3hhMUJ1ZUdjNE9Va3lVa3h1VTJScE5qVVNGMGw0WnpOaE5sZHlSbVZ4ZURWT2IxQTFOR1pYYVZGWkdpSkJTRTR3UlRkSGF6SnphRkpJVGt0QlZuQjNjVGhQU0VSSGJFRmlja3R2ZGpsMzo1YmViMWM2MA",
+      "profileId": "financial-analyst",
+      "title": "Financial Analyst | Savli, India",
+      "company": "Hitachi Energy",
+      "location": "Savli, Gujarat, India",
+      "url": "https://www.hitachienergy.com/careers/open-jobs/details/JID3-228069",
+      "tags": [
+        "[Financial Analysis]"
+      ],
+      "source": "hitachi energy",
+      "description": "Apply today at Hitachi Energy Full time in Savli, India in our Finance department and be part of a diverse and collaborative team. Hitachi Energy is a global technology leader that is advancing a sustainable energy future for all",
+      "scrapedAt": "2027-01-01 03:06:27",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-62695075",
+      "profileId": "financial-analyst",
+      "title": "Product Owner, Technical - AI Finance",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/bjak/jobs/product-owner-technical-ai-finance-6096051235",
+      "tags": [
+        "[Financial Analyst]"
+      ],
+      "source": "himalayas",
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
+      "scrapedAt": "2027-01-01 03:06:27",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-2a230687",
+      "profileId": "financial-analyst",
+      "title": "Product Owner, Technical - AI Finance",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/bjak/jobs/product-owner-technical-ai-finance-5926548994",
+      "tags": [
+        "[Financial Analyst]"
+      ],
+      "source": "himalayas",
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
+      "scrapedAt": "2027-01-01 03:06:27",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-4102ebb1",
+      "profileId": "financial-analyst",
+      "title": "Product Owner, Technical - AI Finance",
+      "company": "Tech Company",
+      "location": "Remote Worldwide",
+      "url": "https://himalayas.app/companies/bjak/jobs/product-owner-technical-ai-finance-558708183",
+      "tags": [
+        "[Financial Analyst]"
+      ],
+      "source": "himalayas",
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
+      "scrapedAt": "2027-01-01 03:06:27",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-317c741d",
+      "profileId": "full-stack",
+      "title": "Senior Backend Developer (Python)",
+      "company": "Proxify AB",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-back-end-programming-jobs",
+      "tags": [
+        "[PostgreSQL]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Sweden\n\nURL: http://career.proxify.io\n\nThe Role:\n\nWe are looking for a Senior Python Developer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products.\n\nWhat we are looking for:\n\n•\n5+ years of experience building products with Python and Django.\n\n•\nHigh proficiency in SQL with experience using databases like PostgreSQL.\n\n•\nExperience scaling cloud infrastructures with...",
+      "scrapedAt": "2027-01-01 03:06:05",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "remoteok-1139578",
+      "profileId": "full-stack",
+      "title": "Founding Software Engineer",
+      "company": "Neuroscale AI",
+      "location": "Worldwide Remote",
+      "url": "https://remoteok.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "tags": [
+        "[PostgreSQL]"
+      ],
+      "source": "remoteok",
+      "description": "About Neuroscale\nNeuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI agents that work across every step. Teams run Arbi as their ATS or CRM, or sync the ATS they already have and use Arbi alongside it.\nWe're backed by top operators and investors, and we're growing fast....",
+      "scrapedAt": "2027-01-01 03:06:05",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-6898f491",
+      "profileId": "full-stack",
+      "title": "Senior Software Engineer, Data Governance (US)",
+      "company": "TRM Labs",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-senior-software-engineer-data-governance-us?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: United States\n\nBuild a Safer World.\nTRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure.\nThe Data Platform team builds highly available, scalable data infrastructure for TRM's products...",
+      "scrapedAt": "2027-01-01 03:06:05",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-3473fdba",
+      "profileId": "full-stack",
+      "title": "Senior Performance Engineer - DGX Cloud",
+      "company": "NVIDIA",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-performance-engineer-dgx-cloud?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: US, CA, Santa Clara\n\nNVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people.\nToday, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision...",
+      "scrapedAt": "2027-01-01 03:06:05",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-5569fbfd",
+      "profileId": "full-stack",
+      "title": "Marketing Engineer",
+      "company": "Outmarket AI",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/outmarket-ai-marketing-engineer?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[GitHub]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Remote US\n\nAbout Outmarket\nOutmarket is the AI platform that leading insurance teams use to outperform the market. It works inside the systems an agency already runs on, brings each client’s information into one place, and does the work behind every account across commercial lines, personal lines and employee benefits. More than 10,000 insurance professionals at over 300 firms, from independent agencies to 30 of the 100 largest U.S. brokers, rely on Outmarket. Our mission is to...",
+      "scrapedAt": "2027-01-01 03:06:05",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-1cb18d46",
+      "profileId": "full-stack",
+      "title": "ETL/Data Integration Developer (Remote Opportunity)",
+      "company": "Mind Computing",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/mind-computing-etl-data-integration-developer-remote-opportunity?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[PostgreSQL]",
+        "[MSSQL]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: United States\n\nMind Computing is seeking a fulltime, 100% remote ETL/Data Integration Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience designing, developing, and maintaining data integration solutions, with strong expertise in Extract, Transform, and Load (ETL) processes, AWS cloud services, and data architecture. This individual will collaborate with cross-functional teams to build scalable, secure...",
+      "scrapedAt": "2027-01-01 03:06:05",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "job-151bf560",
+      "profileId": "full-stack",
+      "title": "Senior MLOps Engineer (AdTech)",
+      "company": "Fluent, LLC",
+      "location": "Remote Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/fluent-llc-senior-mlops-engineer-adtech?amp%3Butm_medium=feed&amp%3Butm_campaign=remote-full-stack-programming-jobs",
+      "tags": [
+        "[Full Stack]"
+      ],
+      "source": "weworkremotely",
+      "description": "Headquarters: Toronto, Ontario, Canada\n\nWe are seeking a Senior MLOps Engineer based in Canada to join our data and machine learning team. This role will co-own MLOps practices at Fluent Media and establish standards for model deployment, serving, scaling and infrastructure efficiency. Working with ML scientists, Data Engineering and Product, this engineer will ensure models support accurate ad selection through reliable production systems at an optimal cost to serve.\nWhat You’ll Do\n\n• Partner...",
+      "scrapedAt": "2027-01-01 03:06:05",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "remote",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-SXVfMW42S3ZWc05mczNHYkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVUp4ZFZsa1V6bFRNVlk0YjFwbFVsbDBObTVsUjJZeWNVTnJhVE4yV1VOcE9WRTNibkZNYkZGV1JtUnFhMXBCVTBaMU1VOW1VMnBaYURaRFJYQlpXa1V6YUVoR2JXMHdURWhoVm5ocmRYaHNjVUZqWmtOQlMzUnBRa3QwZFVGNVN5MVBRMkV0YWtKMGJ6Qk5UM2R2VmtwMWMxcFFlSE13TVhFMFlsUm1XSEpGYlU5V1pta1NGMFJDWnpOaExVODJURTlFWVd0UVNWQXpjamN5TFVGTkdpSkJTRTR3UlRkR1h6QmxjRlF3VHpKUU9DMHpNMHBxVFRKR1MyVjNNbmd0YzA1MzpmZmE2NGQ2NA",
+      "profileId": "full-stack",
+      "title": "Senior Full Stack Developer(6-8 years)",
+      "company": "Techostinger India Private Limited",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://www.shine.com/jobs/senior-full-stack-developer6-8-years/techostinger-india-private-limited/20567924",
+      "tags": [
+        "[PostgreSQL]"
+      ],
+      "source": "shine",
+      "description": "Senior Full Stack Developer (6-8 years)\n\nExperience: 6-8 Years\n\nEmployment Type: Full-Time\n\nWork Mode: Work From Office (WFO)\n\nLocation: Greater Noida\n\nCompany: Techostinger India Private Limited\n\nAbout the Role: We are looking for an experienced Senior Full Stack Developer with 6-8 years of experience in building scalable web applications using Node.js, React.js, and modern AI technologies. The ideal candidate should have strong expertise in frontend and backend development, along with...",
+      "scrapedAt": "2027-01-01 03:06:05",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-elVLN01vakR0NHFXdGQ3N0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGx6VVdGVWRVNVhZbUZKWW5KT1JGZFNlbk5TY1dJMGJqSnFRM1ZRWDFOckxVVjJjWFJSYTI5SVdEZDNWMFJhUVdsc2FFVmFTWGx3WnpkMlZUWjRVV05CU2xweWFrVTFNRlkzV25SdWJYRTJSbHBJYnpSbE0zTXlhblJMWHpWVFduVkdORUpuWVVaNFdVTjNjVGQ0UmpWa01saFBWRTVsYlhkTVRWazViR2RHVEhONk1HZ1NGMFJDWnpOaExVODJURTlFWVd0UVNWQXpjamN5TFVGTkdpSkJTRTR3UlRkSE9GVlNVMjFHVFU5UFlrNXFRVzVUY214MllVSkdTMVZhVG5sUjoxYTJmOTMxNg",
+      "profileId": "full-stack",
+      "title": "Node.Js Full Stack Developer",
+      "company": "Zemoso Technologies",
+      "location": "Pune, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/node-js-full-stack-developer-at-zemoso-technologies-4504759355",
+      "tags": [
+        "[Angular]"
+      ],
+      "source": "linkedin",
+      "description": "Location - Pune/Mumbai (Hybrid)\n\nNotice Period - Immediate Joiners only\n\nAbout us:\n\nZemoso is an AI-native product engineering company helping Fortune 500 companies and\n\nhigh-growth enterprises turn complex ideas into production.\n\nWe work with enterprise teams to build production-grade AI agents for real business workflows,\n\ndriving measurable outcomes and ROI. We also help engineering organizations modernize how\n\nsoftware is built, applying AI across the SDLC to move from idea to production...",
+      "scrapedAt": "2027-01-01 03:06:05",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-Y3pUeXJTTlBvSjdfRGFnWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbmhPZGpkSE1XbDZhMWxPTkZkS1F6bE1jRE5MUlRkVU9XbFBkalZETURsVk5USk9OVlpNYjFCT1RIVnhNVE5tU2sxVFNHeDBNbkpLWldOTFFrMUZZMDFhYTBaMlNrRllialJYYmt0Qk5rMVpaRXRPWW1rNU5uaE9hRGxPUmpGeE0wTm5kbU0zT1dOUmNtWlNUa051ZUUwNVlqTjBVV3RxUjBGUFN6Y3RXbDlMZUY5c01XRVNGMFJDWnpOaExVODJURTlFWVd0UVNWQXpjamN5TFVGTkdpSkJTRTR3UlRkRlppMXlSa0ZpUmxOS00xcElVMUZyTUZoeFlYZFVjbTA0YTJabjozOTdlMjRhZQ",
+      "profileId": "full-stack",
+      "title": "Full Stack Engineer, Kivi",
+      "company": "Sarvam AI",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.sarvam.ai/careers/jobs/ea60e03a-dc05-4fe3-818e-f94f98404e19",
+      "tags": [
+        "[PostgreSQL]"
+      ],
+      "source": "sarvam ai",
+      "description": "About Sarvam\n\nSarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC.\n\nAbout the...",
+      "scrapedAt": "2027-01-01 03:06:05",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-VFVzbmNhTlFOMWl5cEhDcUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbGxaYURoT2QwSmxXR2hIVVVkMFh6bENWVGxUZFZwNWNuSkVkMDQwT0dsNE5IaFJWekJXY0hOdGVVcGFSMmhITURobFpqUTRTVGRUU2tFMmNFMWtZbU5oUkVGWlUyaDZaRlpFWTJwdWNUbE9TbE42ZUVOUVQwWndaR1psWkVGSU56VnJkME51ZFdWbmNFWkJWbVo0YzNoUWRtaExXRlJTWjNKdk0xbFFjWGRyYlZjeU5rVVNGMFJDWnpOaExVODJURTlFWVd0UVNWQXpjamN5TFVGTkdpSkJTRTR3UlRkSFRreDBjRWx6YWtjeFpGQmliak5NU1ZsNVMxcEZNR1ZSVERSbjo2MTkyNDFlMA",
+      "profileId": "full-stack",
+      "title": "AI Product Engineer (AI-enabled full-stack engineer)",
+      "company": "Zones India",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/ai-product-engineer-ai-enabled-full-stack-engineer-at-zones-india-4507019087",
+      "tags": [
+        "[.NET]",
+        "[MSSQL]",
+        "[Azure DevOps]",
+        "[GitHub]"
+      ],
+      "source": "linkedin",
+      "description": "Description\n\nCompany Overview:\n\nWhen it comes to IT solution providers, there are a lot of choices. But when it comes to providers with innovative and differentiating end-to-end service offerings, there’s only one: Zones – First Choice for IT.TM\n\nZones is a global Solution Provider of end-to-end IT solutions with an unmatched supply chain. Positioned to be the IT partner you need, Zones, a Minority Business Enterprise (MBE) in business for over 35 years, specializes in Digital Workplace, cloud...",
+      "scrapedAt": "2027-01-01 03:06:05",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-cEVqZXR0Y1BMR1JReEZieEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV3RUYzBsMWVHWjNUMEpQTTJKRVVWVlZhQzE1Y21WTUxUWlhkM3B5TlhrMmR5MVRPRGgzYzJ4eWIwUnNlamxZVkhORFptcDZhMnhvV1hobVdWQm1RVFEwY0U5Q2REQTFUek5CYkRGWGNYQlFhbTVyYW5GMVQzWnZVRzFrUmxObGJteDVkVlpLTUU1VFNrWnZjRXM0WkZGVVltdGhkak5rUjJzNVdrRmhlSFp0WkdsaU4xb1NGMFJDWnpOaExVODJURTlFWVd0UVNWQXpjamN5TFVGTkdpSkJTRTR3UlRkSWJqVTJVRkZVVm5aTWIzcHhRbU5PVWxOaU1WTnNjMFJoVG10Mzo4YjNlMjhhNg",
+      "profileId": "full-stack",
+      "title": "Sr Fullstack Developer",
+      "company": "UPS",
+      "location": "Chennai, Tamil Nadu, India",
+      "url": "https://www.jobs-ups.com/imea/en/job/R24020208/Sr-Fullstack-Developer",
+      "tags": [
+        "[Angular]",
+        "[.NET]",
+        "[MSSQL]"
+      ],
+      "source": "ups jobs",
+      "description": "Before you apply to a job, select your language preference from the options available at the top right of this page.\n\nExplore your next opportunity at a Fortune Global 500 organization. Envision innovative possibilities, experience our rewarding culture, and work with talented teams that help you become better every day. We know what it takes to lead UPS into tomorrow—people with a unique combination of skill + passion. If you have the qualities and drive to lead yourself or teams, there are...",
+      "scrapedAt": "2027-01-01 03:06:05",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-b1pTWF9kNTBPdlBKNGFqY0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXakpNT0ZWMGFsRmpSbE41UlhKRGVWQnZjVVpaVWxsSVRWRktSMlExYzJwalRXcEhTR3BFV21SbFoxUkxUa0ZKTkRaMFNDMXpOVmh3U1dSWFEwUldWbU4zTTFOdVpFaFlRVnBDV1U1RGJWaDZSalJ1WWxFeVltRmpYM1J1VkdWUE9FOVpYMGgxZERNM1ozSmpUMU14Wm5GYWFsZHVWMHhqUVhCTFpUUkVSVGRGTmxSd09VOFNGaTFDWXpOaE5IWnBTbk5IY1doMlkxQXlPVzVIUVZFYUlrRklUakJGTjBacVEyOXZVVzVMUzNoc2NXNVBjMmxoUkhNeE5YTlZUWEpSWkhjOjQ4MmY4Mzhh",
+      "profileId": "power-platform",
+      "title": "Power Platform Developer – AI & Automation",
+      "company": "Applix",
+      "location": "India",
+      "url": "https://in.linkedin.com/jobs/view/power-platform-developer-%E2%80%93-ai-automation-at-applix-4506294250",
+      "tags": [
+        "[Canvas Apps]",
+        "[Power Automate]",
+        "[Dataverse]",
+        "[SharePoint Online]",
+        "[M365 / PL-400]",
+        "[Copilot Studio]",
+        "[Model-Driven]",
+        "[Power Pages]",
+        "[PCF]"
+      ],
+      "source": "linkedin",
+      "description": "About Applix\n\nApplix partners with enterprises to accelerate digital transformation through modern technology, automation, and AI-driven solutions. We help businesses streamline operations, improve productivity, and build scalable solutions using Microsoft technologies and emerging AI capabilities.\n\nAbout the Role\n\nWe are looking for a skilled Power Platform Developer with 2–4 years of hands-on experience in building business applications, automating workflows, and developing intelligent...",
+      "scrapedAt": "2027-01-01 03:05:43",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-cnhJMGRCNGF4a0NqaTFwX0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZWHBmVTAwdFZFZHBTbVJ4ZWtKdlVrOWpVbXB1Y0RCVE4weEdlakZxVEY5blVIQlNTemwzUlRaNlpteDBOR05YYnpadWJXRTFaV3RaYW14cVh6UlJRMGd5Tld0Zk0xY3RMWEZ6TkdWSlFqUjBRV1phVlVOUWFrY3dTa05IY1ZGTFMwVnNiVU5PUTNjNGVtaE1XV05aZEhrd2FWUlpjRFpLTnkxU09XcHhlR1J2V2xJMVdsTVNGaTFDWXpOaE5IWnBTbk5IY1doMlkxQXlPVzVIUVZFYUlrRklUakJGTjBjeFEwRlRlSFpaU1hocVRIVllkbTVCVTFsdGJGRjFXVGM0ZUhjOmI1MGE4ZThi",
+      "profileId": "power-platform",
+      "title": "PowerApps Developer",
+      "company": "InfoCepts",
+      "location": "Pune, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/powerapps-developer-at-infocepts-4501942561",
+      "tags": [
+        "[Canvas Apps]",
+        "[Power Automate]",
+        "[Dataverse]",
+        "[SharePoint Online]",
+        "[PCF]"
+      ],
+      "source": "linkedin",
+      "description": "Position: Power Platform Lead Developer\n\nPurpose of the Position: Lead the design and delivery of custom business applications and workflow automation using Microsoft Power Platform, while providing Power BI development support during periods of lower Power Platform demand.\n\nLocation: Nagpur\n\nKey Result Areas and Activities\n• Lead Microsoft data pipelines and integrations\n• Build and review SQL, models and automation workflows\n• Integrate Power Automate and Power Platform services\n• Estimate...",
+      "scrapedAt": "2027-01-01 03:05:43",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-NlhmX0NSWUV2MHRRd3dZcEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZbEprVkhGb2NreDBPSGN6TVhwaU5UZFVkMHBHVWt4cVNHMW1iVTExV1ZKcWVFVmZSM05wY21KV1NqTXpVV1ZOYTIxcWRtZHFXVk0yYW5OdmJsQm9NbmQ1ZG5wd1ZsRlZRa0pVTVdwMVVUbFdhREJUU2xScU1UVnlaRXN0Vld3dGFsVm5PVWxrTUdKVmRsZHRSR0pDTlc5TFQwUkJObTAxYUdwVWRWVllORTEyU2xKdmQzQVNGaTFDWXpOaE5IWnBTbk5IY1doMlkxQXlPVzVIUVZFYUlrRklUakJGTjBWbFRFc3dkVlJNT1dwdmJVYzVUVTVvYW1sRVVrNXBkMnBzVGtFOjU1NzNmZDJl",
+      "profileId": "power-platform",
+      "title": "Power Platform Developer - Copilot Studio, Power Apps, Power Automate",
+      "company": "CONVERSE PLACEMENT SERVICES INDIA PRIVATE LIMITED",
+      "location": "India",
+      "url": "https://www.shine.com/jobs/power-platform-developer-copilot-studio-power-apps-power-automate/converse-placement-services-india-private-limited/20553563",
+      "tags": [
+        "[Power Automate]",
+        "[Copilot Studio]"
+      ],
+      "source": "shine",
+      "description": "Role Summary\nAs a Power Platform Developer, you will play a crucial role in creating innovative solutions that streamline business processes and enhance operational efficiency. Within the first few months, you will be expected to design and implement applications that meet the specific needs of users and stakeholders.\n\nResponsibilities\n- Collaborate with stakeholders to gather and analyze requirements to understand business objectives.\n- Design and build applications using Power Apps that align...",
+      "scrapedAt": "2027-01-01 03:05:43",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-eTlQYUlYeTN6eUhaM0E3cUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVWxJTWxSd1lVMUlOMUpQYlhRNExVTXRNVGhQV1V0TlNFOXJiVUZZUjNkdk5qa3lVSEJIV0V4aVV6QldXa1ZsUjNOS1EwSm5iMmR3ZGxSeVVGa3pOVVZUTWtRemFIWmFORmxIT1hkUVpVaEtYMDQ1VDFoSFVpMXJOWG93VkRJMVREbE1UMmM0VkV3NGVsZFhVVzB4UTBwRVRVdHZSbTVoU0VSV2FYQlFheTFDY1MxTlVGSVNGaTFDWXpOaE5IWnBTbk5IY1doMlkxQXlPVzVIUVZFYUlrRklUakJGTjBoRE56VTBRM2x3YW1Rd1V5MWFjR3hhYVZCS2VWVm5RMk10TTFFOjhhMjI4MWY4",
+      "profileId": "power-platform",
+      "title": "Power Platform Consultant",
+      "company": "Infosys",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/power-platform-consultant-at-infosys-4505292807",
+      "tags": [
+        "[Power Apps Developer]"
+      ],
+      "source": "linkedin",
+      "description": "Primary skills:Technology->Microsoft Technologies->PowerApps,Technology->Microsoft Technologies->Windows PowerShell\n\nA day in the life of an Infoscion\n\n• As part of the Infosys consulting team, your primary role would be to actively aid the consulting team in different phases of the project including problem definition, effort estimation, diagnosis, solution generation and design and deployment\n• You will explore the alternatives to the recommended solutions based on research that includes...",
+      "scrapedAt": "2027-01-01 03:05:43",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": true
+    },
+    {
+      "id": "jsearch-UEZwWXFPSS04dmQzcGFxZEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVFphUzBaNWVFRlZSVkpPV1Y5bkxYbElaVjlqWkcxT1oyWndja1J5U21JNVZrVktUMHBoT0RCdmJtaExRbmRZVEhsTmFHcEhSRFk1ZDI1U2VrcG1lbXd3ZDBsVlkxcEJNRjl0YWpkNU1IZGFNVzFXV2xKRGVqWlFXR3BYVEU1dVZERlBlblJtWWtvMlUzVlhNUzFqYUZSc2IyUk5aRVI2UkhNMk9HRTVPSE5VVlRoT1Fsb1NGaTFDWXpOaE5IWnBTbk5IY1doMlkxQXlPVzVIUVZFYUlrRklUakJGTjBWSmFWOVhVRTF0UzBOUWJpMDRiM1F5ZUZKamQwbDJVbTVIWDFFOmZiYTIwODM4",
+      "profileId": "power-platform",
+      "title": "Power Automate and Power Apps Developer",
+      "company": "Uplers",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://platform.uplers.com/talent/all-opportunities/HR1179523901976458",
+      "tags": [
+        "[Power Automate]",
+        "[SharePoint Online]",
+        "[M365 / PL-400]",
+        "[Dynamics 365]"
+      ],
+      "source": "platform.uplers.com",
+      "description": "Experience: 3.00 + years\nSalary: Confidential (based on experience)\nShift: (GMT+05:30) Asia/Kolkata (IST)\nOpportunity Type: Hybrid (Bengaluru)\nPlacement Type: Full time Permanent Position\n(*Note: This is a requirement for one of Uplers' client - Sigmoid)\n\nWhat do you need for this opportunity?\n\nMust have skills required:\nPower Automate, Power Apps, Microsoft Power Platform, Rest APIs, JSON, RPA, Azure, Power Platform CoE, CI/CD, AI Builder, Dynamics 365, Microsoft 365\n\nSigmoid is Looking...",
+      "scrapedAt": "2027-01-01 03:05:43",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
+      "id": "jsearch-QkdObVYxOXQxNFAwOGduOUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZV0ZmYW5semNVOWFSRmxUT1U4MlZqWkZUSHBWZUZJNFZHTnljVFpJYzJSZk1uQjRjMFZuT0VSeE0zTjFSR3BPV0VGRGEzQTJZakF6YlZoVExVbHNNR2g0U1VWdWRYbHpabkIyUW1KSVptbFNjRWg2YzNjMWJteENXak5KVjFGWFExOW5RMEUyWmpaTExXbG1lV0ZUZDJGelpraG1VbmxJZVdaaGEyaG5MVEo0YVZWVkxUa1NGaTFDWXpOaE5IWnBTbk5IY1doMlkxQXlPVzVIUVZFYUlrRklUakJGTjBnelNIZDNZVFU1YVhCaFFYQTFaVXRGUzFacmNFNTJXRTEyZVVFOmI1MGE4ZThi",
+      "profileId": "power-platform",
+      "title": "Power Apps Developer",
+      "company": "MobileProgramming",
+      "location": "Madurai, Tamil Nadu, India",
+      "url": "https://www.glassdoor.co.in/job-listing/power-apps-developer-mobile-programming-JV_IC2833210_KO0,20_KE21,39.htm?jl=1009193481528",
+      "tags": [
+        "[Canvas Apps]",
+        "[Power Automate]",
+        "[Dataverse]",
+        "[SharePoint Online]",
+        "[M365 / PL-400]",
+        "[Model-Driven]"
+      ],
+      "source": "glassdoor",
+      "description": "Candidate Skill:\nPower Apps, Power Automate, Microsoft Power Platform, SharePoint, Dataverse, Power BI, REST APIs, Microsoft 365 Integration, Workflow Automation.\n\nExperience:\n4+ Years\n\nCity:\nMadurai, Chennai\n\nCountry:\nIndia\n\nJob Description:\nWe are looking for a skilled Power Apps Developer to design, develop, and maintain business applications using the Microsoft Power Platform. The ideal candidate should have hands-on experience with Power Apps, Power Automate, and Microsoft 365...",
+      "scrapedAt": "2027-01-01 03:05:43",
+      "dateGroup": "2027-01-01",
+      "dateLabel": "Today's Batch",
+      "tier": "domestic",
+      "isTargetCompany": false
+    },
+    {
       "id": "job-1b4b027a",
       "profileId": "financial-analyst",
       "title": "60600 Admin - Finance - Accountant",
@@ -24568,10 +25618,10 @@
         "[Bank Reconciliation]"
       ],
       "source": "himalayas",
-      "description": "JOB DESCRIPTION Job Title: Accountant (MAI) Department: Finance Reports to: Senior Accountant Effective Date: FLSA: Exempt __________________________________________________________________________________________________________ SUMMARY The accountant is responsible for maintaining the general ledger accounts of Make an Impact and other assigned entities, including receivables, liabilities, net assets, revenues and expenses.",
+      "description": "",
       "scrapedAt": "2026-12-30 03:06:11",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -24586,10 +25636,10 @@
         "[Financial Analysis]"
       ],
       "source": "himalayas",
-      "description": "Join a short, paid project that tests whether AI coding agents work as well on instructions written in the target language as they do in English.",
+      "description": "",
       "scrapedAt": "2026-12-30 03:06:11",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -24604,10 +25654,10 @@
         "[Financial Analysis]"
       ],
       "source": "himalayas",
-      "description": "Join a short, paid project that tests whether AI coding agents work as well on instructions written in the target language as they do in English.",
+      "description": "",
       "scrapedAt": "2026-12-30 03:06:11",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -24622,10 +25672,10 @@
         "[Financial Analysis]"
       ],
       "source": "linkedin",
-      "description": "Role Overview The Financial Planning Analyst plays a critical role in ensuring the accuracy and integrity of the organization's financial planning and analysis functions. This position is essential for maintaining regulatory standards while providing insights that enhance decision-making and promote the financial health of the business. Duties and Responsibilities - Develop and maintain comprehensive financial models that facilitate effective budgeting and forecasting processes. - Conduct...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:06:11",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -24640,10 +25690,10 @@
         "[Financial Analysis]"
       ],
       "source": "linkedin",
-      "description": "Job Description\n\nOracle is seeking a Financial Analyst to support financial planning and business performance through budgeting, forecasting, variance analysis, financial reporting, and data-driven insights.\n\nIn this role, you will prepare and consolidate budgets and forecasts, analyze actual financial results against plans, identify key performance and variance drivers, and translate financial data into actionable insights. You will partner with cross-functional teams to support business...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:06:11",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": true
     },
@@ -24658,10 +25708,10 @@
         "[Audit & Compliance]"
       ],
       "source": "shine",
-      "description": "Key Responsibilities\nPerform sanctions screening on customer and counterparties in accordance with regulatory and policy requirements.\nConduct Know Your Customer (KYC) due diligence and ongoing customer risk assessments.\nExecute AML transaction monitoring and investigate alerts for potential money laundering activity.\nAnalyze customer data and transaction patterns to identify unusual or high-risk activity.\nCollaborate with global investigations teams to resolve escalations and support case...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:06:11",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -24677,10 +25727,10 @@
         "[Audit & Compliance]"
       ],
       "source": "linkedin",
-      "description": "Job Summary\n\nResponsible for the preparation of analyses and reports for department managers. Supports the annual budget process, expense and/or staffing forecasts or statistical reporting.\n\nKey Responsibilities\n\nPrepares analyses and reports for department managers. Works with assigned organizational unit(s) to develop annual budgets, expense and staffing forecasts, and statistical reporting. Supports month end close. Prepares and consolidates financial data. Prepares statistical reporting...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:06:11",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -24697,10 +25747,10 @@
         "[Tally Prime]"
       ],
       "source": "linkedin",
-      "description": "About the Position The Accounts Auditor role is critical to the finance team, responsible for ensuring that financial practices comply with regulatory standards and internal policies. The successful candidate will focus on conducting comprehensive audits and providing assurance on the accuracy and completeness of financial records. Accountabilities - Execute concurrent audits and internal audits to evaluate the effectiveness of financial controls. - Perform thorough voucher verification and...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:06:11",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -24716,10 +25766,10 @@
         "[Excel (MOS)]"
       ],
       "source": "linkedin",
-      "description": "Job Description: Chartered Accountant (Fresher or 1–2 Years Experience)\n\nLocation: Shivaji Nagar, Pune\n\nPosition Type: Full-time\n\nExperience: Fresher or up to 2 years post-qualification\n\nKey Responsibilities\n\nReview and verification of accounting entries and ledgers\n\nPreparation of monthly MIS reports and financial analytics\n\nSupport in monthly and year-end closure activities\n\nAssistance in audit processes and coordination with statutory/internal auditors\n\nEnsuring compliance with applicable...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:06:11",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -24734,10 +25784,10 @@
         "[Audit & Compliance]"
       ],
       "source": "linkedin",
-      "description": "Requisition Id: 1769076\n\nAs a global leader in assurance, tax, transaction and advisory services, we hire and develop the most passionate people in their field to help build a better working world. This starts with a culture that believes in giving you the training, opportunities and creative freedom. At EY, we don't just focus on who you are now, but who you can become. We believe that it’s your career and ‘It’s yours to build’ which means potential here is limitless and we'll provide you with...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:06:11",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": true
     },
@@ -24754,10 +25804,10 @@
         "[MSSQL]"
       ],
       "source": "linkedin",
-      "description": "Job Title: Full Stack Developer (React, Node.js & SharePoint Integration)\n\nLocation: Hyderabad\n\nExperience: 7+ years\n\nNotice Period: Immediate to 15 Days\n\nAbout the Role\n\nWe are looking for a skilled Full Stack Developer to build scalable web applications and seamless enterprise integrations. You will be responsible for developing responsive user interfaces with React, building robust backend services and APIs using Node.js, and integrating our custom applications with Microsoft...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:58",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -24773,10 +25823,10 @@
         "[GitHub]"
       ],
       "source": "indeed",
-      "description": "Senior Full-Stack Developer (Node.js and React in TypeScript). Full-time contract, fully remote within India, starting January 2027. Senior individual contributor: you own features end to end, across the API and the browser, from requirements to production.\n\nPay: ₹2,37,000 per month (equivalent of US$2,500), full-time. Fluent English is required.\n\nSpacePointe builds payment and commerce technology for merchants. Behind our Android point-of-sale devices sits a platform of services and web...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:58",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -24792,10 +25842,10 @@
         "[.NET]"
       ],
       "source": "linkedin",
-      "description": "Company Description DynaMiles Tech is a technology solutions company that helps businesses innovate, automate, and scale through modern digital solutions. The team specializes in custom application and web development, AI integrations, intelligent chatbots, and business process automation. With a mission to align technology with real business objectives, DynaMiles Tech focuses on delivering reliable, scalable, and practical solutions that drive measurable impact. The company also provides...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:58",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -24811,10 +25861,10 @@
         "[GitHub]"
       ],
       "source": "shine",
-      "description": "Full Stack Developer (Java | AWS | React)\n\nAbout the Role We are looking for an experienced Full Stack Developer (Java, AWS & React) to join our engineering team supporting the BMW Connected Customer ecosystem, including PERSEUS / ConCat applications. The role involves designing, developing, testing, deploying, and maintaining scalable, secure, and cloud-native applications that support connected vehicle services, customer personalization, and digital experiences. The ideal candidate should...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:58",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -24829,10 +25879,10 @@
         "[PostgreSQL]"
       ],
       "source": "linkedin",
-      "description": "Organization OverviewCompany Description\n\nQAD | Redzone is redefining manufacturing and supply chains through an intelligent, adaptive platform that connects people, processes, and technology into a single System of Action. Founded in 1979 and headquartered in Miami, Florida, the company serves manufacturers across more than 100 countries in industries including automotive, consumer products, food and beverage, high technology, industrial equipment, and life sciences.\n\nThe platform is built on...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:58",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -24847,10 +25897,10 @@
         "[PostgreSQL]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Ashburn, Virginia\n\nJob Description\nJob Description Job Title: Software QA / Test Automation Engineer\nNumber of positions: 2, Mid and Senior Level\nLocation: 100 % remote BUT local to MD, VA, DC\nType: Contract, 1 year expected\nCompensation: W-2 only, negotiable\nHours: 40 hours/week\nSecurity Clearance: FAA end client, requires citizenship with Public Trust\nResponsibilities\n\n• Design, develop, and maintain automated testing frameworks and QA standards.\n• Implement automated unit...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:58",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -24866,10 +25916,10 @@
         "[GitHub]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Houston, NA, United States\n\nCompany Description\nWNS, part of Capgemini, is an Agentic AI-powered leader in intelligent operations and transformation, serving more than 700 clients across 10 industries, including Banking and Financial Services, Healthcare, Insurance, Shipping and Logistics, and Travel and Hospitality. We bring together deep domain excellence - WNS’ core differentiator - with AI-powered platforms and analytics to help businesses innovate, scale, adapt and build...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:58",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -24884,10 +25934,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: United States\n\nAbout the team\nThe API team is responsible for the programmatic interface to ClickHouse Cloud. The team owns the public API and a growing part of the tools built on it, such as the Terraform provider and the command-line interface. Customers, partners and AI agents use them to create, configure and operate their services at scale. Every product team in ClickHouse Cloud exposes its features through this interface, so the team also sets the API standards and builds...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:58",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -24902,10 +25952,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: Remote - United States\n\nWho We Are\nVultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:58",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -24920,10 +25970,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: US, CA, Santa Clara\n\nNVIDIA is redefining accelerated computing and powering the next era of artificial intelligence. Our data-center platforms bring together GPUs, CPUs, networking, systems, and software to solve some of the world’s most exciting computing problems. We are looking for a Senior System Software Engineer to join NVIDIA’s GPU Performance and Power Management Software team. You will be responsible for architecting production software for performance states (P-states)...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:58",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "remote",
       "isTargetCompany": false
     },
@@ -24938,10 +25988,10 @@
         "[Full Stack]"
       ],
       "source": "weworkremotely",
-      "description": "Headquarters: India Remote\n\nWho are we and what do we do?\n\nBrowserStack is the world's leading software testing platform powering over two million tests every day across 22 global data centers. BrowserStack's products help developers build bug-free software for the 5 billion internet users accessing websites and mobile applications through millions of combinations of digital environments—devices, browsers, operating systems, and versions. We help Tesco, Shell, NVIDIA, Discovery, Wells Fargo...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:58",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "remote",
       "isTargetCompany": true
     },
@@ -24956,10 +26006,10 @@
         "[Angular]"
       ],
       "source": "linkedin",
-      "description": "Line of Service\nAdvisory\n\nIndustry/Sector\nNot Applicable\n\nSpecialism\nSAP\n\nManagement Level\nSenior Associate\n\nJob Description & Summary\nA career within Enterprise Architecture services, will provide you with the opportunity to bring our clients a competitive advantage through defining their technology objectives, assessing solution options, and devising architectural solutions that help them achieve both strategic goals and meet operational requirements. We help build software and design data...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:58",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": true
     },
@@ -24976,10 +26026,10 @@
         "[Copilot Studio]"
       ],
       "source": "linkedin",
-      "description": "We are looking for a Microsoft Power Platform Developer with hands-on experience in Microsoft Power Automate, Microsoft Copilot Studio, and SharePoint. The role focuses on designing and developing business process automation solutions and AI-powered agents to streamline enterprise workflows.\n\nYou will work closely with business and technical teams to understand business requirements, identify automation opportunities, and build solutions that integrate with enterprise applications, APIs, and...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:41",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -24994,10 +26044,10 @@
         "[Power Automate]"
       ],
       "source": "jobleads",
-      "description": "Key Responsibilities:\n• Design, develop, and test PowerApps applications.\n• Automate business processes using Power Automate.\n• Integrate Power Platform solutions with other systems.\n• Collaborate with stakeholders to gather requirements and provide solutions.\n• Maintain and enhance existing Power Platform applications.\n• Ensure adherence to security and governance policies.\nRequirements/Qualifications:\n• Significant experience in PowerApps development.\n• Strong understanding of Power Automate...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:41",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -25016,10 +26066,10 @@
         "[Dynamics 365]"
       ],
       "source": "iitjobs",
-      "description": "Build and deploy business applications using the Microsoft Power Platform and Dynamics 365.\n\nResponsibilities\n\n• Design and implement custom canvas and model-driven Power Apps solutions to automate business processes.\n\n• Leverage Power Automate to automate workflows and integrate Power Apps with Dynamics 365 and external data sources.\n\n• Utilize Common Data Service (CDS) for data modeling and management within applications.\n\n• Develop user-friendly interfaces and ensure seamless user...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:41",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -25039,10 +26089,10 @@
         "[Model-Driven]"
       ],
       "source": "linkedin",
-      "description": "About CIBC:\n\nCIBC is a leading North American bank, with a history of more than 150 years of living our purpose - to help make your ambition a reality. Client relationships are at the center of our strategy, and our growth is enabled by a highly engaged and connected global team. From digital banking to community impact, we’re proud to drive progress for our clients and our communities. Recognized for our culture, award-winning innovation and community investment, CIBC continues to evolve by...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:41",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -25059,10 +26109,10 @@
         "[Copilot Studio]"
       ],
       "source": "linkedin",
-      "description": "About Persistent\n\nWe are an AI-led, platform-driven Digital Engineering and Enterprise Modernization partner, combining deep technical expertise and industry experience to help our clients anticipate what?s next. Our offerings and proven solutions create a unique competitive advantage for our clients by giving them the power to see beyond and rise above. We work with many industry-leading organizations across the world, including 18 of the Fortune 50 companies, 7 of the 10 top US banks, 9 of...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:41",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -25081,10 +26131,10 @@
         "[Copilot Studio]"
       ],
       "source": "foundit",
-      "description": "We are seeking a highly skilled Microsoft Copilot & Power Platform Technical Lead to design, develop, and scale intelligent business solutions using Microsoft Copilot Studio, Power Automate, SharePoint Online, and Azure AI services. This role will work closely with business stakeholders, product owners, and enterprise technology teams to deliver secure, scalable, and enterprise-grade AI agents, workflow automation, and integrated digital solutions that drive operational efficiency and business...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:41",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -25104,10 +26154,10 @@
         "[Model-Driven]"
       ],
       "source": "orbia",
-      "description": "About Orbia:\n\nOrbia Advance Corporation is a Purpose-led company with big aspirations. We are out to advance life around the world while maximising value to our shareholders, customers and employees. The Company is passionate about the topics that define how people will live and thrive tomorrow: the future of cities, buildings, agriculture, and materials. Orbia Advance Corporation has five business groups which offer innovative solutions across multiple industries including building and...",
+      "description": "",
       "scrapedAt": "2026-12-30 03:05:41",
       "dateGroup": "2026-12-30",
-      "dateLabel": "Today's Batch",
+      "dateLabel": "Dec 30, 2026",
       "tier": "domestic",
       "isTargetCompany": false
     },
@@ -25597,7 +26647,7 @@
         "[GitHub]"
       ],
       "source": "remoteok",
-      "description": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and frontend, in a regulated environment where quality and reliability matter.\n\nð Location: We are open to...",
+      "description": "",
       "scrapedAt": "2026-12-28 03:06:03",
       "dateGroup": "2026-12-28",
       "dateLabel": "Dec 28, 2026",
