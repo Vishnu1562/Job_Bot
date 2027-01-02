@@ -20,7 +20,7 @@ describe('[HF-068, HF-069, NF-013, EC-030, REG-006] Financial Analyst & Audit Su
     assert.strictEqual(financeEmpty.recipientEmail.includes('devendu14'), false);
     assert.strictEqual(financeEmpty.candidateName, 'Devendu');
     assert.strictEqual(financeEmpty.name, 'Financial Analyst & Audit Support Job Radar');
-    assert.strictEqual(Boolean(financeEmpty.paused), false, 'financial-analyst must be active');
+    assert.strictEqual(financeEmpty.paused, true, 'financial-analyst must be paused');
     assert.strictEqual(financeEmpty.accentColor, '#15803d');
     assert.strictEqual(financeEmpty.experience?.minYears, 0);
     assert.strictEqual(financeEmpty.experience?.maxYears, 2);

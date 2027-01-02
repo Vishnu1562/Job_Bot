@@ -17,7 +17,7 @@ describe('[HF-070, HF-071, NF-014, EC-031, REG-007] Food Technology & QA Interns
     assert.strictEqual(foodEmpty.recipientEmail.includes('nakshatra8502'), false);
     assert.strictEqual(foodEmpty.candidateName, 'Nakshatra');
     assert.strictEqual(foodEmpty.name, 'Food Technology & QA Internship Radar');
-    assert.strictEqual(Boolean(foodEmpty.paused), false, 'food-tech-intern must be active');
+    assert.strictEqual(foodEmpty.paused, true, 'food-tech-intern must be paused');
     assert.strictEqual(foodEmpty.locationScope, 'south-india');
     assert.strictEqual(foodEmpty.accentColor, '#d97706');
     assert.strictEqual(foodEmpty.experience?.minYears, 0);

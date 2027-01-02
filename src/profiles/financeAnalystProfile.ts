@@ -16,6 +16,7 @@ export function getFinanceAnalystProfile(
     name: 'Financial Analyst & Audit Support Job Radar',
     candidateName: 'Devendu',
     recipientEmail: resolveProfileRecipients(defaultRecipient, profileRecipient),
+    paused: true,
     excludedCompanies: [],
     excludedTitleKeywords: [
       'software developer',

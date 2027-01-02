@@ -17,6 +17,7 @@ export function getFoodTechInternProfile(
     candidateName: 'Nakshatra',
     recipientEmail: resolveProfileRecipients(defaultRecipient, profileRecipient),
     locationScope: 'south-india',
+    paused: true,
     excludedCompanies: [],
     negativeKeywords: [
       'no stipend',

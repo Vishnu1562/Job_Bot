@@ -639,15 +639,15 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 - **Expected Result**: External companion applications (such as `Interview-Prep-Hub`) can fetch live Job Radar profile definitions and skill tags over HTTPS without duplicating profile registries.
 - **Final State**: Clean, static JSON metadata bridge persisted in `docs/profiles.json`.
 
-#### [HF-065] Paused Profiles (`java-backend`, `plsql-developer`) Retained in Registry & Web Portal
-- **Preconditions**: `getProfiles()` loads all 6 profiles (`power-platform`, `full-stack`, `java-backend`, `plsql-developer`, `financial-analyst`, `food-tech-intern`), with `java-backend` and `plsql-developer` configured with `paused: true` and `power-platform`, `full-stack`, `financial-analyst`, and `food-tech-intern` active (`paused` falsy).
+#### [HF-065] Paused Profiles (`java-backend`, `plsql-developer`, `financial-analyst`, `food-tech-intern`) Retained in Registry & Web Portal
+- **Preconditions**: `getProfiles()` loads all 6 profiles (`power-platform`, `full-stack`, `java-backend`, `plsql-developer`, `financial-analyst`, `food-tech-intern`), with `java-backend`, `plsql-developer`, `financial-analyst`, and `food-tech-intern` configured with `paused: true` and only `power-platform` and `full-stack` active (`paused` falsy).
 - **Action**:
   1. Pipeline iterates over `getProfiles()` on an active run day.
-  2. Active profiles (`power-platform`, `full-stack`, `financial-analyst`, `food-tech-intern`) execute scraping (`fetchJobsForProfile`), DB queue updates, and digest dispatch.
-  3. Paused profiles (`java-backend`, `plsql-developer`) skip scraping, DB queue mutations/expiry/pruning, and email dispatch.
+  2. Active profiles (`power-platform`, `full-stack`) execute scraping (`fetchJobsForProfile`), DB queue updates, and digest dispatch.
+  3. Paused profiles (`java-backend`, `plsql-developer`, `financial-analyst`, `food-tech-intern`) skip scraping, DB queue mutations/expiry/pruning, and email dispatch.
   4. `generateWebPortal(db, profiles, 'docs')` executes with the full `profiles` array.
-- **Expected Result**: Zero JSearch/scraper API calls and zero emails are sent for `java-backend` and `plsql-developer`, while both profiles and their existing cached jobs remain visible in `docs/index.html`, `docs/jobs.json`, and `docs/profiles.json`.
-- **Final State**: RapidAPI quota is conserved for active profiles without removing or hiding paused profiles from the Web Portal.
+- **Expected Result**: Zero JSearch/scraper API calls and zero emails are sent for `java-backend`, `plsql-developer`, `financial-analyst`, and `food-tech-intern`, while all 6 profiles and their existing cached jobs remain visible in `docs/index.html`, `docs/jobs.json`, and `docs/profiles.json`.
+- **Final State**: RapidAPI quota is conserved for active profiles (`power-platform`, `full-stack`) without removing or hiding paused profiles from the Web Portal.
 
 #### [HF-066] 3-Days-a-Week IST Schedule Guard (Monday, Wednesday, Friday)
 - **Preconditions**: Current timestamp resolves to Monday, Wednesday, or Friday in `Asia/Kolkata` (IST), and `isForceDispatch` is `false`.
@@ -658,7 +658,7 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 #### [HF-067] Manual Override (`--force-dispatch` / `FORCE_DISPATCH=true`) on Off-Days
 - **Preconditions**: Current timestamp resolves to an off-day (Tuesday, Thursday, Saturday, or Sunday in IST), and `isForceDispatch` is `true` (via `--force-dispatch` CLI flag or `FORCE_DISPATCH=true`).
 - **Action**: Pipeline checks schedule guard and executes profile loop.
-- **Expected Result**: Schedule guard permits execution (`shouldRun: true`, `reason: 'force-dispatch'`); active profiles (`power-platform`, `full-stack`, `financial-analyst`, `food-tech-intern`) scrape and dispatch normally, while `paused: true` profiles (`java-backend`, `plsql-developer`) remain skipped.
+- **Expected Result**: Schedule guard permits execution (`shouldRun: true`, `reason: 'force-dispatch'`); active profiles (`power-platform`, `full-stack`) scrape and dispatch normally, while `paused: true` profiles (`java-backend`, `plsql-developer`, `financial-analyst`, `food-tech-intern`) remain skipped.
 - **Final State**: Operators can manually trigger active profiles on any day without waking paused profiles.
 
 #### [HF-068] Financial Analyst & Audit Support Profile (Devendu - Resume-based)
@@ -669,7 +669,7 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
      - `name`: `'Financial Analyst & Audit Support Job Radar'`
      - `candidateName`: `'Devendu'`
      - `recipientEmail`: `resolveProfileRecipients(env.RECIPIENT_EMAIL, env.RECIPIENT_EMAIL_FINANCE)` — strictly secret/env-driven with zero hardcoded personal email addresses in source code.
-     - `paused`: active (`false` / undefined).
+     - `paused`: `true` (paused from fetching/emailing while preserved in registry and Web Portal).
      - `excludedCompanies`: `[]`.
      - `targetCompanies`: `DEFAULT_TARGET_COMPANIES` (includes Deloitte, PwC, EY, KPMG, etc.).
      - `experience`: `minYears: 0`, `maxYears: 2`, `excludedSeniority`: `['director', 'vp', 'vice president', 'head of', 'principal', 'manager', 'senior', 'sr', 'lead', 'staff', 'chief', 'partner', 'intern', 'internship']` (allows entry-level, fresher, junior, associate, graduate roles while rejecting senior/leadership/internship titles).
@@ -701,7 +701,7 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
      - `candidateName`: `'Nakshatra'`
      - `recipientEmail`: `resolveProfileRecipients(env.RECIPIENT_EMAIL, env.RECIPIENT_EMAIL_FOODTECH)` — strictly secret/env-driven with zero hardcoded personal email addresses in source code.
      - `locationScope`: `'south-india'` — enforces South India-only location matching via `isSouthIndiaLocation` in `src/filters/locationFilter.ts` and `processCandidateJob` in `src/scrapers/scraperUtils.ts`.
-     - `paused`: active (`false` / undefined).
+     - `paused`: `true` (paused from fetching/emailing while preserved in registry and Web Portal).
      - `excludedCompanies`: `[]`.
      - `targetCompanies`: `DEFAULT_TARGET_COMPANIES`.
      - `negativeKeywords`: `['no stipend', 'without stipend', 'zero stipend', '0 stipend', 'not paid', 'unpaid role', 'non-paid', 'non paid']` (checked alongside global `NEGATIVE_KEYWORDS` in `containsNegativeKeywords(job, profile)`).
@@ -1070,4 +1070,5 @@ Each profile deduplicates via SQLite (`jobs.db`) with `profile_id` scoping, gene
 - `REG-004`: Centralized API Endpoints & Feeds Registry: All external job board APIs (JSearch, Adzuna India, Remotive, Jobicy, Arbeitnow, RemoteOK) and RSS feeds (WeWorkRemotely, Himalayas, NoDesk) are centralized in `src/constants/apiEndpoints.ts` for unified maintainability. Workflow is named `Multi-Profile Job Radar`.
 - `REG-005`: Paused Profile Integrity: Pausing `java-backend` and `plsql-developer` must preserve their profile definitions, matcher/skill-tagger rules, recipient resolution, and historical Web Portal presence without breaking any existing profile or portal tests.
 - `REG-006`: Finance Profile Integration Integrity: Adding `financial-analyst` updates `getProfiles()` to 5 profiles (3 active: `power-platform`, `full-stack`, `financial-analyst`; 2 paused: `java-backend`, `plsql-developer`), wires `RECIPIENT_EMAIL_FINANCE` in `.github/workflows/daily_radar.yml` and `.env.example`, and keeps all existing profile, portal, and pipeline suites passing.
-- `REG-007`: Food Tech Internship Profile Integration Integrity: Adding `food-tech-intern` updates `getProfiles()` to 6 profiles (4 active: `power-platform`, `full-stack`, `financial-analyst`, `food-tech-intern`; 2 paused: `java-backend`, `plsql-developer`), enforces `locationScope: 'south-india'` exclusively for `food-tech-intern`, wires `RECIPIENT_EMAIL_FOODTECH` in `.github/workflows/daily_radar.yml` and `.env.example`, and keeps all existing suites passing.
+- `REG-007`: Food Tech Internship Profile Integration Integrity: Adding `food-tech-intern` updates `getProfiles()` to 6 profiles, enforces `locationScope: 'south-india'` exclusively for `food-tech-intern`, wires `RECIPIENT_EMAIL_FOODTECH` in `.github/workflows/daily_radar.yml` and `.env.example`, and keeps all existing suites passing.
+- `REG-008`: Active-Only Subset Integrity (`power-platform`, `full-stack`): Pausing `financial-analyst` and `food-tech-intern` (`paused: true`) ensures only `power-platform` and `full-stack` fetch jobs or send emails during `runRadarPipeline`, while all 6 profiles remain registered and visible in Web Portal exports.

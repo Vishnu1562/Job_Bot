@@ -10,7 +10,7 @@ import type { Job, JobProfile } from '../src/types.ts';
 
 describe('[HF-065, HF-066, HF-067, NF-012, EC-028, EC-029, REG-005] Paused Profiles & 3-Day IST Schedule Guard', () => {
   describe('[HF-065, REG-005] Profile Pause Configuration & Registry Preservation', () => {
-    it('keeps all 6 profiles in getProfiles() while marking java-backend and plsql-developer as paused (HF-065, REG-007)', () => {
+    it('keeps all 6 profiles in getProfiles() while marking java-backend, plsql-developer, financial-analyst, and food-tech-intern as paused (HF-065, REG-008)', () => {
       const profiles = getProfiles({ RECIPIENT_EMAIL: 'test@example.com' });
       assert.strictEqual(profiles.length, 6, 'All 6 profiles must remain registered');
 
@@ -24,10 +24,53 @@ describe('[HF-065, HF-066, HF-067, NF-012, EC-028, EC-029, REG-005] Paused Profi
       assert.ok(pp && fsProfile && java && plsql && finance && foodTech, 'All 6 profile IDs must exist');
       assert.strictEqual(Boolean(pp.paused), false, 'power-platform must remain active');
       assert.strictEqual(Boolean(fsProfile.paused), false, 'full-stack must remain active');
-      assert.strictEqual(Boolean(finance.paused), false, 'financial-analyst must be active');
-      assert.strictEqual(Boolean(foodTech.paused), false, 'food-tech-intern must be active');
+      assert.strictEqual(finance.paused, true, 'financial-analyst must be paused');
+      assert.strictEqual(foodTech.paused, true, 'food-tech-intern must be paused');
       assert.strictEqual(java.paused, true, 'java-backend must be paused');
       assert.strictEqual(plsql.paused, true, 'plsql-developer must be paused');
+    });
+
+    it('fetches jobs and sends emails ONLY for power-platform and full-stack in pipeline (REG-008)', async () => {
+      const profiles = getProfiles({ RECIPIENT_EMAIL: 'default@example.com' });
+      const db = new JobDatabase(':memory:');
+      const scrapedIds: string[] = [];
+      const emailedIds: string[] = [];
+      const portalDir = path.resolve('test-portal-only-pp-fs-temp');
+
+      try {
+        const result = await runRadarPipeline({
+          now: new Date('2026-12-07T03:05:00Z'), // Monday IST
+          isDryRun: false,
+          isForceDispatch: false,
+          profiles,
+          db,
+          portalOutputDir: portalDir,
+          fetchJobs: async (profile) => {
+            scrapedIds.push(profile.id);
+            return [];
+          },
+          sendEmail: async (subject) => {
+            emailedIds.push(subject);
+          }
+        });
+
+        assert.deepStrictEqual(scrapedIds, ['power-platform', 'full-stack']);
+        assert.deepStrictEqual(result.processedProfiles, ['power-platform', 'full-stack']);
+        assert.deepStrictEqual(result.skippedPausedProfiles, [
+          'java-backend',
+          'plsql-developer',
+          'financial-analyst',
+          'food-tech-intern'
+        ]);
+        assert.strictEqual(emailedIds.length, 2);
+        assert.ok(emailedIds[0].includes('Power Platform'));
+        assert.ok(emailedIds[1].includes('Full Stack'));
+      } finally {
+        db.close();
+        if (fs.existsSync(portalDir)) {
+          fs.rmSync(portalDir, { recursive: true, force: true });
+        }
+      }
     });
   });
 
